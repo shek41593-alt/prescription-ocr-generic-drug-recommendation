@@ -1,0 +1,4 @@
+model: 'microsoft/trocr-base-handwritten'
+batch_size: 8
+epochs: 10
+lr: 5e-5

@@ -19,3 +19,5 @@ data/annotations/
 # System specific
 .DS_Store
 Thumbs.db
+
+models/checkpoints/
