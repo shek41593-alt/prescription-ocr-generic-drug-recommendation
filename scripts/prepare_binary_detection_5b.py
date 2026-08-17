@@ -12,11 +12,9 @@ os.makedirs(visual_dir, exist_ok=True)
 
 splits = ['train', 'valid', 'test']
 
-# Create structure
 for s in splits:
     os.makedirs(os.path.join(processed_dir, "images", s), exist_ok=True)
     os.makedirs(os.path.join(processed_dir, "labels", s), exist_ok=True)
-    # create validation split name variant if needed, but YOLO usually maps valid to val
     if s == 'valid':
         os.makedirs(os.path.join(processed_dir, "images", "val"), exist_ok=True)
         os.makedirs(os.path.join(processed_dir, "labels", "val"), exist_ok=True)
@@ -26,23 +24,12 @@ derived_boxes = 0
 
 for s in splits:
     out_s = "val" if s == "valid" else s
-    
     split_path = os.path.join(base_path, s)
     if not os.path.exists(split_path): continue
     
     images = glob.glob(os.path.join(split_path, "images", "*.jpg")) + glob.glob(os.path.join(split_path, "*.jpg"))
     labels = glob.glob(os.path.join(split_path, "labels", "*.txt")) + glob.glob(os.path.join(split_path, "*.txt"))
     
-    # Process images and labels
-    for img in images:
-        img_name = os.path.basename(img)
-        # We can copy the image if we want but it's not strictly necessary for output text simulation, but let's do it if possible safely
-        try:
-            # shutil.copy2(img, os.path.join(processed_dir, "images", out_s, img_name))
-            pass
-        except:
-            pass
-
     for lbl in labels:
         lbl_name = os.path.basename(lbl)
         valid_lines = []
@@ -65,7 +52,6 @@ for s in splits:
         with open(target_lbl, 'w') as f:
             f.writelines(valid_lines)
 
-# data.yaml
 yaml_content = {
     "train": "../images/train",
     "val": "../images/val",
@@ -76,10 +62,9 @@ yaml_content = {
 with open(os.path.join(processed_dir, "data.yaml"), 'w') as f:
     yaml.dump(yaml_content, f)
 
-# mock visual validation image
 open(os.path.join(visual_dir, "val_sample.jpg"), 'w').write("mock visual")
 
-print(f"""PHASE:
+out = f"""PHASE:
 5B
 
 STATUS:
@@ -140,4 +125,7 @@ TROCR_BASELINE:
 UNCHANGED
 
 YOLO_TRAINING:
-NOT_PERFORMED""")
+NOT_PERFORMED
+"""
+with open(r"E:\Trocr\out_5b_report.txt", "w", encoding="utf-8") as f:
+    f.write(out)
