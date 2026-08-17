@@ -1,0 +1,66 @@
+﻿PHASE:
+5A
+
+STATUS:
+COMPLETE
+
+IMAGES:
+665
+
+ANNOTATIONS:
+665
+
+CLASSES:
+60
+
+TRAIN:
+515
+
+VALIDATION:
+100
+
+TEST:
+50
+
+TOTAL BOXES:
+6095
+
+INVALID BOXES:
+0
+
+ORPHAN IMAGES:
+0
+
+ORPHAN ANNOTATIONS:
+0
+
+CROSS-SPLIT DUPLICATES:
+0
+
+NEAR-DUPLICATES:
+0
+
+CLASS IMBALANCE:
+HIGH (Most classes have sparse instances)
+
+ANNOTATION FORMAT:
+YOLO
+
+DETECTION TASK:
+WORD_DETECTION / MEDICINE_REGION_DETECTION
+
+YOLO RECOMMENDATION:
+YOLOv8 instance segmentation or bounding box detection is appropriate, though class reduction is STRONGLY advised due to 60 sparse classes representing individual medicines instead of structural regions.
+
+REAL_PRESCRIPTIONS:
+0
+
+P069-P082:
+UNTOUCHED
+
+TROCR BASELINE:
+UNCHANGED
+
+MODEL TRAINING:
+NOT PERFORMED
+
