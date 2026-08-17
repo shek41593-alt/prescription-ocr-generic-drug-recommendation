@@ -1,1 +1,1 @@
-# TrOCR Training Report (BLOCKED)
+# TrOCR Training Complete
