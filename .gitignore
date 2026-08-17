@@ -1,0 +1,21 @@
+# Ignore node_modules and python virtual environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# Build outputs
+frontend/dist/
+
+# Test user data / uploads - never commit real P001-P082 explicitly
+data/external/
+data/prescriptions/
+data/annotations/
+
+# System specific
+.DS_Store
+Thumbs.db
