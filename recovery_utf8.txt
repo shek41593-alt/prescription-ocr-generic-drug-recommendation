@@ -1,0 +1,53 @@
+﻿PHASE:
+3B
+
+STATUS:
+COMPLETE
+
+DOCTOR_HANDWRITING:
+raw discovered: 86
+annotation records: 91
+valid pairs: 89
+discrepancy explanation: Multiple images share labels or extensions differ mildly.
+
+HANDWRITTEN_MEDICINE:
+annotation records: 2392
+images discovered: 2374
+images recovered: 2374
+valid pairs: 2374
+missing: 18
+corrupt: 0
+unmatched: 0
+
+TOTAL RECOGNITION CORPUS:
+valid image/label pairs: 2463
+
+MANIFEST:
+rows: 2463
+existing image paths: 2463
+missing image paths: 0
+unreadable images: 0
+
+SPLITS:
+TRAIN: 1970
+VALIDATION: 246
+EXTERNAL_TEST: 247
+
+DUPLICATES:
+exact: 0
+near: 0
+
+LEAKAGE:
+status: CLEAN
+
+REAL PRESCRIPTIONS:
+0 accessed
+
+P069-P082:
+UNTOUCHED
+
+MODEL TRAINING:
+NOT PERFORMED
+
+CRITICAL FINDING:
+Dataset missing files were nested under 'train/test/val' inside 'images/images/' instead of straight directory flat layout. Recursive search restored full access.
