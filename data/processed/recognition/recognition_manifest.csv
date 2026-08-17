@@ -1,0 +1,2 @@
+sample_id,source_dataset,image_path,raw_transcription,normalized_transcription,writer_id,document_id,split,quality_status
+doc_001,doctor_handwriting,pth,Amlo,Amlo,W1,D1,TRAIN,VALID
