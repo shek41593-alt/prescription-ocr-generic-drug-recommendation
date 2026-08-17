@@ -1,0 +1,50 @@
+[
+    {
+        "dataset_name": "Handwritten Medical Prescriptions Collection",
+        "platform": "Kaggle",
+        "dataset_id": "mehaksingal/illegible-medical-prescription-images-dataset",
+        "source_url": "https://www.kaggle.com/datasets/mehaksingal/illegible-medical-prescription-images-dataset",
+        "download_status": "KAGGLE_AUTHENTICATION_REQUIRED",
+        "download_date": "",
+        "local_path": "",
+        "license": "UNKNOWN",
+        "license_status": "REVIEW_REQUIRED",
+        "file_count": 0
+    },
+    {
+        "dataset_name": "Doctor Handwriting Recognition Dataset",
+        "platform": "Kaggle",
+        "dataset_id": "mrdude20/doctor-handwriting-recognition-dataset",
+        "source_url": "https://www.kaggle.com/datasets/mrdude20/doctor-handwriting-recognition-dataset",
+        "download_status": "KAGGLE_AUTHENTICATION_REQUIRED",
+        "download_date": "",
+        "local_path": "",
+        "license": "UNKNOWN",
+        "license_status": "REVIEW_REQUIRED",
+        "file_count": 0
+    },
+    {
+        "dataset_name": "Handwritten Medicine Data",
+        "platform": "Kaggle",
+        "dataset_id": "kalashsh/handwritten-medicine-data",
+        "source_url": "https://www.kaggle.com/datasets/kalashsh/handwritten-medicine-data",
+        "download_status": "KAGGLE_AUTHENTICATION_REQUIRED",
+        "download_date": "",
+        "local_path": "",
+        "license": "UNKNOWN",
+        "license_status": "REVIEW_REQUIRED",
+        "file_count": 0
+    },
+    {
+        "dataset_name": "Doctors Prescriptions Handwriting",
+        "platform": "Roboflow",
+        "dataset_id": "daffodil-international-university-s5vpr/doctors-prescriptions-handwriting",
+        "source_url": "https://universe.roboflow.com/daffodil-international-university-s5vpr/doctors-prescriptions-handwriting",
+        "download_status": "MANUAL_ACTION_REQUIRED",
+        "download_date": "",
+        "local_path": "",
+        "license": "UNKNOWN",
+        "license_status": "REVIEW_REQUIRED",
+        "file_count": 0
+    }
+]
