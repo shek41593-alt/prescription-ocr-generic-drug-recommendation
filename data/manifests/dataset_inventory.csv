@@ -1,7 +1,1 @@
-dataset_name,source,source_url,license,license_status,download_date,file_count,image_count,annotation_count,format,task_type,has_transcriptions,has_bounding_boxes,has_writer_ids,has_document_ids,has_medicine_labels,language,image_type,notes
-iam,,,,,0,0,0,,,,,UNKNOWN,,,,
-bd_prescription,,,,,0,0,0,,,,,UNKNOWN,,,,
-doctor_handwriting,,,,,0,0,0,,,,,UNKNOWN,,,,
-handwritten_medicine,,,,,0,0,0,,,,,UNKNOWN,,,,
-prescription_collection,,,,,0,0,0,,,,,UNKNOWN,,,,
-roboflow_prescription,,,,,0,0,0,,,,,UNKNOWN,,,,
+test
