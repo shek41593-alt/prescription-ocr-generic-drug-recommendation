@@ -1,0 +1,59 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "ErrorAnalysisRecord",
+    "type": "object",
+    "properties": {
+        "image_id": {
+            "type": "string"
+        },
+        "ground_truth": {
+            "type": "string"
+        },
+        "prediction": {
+            "type": "string"
+        },
+        "model": {
+            "type": "string"
+        },
+        "field_type": {
+            "type": "string"
+        },
+        "error_type": {
+            "type": "string",
+            "enum": [
+                "multi-field conjunction",
+                "frequency OCR confusion",
+                "route OCR confusion",
+                "medicine recognition",
+                "strength recognition",
+                "line association",
+                "LENGTH_MISMATCH",
+                "OCR_MISMATCH",
+                "other"
+            ]
+        },
+        "confidence": {
+            "type": [
+                "number",
+                "null"
+            ]
+        },
+        "candidate_alternatives": {
+            "type": "array"
+        },
+        "human_review_required": {
+            "type": "boolean"
+        },
+        "provenance": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "image_id",
+        "ground_truth",
+        "prediction",
+        "model",
+        "error_type",
+        "human_review_required"
+    ]
+}

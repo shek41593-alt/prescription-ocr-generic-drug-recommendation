@@ -1,0 +1,51 @@
+image,line_id,original_ocr,assigned_medicine,confidence,status,decision_reason,top_candidates,dataset_sources,dataset_agreement
+prescription_01.jpg,2,Carbutamide,Not confidently identified,0.5114,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Paracetamol (0.5114); Rabeprazole (0.4341); Cetirizine (0.4272),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,3,Flora Xosco Building Berivatives and Its Derivatives-5,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_01.jpg,4,tab uriguard from Derivatives,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_01.jpg,5,Neo mycin,Neomycin,0.931,MATCHED,High confidence database match (93%),Neomycin (0.931); Metformin (0.548); Novobiocin (0.5382),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,6,tab atwood Ucalid,Not confidently identified,0.4617,NO_CONFIDENT_MATCH,Low-confidence match (46% < threshold),Pantoprazole (0.4617); Amoxicillin (0.4597); Azithromycin (0.4533),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,11,Griseoceo nard di-5,Not confidently identified,0.3336,NO_CONFIDENT_MATCH,Low-confidence match (33% < threshold),Levocetirizine (0.3336); Ciprofloxacin (0.249); Azithromycin (0.2485),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,14,tab uriguard,Not confidently identified,0.3536,NO_CONFIDENT_MATCH,Low-confidence match (35% < threshold),Rabeprazole (0.3536); Domperidone (0.3411); Ibuprofen (0.3014),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,15,tab uriguardine,Not confidently identified,0.5082,NO_CONFIDENT_MATCH,Low-confidence match (50% < threshold),Cetirizine (0.5082); Domperidone (0.4864); Rabeprazole (0.4216),['LOCAL_LEXICON'],1/3
+prescription_01.jpg,18,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm,Not confidently identified,0.2834,NO_CONFIDENT_MATCH,Low-confidence match (28% < threshold),Cyclopenthiazide (0.2834),['DRUG_BANK_MOCK'],1/3
+prescription_01.jpg,20,tab atconate,Not confidently identified,0.5167,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Pantoprazole (0.5167); Amlodipine (0.4828); Diclofenac (0.4703),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,1,Swasthi Health Consultants,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_02.jpg,2,At Road Kasaragod Methyloxide,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_02.jpg,3,tab urigu,Not confidently identified,0.3109,NO_CONFIDENT_MATCH,Low-confidence match (31% < threshold),Ibuprofen (0.3109); Metformin (0.2984); Neomycin (0.1933),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,4,Consulate physician,Not confidently identified,0.4401,NO_CONFIDENT_MATCH,Low-confidence match (44% < threshold),Cyclopenthiazide (0.4401); Levocetirizine (0.259),['DRUG_BANK_MOCK'],1/3
+prescription_02.jpg,5,Mr. Seltium 70,Not confidently identified,0.3823,NO_CONFIDENT_MATCH,Low-confidence match (38% < threshold),Montelukast (0.3823); Metformin (0.3456); Omeprazole (0.3369),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,8,tab provas dihyd,Not confidently identified,0.4362,NO_CONFIDENT_MATCH,Low-confidence match (43% < threshold),Ciprofloxacin (0.4362); Domperidone (0.3544); Novobiocin (0.3408),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,9,Mkambrazo,Not confidently identified,0.6043,NO_CONFIDENT_MATCH,Low-confidence match (60% < threshold),Rabeprazole (0.6043); Omeprazole (0.5499); Pantoprazole (0.4923),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,10,labort 20,Not confidently identified,0.3405,NO_CONFIDENT_MATCH,Low-confidence match (34% < threshold),Rabeprazole (0.3405); Montelukast (0.328); Domperidone (0.3192),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,12,Narcodol-5,Not confidently identified,0.4891,NO_CONFIDENT_MATCH,Low-confidence match (48% < threshold),Paracetamol (0.4891); Rabeprazole (0.4002); Pantoprazole (0.379),['LOCAL_LEXICON'],1/3
+prescription_02.jpg,14,Forapointment distalgesic,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_02.jpg,15,Trings 950mg 100mg 30mg 500mg 500mg,Not confidently identified,0.5325,NO_CONFIDENT_MATCH,Low-confidence match (53% < threshold),Metformin (0.5325); Cetirizine (0.51); Neomycin (0.3304),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,2,tab atconate,Not confidently identified,0.5167,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Pantoprazole (0.5167); Amlodipine (0.4828); Diclofenac (0.4703),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,3,Hb13485,Not confidently identified,0.2484,NO_CONFIDENT_MATCH,Low-confidence match (24% < threshold),Rabeprazole (0.2484); Montelukast (0.2192); Ibuprofen (0.1965),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,4,iso mycin-5,Not confidently identified,0.6333,NO_CONFIDENT_MATCH,Low-confidence match (63% < threshold),Neomycin (0.6333); Azithromycin (0.5795); Novobiocin (0.4913),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,5,tab atconatef,Not confidently identified,0.5048,NO_CONFIDENT_MATCH,Low-confidence match (50% < threshold),Pantoprazole (0.5048); Amlodipine (0.4729); Diclofenac (0.4604),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,6,Dipipanone,Not confidently identified,0.61,NO_CONFIDENT_MATCH,Low-confidence match (61% < threshold),Amlodipine (0.61); Domperidone (0.5207); Pantoprazole (0.4822),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,9,fampiget,Not confidently identified,0.5772,NO_CONFIDENT_MATCH,Low-confidence match (57% < threshold),Amlodipine (0.5772); Domperidone (0.4556); Metformin (0.4014),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,10,tab atcomid,Not confidently identified,0.5153,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Metformin (0.5153); Domperidone (0.4539); Neomycin (0.44),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,11,minicope,Not confidently identified,0.4703,NO_CONFIDENT_MATCH,Low-confidence match (47% < threshold),Diclofenac (0.4703); Amlodipine (0.4703); Neomycin (0.4313),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,12,tab redid,Not confidently identified,0.3365,NO_CONFIDENT_MATCH,Low-confidence match (33% < threshold),Neomycin (0.3365); Metformin (0.3109); Ibuprofen (0.3109),['LOCAL_LEXICON'],1/3
+prescription_03.jpg,13,nard,Not confidently identified,0.4828,NO_CONFIDENT_MATCH,Low-confidence match (48% < threshold),Ondem (0.4828); Neomycin (0.2042),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,1,Outpatient Datasheet,Not confidently identified,0.4017,NO_CONFIDENT_MATCH,Low-confidence match (40% < threshold),Cyclopenthiazide (0.4017),['DRUG_BANK_MOCK'],1/3
+prescription_04.jpg,2,tab nims dioxide,Not confidently identified,0.4763,NO_CONFIDENT_MATCH,Low-confidence match (47% < threshold),Amlodipine (0.4763); Doxycycline (0.4639); Domperidone (0.414),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,3,HB1296,Not confidently identified,0.1925,NO_CONFIDENT_MATCH,Low-confidence match (19% < threshold),Ibuprofen (0.1925); Novobiocin (0.1663); Omeprazole (0.1475),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,4,sozczczod,Not confidently identified,0.3709,NO_CONFIDENT_MATCH,Low-confidence match (37% < threshold),Omeprazole (0.3709); Doxycycline (0.3493); Pantoprazole (0.3179),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,5,tab uriguard,Not confidently identified,0.3536,NO_CONFIDENT_MATCH,Low-confidence match (35% < threshold),Rabeprazole (0.3536); Domperidone (0.3411); Ibuprofen (0.3014),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,6,Dipipanone,Not confidently identified,0.61,NO_CONFIDENT_MATCH,Low-confidence match (61% < threshold),Amlodipine (0.61); Domperidone (0.5207); Pantoprazole (0.4822),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,7,Dmithin Madhav Pediatric,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_04.jpg,9,menis,Not confidently identified,0.4448,NO_CONFIDENT_MATCH,Low-confidence match (44% < threshold),Metformin (0.4448); Neomycin (0.3365); Ibuprofen (0.3109),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,10,Icycliclasto and it’s Derivatives,Not confidently identified,0.0,NO_CONFIDENT_MATCH,Low-confidence match (0% < threshold),,[],0/3
+prescription_04.jpg,11,nimsurgical,Not confidently identified,0.4272,NO_CONFIDENT_MATCH,Low-confidence match (42% < threshold),Omeprazole (0.4272); Amoxicillin (0.4216); Pantoprazole (0.3998),['LOCAL_LEXICON'],1/3
+prescription_04.jpg,12,nizetz,Not confidently identified,0.4174,NO_CONFIDENT_MATCH,Low-confidence match (41% < threshold),Ondem (0.4174); Cetirizine (0.3912); Neomycin (0.3429),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,2,Neo mycin-5,Neomycin,0.8396,MATCHED_WITH_REVIEW,"Moderate confidence match (83%), review suggested",Neomycin (0.8396); Metformin (0.5145); Novobiocin (0.5038),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,3,Outpatient Datasheet,Not confidently identified,0.4017,NO_CONFIDENT_MATCH,Low-confidence match (40% < threshold),Cyclopenthiazide (0.4017),['DRUG_BANK_MOCK'],1/3
+prescription_05.jpg,9,Carbutamide,Not confidently identified,0.5114,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Paracetamol (0.5114); Rabeprazole (0.4341); Cetirizine (0.4272),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,10,tab atcomid,Not confidently identified,0.5153,NO_CONFIDENT_MATCH,Low-confidence match (51% < threshold),Metformin (0.5153); Domperidone (0.4539); Neomycin (0.44),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,11,tab covityframe,Not confidently identified,0.4397,NO_CONFIDENT_MATCH,Low-confidence match (43% < threshold),Cetirizine (0.4397); Omeprazole (0.4272); Diclofenac (0.4272),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,12,Zohnt BD X acet-5,Not confidently identified,0.4027,NO_CONFIDENT_MATCH,Low-confidence match (40% < threshold),Montelukast (0.4027); Cyclopenthiazide (0.328); Diclofenac (0.3265),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,13,Oxityl prodine-5,Not confidently identified,0.523,NO_CONFIDENT_MATCH,Low-confidence match (52% < threshold),Doxycycline (0.523); Amoxicillin (0.4691); Amlodipine (0.4643),['LOCAL_LEXICON'],1/3
+prescription_05.jpg,15,Orljnice(2,Not confidently identified,0.4604,NO_CONFIDENT_MATCH,Low-confidence match (46% < threshold),Omeprazole (0.4604); Doxycycline (0.4343); Domperidone (0.4343),['LOCAL_LEXICON'],1/3

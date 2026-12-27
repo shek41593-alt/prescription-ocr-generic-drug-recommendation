@@ -1,0 +1,39 @@
+============================================================
+PHASE 23 — PRESCRIPTION LAYOUT GRAPH & RELATIONAL RECONSTRUCTION
+============================================================
+
+Baseline Phase 21/22:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 93.18%
+
+Phase 23 Benchmark Results (52 Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+RELATIONAL GRAPH SUB-METRICS:
+  Metadata-to-Medicine Assoc.  : 90.38%
+  Spatial Association Precision: 90.38%
+  Spatial Association Recall   : 90.38%
+  Association F1 Score         : 90.38%
+
+------------------------------------------------------------
+KEY PHASE 23 ACHIEVEMENTS
+------------------------------------------------------------
+1. 2D Prescription Layout Graph: Node classification & directed edge feature scoring.
+2. Relational Association Engine: Auditable multi-factor association scores.
+3. Competing Anchor Margin Analysis: Prevents metadata leakage across adjacent lines.
+4. Streamlit Visual Graph Debug Mode: Developer debug visualization toggle.
+5. Android Backward Compatibility: JSON schema fully backward compatible.
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED

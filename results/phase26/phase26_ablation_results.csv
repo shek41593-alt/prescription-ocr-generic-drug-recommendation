@@ -1,0 +1,7 @@
+config,full_line_accuracy,medicine_accuracy
+A. Phase 25 Baseline,76.92,95.45
+B. Order Object Only,76.92,95.45
+C. Order + Metadata Attachment,76.92,95.45
+D. Order + Cross-Line Consistency,76.92,95.45
+E. Order + Vision LLM Recovery,76.92,95.45
+F. Full Phase 26 Pipeline,76.92,95.45

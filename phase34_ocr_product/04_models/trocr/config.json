@@ -1,0 +1,9 @@
+{
+    "model_name": "TrOCR-Base-Handwritten",
+    "image_preprocessing": "Resize 384x384",
+    "maximum_text_length": 512,
+    "train_manifest": "train_manifest.csv",
+    "test_manifest_reference": "../../02_split/test.csv",
+    "seed": 42,
+    "fine_tuning_supported": true
+}

@@ -1,0 +1,229 @@
+﻿============================================================
+PHASE 11 ù TEST SCRIPT
+============================================================
+
+[INFO] Protected test file exists ù will NOT be accessed
+
+[1] AI module load...
+  AI available: False
+  Status: NOT_CONFIGURED
+  Details: AI_API_KEY environment variable not set
+
+[2] Missing API credentials handled safely...
+  Correctly fell back to local: source=LOCAL_ONLY
+  PASS: System handled gracefully
+
+[3] Invalid AI response handling...
+  PASS: Empty response handled
+  PASS: Invalid JSON handled
+  PASS: Out-of-candidate medicine rejected
+  PASS: Medical hallucination flagged
+
+[4] Non-medicine rejection (Step 25)...
+  [PASS] 'Hospital' -> NON_MEDICINE
+  [PASS] 'Sunday holiday' -> NON_MEDICINE
+  [PASS] 'Hb13485' -> NON_MEDICINE
+  [PASS] 'Dr. Methyl' -> NON_MEDICINE
+  [PASS] 'YENEPOYA MEDICAL COLLEGE HOSPITAL' -> NON_MEDICINE
+  [PASS] 'Outpatient Datasheet' -> NON_MEDICINE
+  [PASS] 'Swarthi Health consultants' -> NON_MEDICINE
+  [PASS] 'Consulate physician' -> NON_MEDICINE
+  [PASS] 'Neo mycin' -> MEDICINE
+  [PASS] 'tab uriguard' -> MEDICINE
+  [PASS] 'Neomycin' -> MEDICINE
+  [PASS] 'randomxyz' -> decision=REVIEW
+  [INFO] 'Neo mycin' -> selected=Neomycin, decision=REVIEW
+  NON-MEDICINE TESTS: PASS
+
+[5] PII filtering...
+  [PASS] PII filtered: 'Patient name: John Smith, phone: 9876543...' -> 'Patient [REDACTED] Smith, [REDACTED]...'
+  [PASS] PII filtered: 'john.smith@email.com prescribed Neomycin...' -> '[REDACTED] prescribed Neomycin...'
+  [PASS] PII filtered: 'Mr. Ramesh Kumar 2024-01-15...' -> '[REDACTED] [REDACTED]...'
+  [PASS] Medicine text preserved: 'Neomycin 500mg 1-0-0 x 5d'
+
+[6] No medical values invented...
+  [PASS] strength = Not detected (correct)
+  [PASS] dosage = Not detected (correct)
+  [PASS] duration = Not detected (correct)
+  [PASS] quantity = Not detected (correct)
+  [PASS] frequency = Not detected (correct)
+  [INFO] With OCR evidence -> strength=500mg, freq=1-0-0, dur=x 5d
+
+[7] Confidence policy...
+  [PASS] High confidence (0.95) + strong local (0.93) -> ACCEPT
+  [PASS] High AI confidence + weak local (0.2) -> REVIEW (safety)
+  [PASS] Low confidence (0.50) -> REVIEW
+
+[8] Local matching...
+  [PASS] MATCHED (0.931) -> LOCAL_MATCH: Neomycin
+  [PASS] NO_CONFIDENT_MATCH (0.35) -> needs AI review
+
+[9] Candidate ranking...
+  [PASS] Generated 3 candidates: Neomycin, Metformin, Novobiocin
+  [PASS] Single candidate: Neomycin
+
+[10] Running full Phase 11 pipeline...
+============================================================
+PHASE 11 ù AI-ASSISTED MEDICAL OCR CORRECTION & VALIDATION
+============================================================
+
+AI Status: NOT_CONFIGURED
+  AI_API_KEY environment variable not set
+  Pipeline will continue with LOCAL MATCHING ONLY.
+
+Loading Phase 9C output...
+  Loaded 59 regions from Phase 9C
+Loading Phase 10 output...
+  Loaded 48 records from Phase 10
+
+Processing records...
+  [?] prescription_01.jpg R2: 'Flora Xosco Building Berivatives and Its' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_01.jpg R3: 'tab uriguard from Derivatives' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_01.jpg R5: 'co op atcomad Uadald' -> Ciprofloxacin [HUMAN_REVIEW_REQUIRED] conf=0.3522
+  [?] prescription_01.jpg R6: 'tab teriguard' -> Montelukast [HUMAN_REVIEW_REQUIRED] conf=0.4343
+  [?] prescription_01.jpg R7: 'Griseoceo nard di-5' -> Levocetirizine [HUMAN_REVIEW_REQUIRED] conf=0.3336
+  [?] prescription_01.jpg R8: 'tab uriguard' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3536
+  [?] prescription_01.jpg R9: 'tab uriguardine' -> Cetirizine [HUMAN_REVIEW_REQUIRED] conf=0.5082
+  [?] prescription_01.jpg R10: 'Carbuting Time and ItÆs 200mg 200mg 200r' -> Cyclopenthiazide [HUMAN_REVIEW_REQUIRED] conf=0.2834
+  [?] prescription_01.jpg R12: 'tab atconate' -> Pantoprazole [HUMAN_REVIEW_REQUIRED] conf=0.5167
+  [?] prescription_02.jpg R1: 'Swarthi Health consultants' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_02.jpg R2: 'tab urigu' -> Ibuprofen [HUMAN_REVIEW_REQUIRED] conf=0.3109
+  [?] prescription_02.jpg R4: 'Mr. Seltium 70' -> Montelukast [HUMAN_REVIEW_REQUIRED] conf=0.3823
+  [?] prescription_02.jpg R5: '27f12f23' -> Metformin [HUMAN_REVIEW_REQUIRED] conf=0.2014
+  [?] prescription_02.jpg R6: 'tab distal' -> Diclofenac [HUMAN_REVIEW_REQUIRED] conf=0.4037
+  [?] prescription_02.jpg R7: 'tab propanone Dihydrocodeine' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_02.jpg R8: 'Mkambrazo' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.6043
+  [?] prescription_02.jpg R9: 'labort 20' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3405
+  [?] prescription_02.jpg R10: 'tab narcosyl D' -> Paracetamol [HUMAN_REVIEW_REQUIRED] conf=0.4891
+  [?] prescription_02.jpg R12: 'tab uriguard' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3536
+  [?] prescription_03.jpg R2: 'tab atconate' -> Pantoprazole [HUMAN_REVIEW_REQUIRED] conf=0.5167
+  [?] prescription_03.jpg R4: 'iso mycin-5' -> Neomycin [HUMAN_REVIEW_REQUIRED] conf=0.6333
+  [?] prescription_03.jpg R5: 'tab atconatef' -> Pantoprazole [HUMAN_REVIEW_REQUIRED] conf=0.5048
+  [?] prescription_03.jpg R6: 'tab atcomid' -> Metformin [HUMAN_REVIEW_REQUIRED] conf=0.5153
+  [?] prescription_03.jpg R7: 'tab uriguard' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3536
+  [?] prescription_03.jpg R8: 'Dipipanadihav Pediatric' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_03.jpg R9: 'tab atcomid' -> Metformin [HUMAN_REVIEW_REQUIRED] conf=0.5153
+  [?] prescription_03.jpg R10: 'minicope' -> Diclofenac [HUMAN_REVIEW_REQUIRED] conf=0.4703
+  [?] prescription_03.jpg R11: 'tab redid' -> Neomycin [HUMAN_REVIEW_REQUIRED] conf=0.3365
+  [?] prescription_03.jpg R12: 'nard' -> Ondem [HUMAN_REVIEW_REQUIRED] conf=0.4828
+  [?] prescription_04.jpg R2: 'tab nims dioxide' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.4763
+  [?] prescription_04.jpg R4: 'sozczczod' -> Omeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3709
+  [?] prescription_04.jpg R5: 'Dipipanone' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.6100
+  [?] prescription_04.jpg R6: 'tab uriguard' -> Rabeprazole [HUMAN_REVIEW_REQUIRED] conf=0.3536
+  [?] prescription_04.jpg R7: 'Dipipanone' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.6100
+  [?] prescription_04.jpg R8: 'Dmithin Madhav Pediatric' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_04.jpg R9: 'Neo mycin-3' -> Neomycin [HUMAN_REVIEW_REQUIRED] conf=0.8396
+  [?] prescription_04.jpg R10: 'Icycliclasto and itÆs Derivatives' -> (none) [HUMAN_REVIEW_REQUIRED] conf=0.0000
+  [?] prescription_04.jpg R11: 'nimsurgical' -> Omeprazole [HUMAN_REVIEW_REQUIRED] conf=0.4272
+  [?] prescription_05.jpg R1: 'Dipipanone' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.6100
+  [?] prescription_05.jpg R2: 'Dipipanone' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.6100
+  [?] prescription_05.jpg R4: 'Neo mycin-5' -> Neomycin [HUMAN_REVIEW_REQUIRED] conf=0.8396
+  [?] prescription_05.jpg R5: 'Neo mycin-5' -> Neomycin [HUMAN_REVIEW_REQUIRED] conf=0.8396
+  [?] prescription_05.jpg R6: 'Dipipanone' -> Amlodipine [HUMAN_REVIEW_REQUIRED] conf=0.6100
+  [?] prescription_05.jpg R7: 'Carbutamide' -> Paracetamol [HUMAN_REVIEW_REQUIRED] conf=0.5114
+  [?] prescription_05.jpg R8: 'tab atcomid' -> Metformin [HUMAN_REVIEW_REQUIRED] conf=0.5153
+  [?] prescription_05.jpg R9: 'countryloxone-5' -> Ciprofloxacin [HUMAN_REVIEW_REQUIRED] conf=0.4463
+  [?] prescription_05.jpg R10: 'Zohnt BD X acet-5' -> Montelukast [HUMAN_REVIEW_REQUIRED] conf=0.4027
+  [?] prescription_05.jpg R11: 'Oxityl prodine-5' -> Doxycycline [HUMAN_REVIEW_REQUIRED] conf=0.5230
+  [?] prescription_05.jpg R12: 'Orljnice(2' -> Omeprazole [HUMAN_REVIEW_REQUIRED] conf=0.4604
+
+============================================================
+Writing outputs...
+  CSV: E:\Trocr\results\phase11_ai_validated_prescription.csv
+  JSON: E:\Trocr\results\phase11_ai_validated_prescription.json
+  Review queue: E:\Trocr\results\phase11_human_review.csv (49 items)
+  Comparison: E:\Trocr\results\phase11_comparison.csv
+
+============================================================
+PHASE 11 ù AI-ASSISTED CORRECTION RESULTS
+============================================================
+  Total Ocr Regions: 59
+  Medicine Like Regions: 50
+  Non Medicine Regions: 9
+  Local Matches: 1
+  Ai Reviewed: 49
+  Ai Accepted: 0
+  Human Review Required: 49
+  Rejected: 0
+  Ai Unavailable: 49
+  Ai Cached: 0
+  Dataset Agreement 1: 50
+  Dataset Agreement 2: 0
+  Dataset Agreement 3: 0
+  Avg Local Confidence: 0.4237
+  Avg Ai Confidence: 0.4822
+
+============================================================
+OUTPUT FILES:
+  E:\Trocr\results\phase11_ai_validated_prescription.csv
+  E:\Trocr\results\phase11_ai_validated_prescription.json
+  E:\Trocr\results\phase11_human_review.csv
+  E:\Trocr\results\phase11_comparison.csv
+============================================================
+
+[11] Validating output files...
+  CSV: EXISTS
+  PASS: All 20 required columns present
+  Records: 59
+  JSON: EXISTS
+  Images in JSON: 5
+    prescription_01.jpg: 10 items, 2 context
+    prescription_02.jpg: 10 items, 2 context
+    prescription_03.jpg: 10 items, 2 context
+    prescription_04.jpg: 9 items, 2 context
+    prescription_05.jpg: 11 items, 1 context
+  Review queue: EXISTS
+  Review items: 49
+  Comparison: EXISTS
+  Comparison rows: 59
+
+  Before/After examples:
+    OCR: 'Dr. Methylû' | 9C: Metformin | 11: nan [NON_MEDICINE]
+    OCR: 'Flora Xosco Building Berivatives an' | 9C: nan | 11: nan [HUMAN_REVIEW_REQUIRED]
+    OCR: 'tab uriguard from Derivatives' | 9C: nan | 11: nan [HUMAN_REVIEW_REQUIRED]
+    OCR: 'Neo mycin' | 9C: Neomycin | 11: Neomycin [LOCAL_MATCH]
+    OCR: 'co op atcomad Uadald' | 9C: Ciprofloxacin | 11: Ciprofloxacin [HUMAN_REVIEW_REQUIRED]
+
+  Only test images: PASS
+
+============================================================
+PHASE 11 ù SUCCESS CRITERIA CHECKLIST
+============================================================
+  [X] Protected test untouched
+  [X] AI module loads
+  [X] Missing API credentials handled safely
+  [X] Invalid AI response handled
+  [X] Non-medicine rejection works
+  [X] PII filtering works
+  [X] No medical values invented
+  [X] Confidence policy works
+  [X] Local medicine matching works
+  [X] Candidate ranking works
+  [X] Phase 9C loaded
+  [X] Phase 10 loaded
+  [X] CSV generated
+  [X] JSON generated
+  [X] Human-review queue generated
+  [X] Comparison generated
+
+============================================================
+PHASE 11: PASS
+============================================================
+
+FINAL REPORT:
+  1. Total OCR regions: 59
+  2. Local matches: 1
+  3. AI-reviewed regions: 49
+  4. AI accepted: 0
+  5. Human-review required: 49
+  6. Non-medicine rejected: 9
+  7. AI unavailable/errors: 49
+  8. Dataset agreement: 1/3=50, 2/3=0, 3/3=0
+  9. Avg local confidence: 0.4237
+  10. Avg AI confidence: 0.4822
+
+  Output files:
+    E:\Trocr\results\phase11_ai_validated_prescription.csv
+    E:\Trocr\results\phase11_ai_validated_prescription.json
+    E:\Trocr\results\phase11_human_review.csv
+    E:\Trocr\results\phase11_comparison.csv

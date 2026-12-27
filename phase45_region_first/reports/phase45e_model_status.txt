@@ -1,0 +1,9 @@
+MODEL FAN-OUT & ADAPTER STATUS REPORT
+================================================================================
+TrOCRAdapter      : READY   (Checkpoint: E:\Trocr\best)
+PaddleOCRAdapter  : READY   (Engine: PaddleOCR PP-OCRv5)
+ResNetClassifier  : READY   (Checkpoint: phase45_region_first/classifier_training/best_model.pt)
+CRNNAdapter       : BLOCKED (Status: No trained weights available; graceful fallback)
+DonutAdapter      : BLOCKED (Status: No structural weights available; graceful fallback)
+GLMAdapter        : BLOCKED (Status: No API endpoint available; graceful fallback)
+================================================================================

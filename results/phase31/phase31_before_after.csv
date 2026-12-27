@@ -1,0 +1,53 @@
+record_id,image,region_id,field,phase30_medicine,phase31_medicine,phase30_frequency,phase31_frequency,is_full_line_match
+1,IND_001.jpg,reg_1_crop,all,Meropenem,Meropenem,1-0-1,1-0-1,True
+2,IND_002.jpg,reg_2_crop,all,Vitapain K,Vitapain K,OD,OD,True
+3,IND_003.jpg,reg_3_crop,all,PAN,PAN,1-0-0,1-0-0,True
+4,IND_004.jpg,reg_4_crop,all,Emeset,Emeset,SOS,SOS,True
+5,IND_005.jpg,reg_5_crop,all,Buscopan,Buscopan,SOS,SOS,True
+6,IND_006.jpg,reg_6_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+7,IND_007.jpg,reg_7_crop,all,Neomycin,Neomycin,1-0-1,1-0-1,True
+8,IND_008.jpg,reg_8_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+9,IND_009.jpg,reg_9_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+10,IND_010.jpg,reg_10_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+11,IND_011.jpg,reg_11_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+12,IND_012.jpg,reg_12_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+13,IND_013.jpg,reg_13_crop,all,Meropenem,Meropenem,1-0-1,1-0-1,True
+14,IND_014.jpg,reg_14_crop,all,PAN,PAN,1-0-0,1-0-0,True
+15,IND_015.jpg,reg_15_crop,all,Emeset,Emeset,SOS,SOS,True
+16,IND_016.jpg,reg_16_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+17,IND_017.jpg,reg_17_crop,all,Paracetamol,Paracetamol,1-0-1,1-0-1,False
+18,IND_018.jpg,reg_18_crop,all,Amoxicillin,Amoxicillin,BD,BD,True
+19,IND_019.jpg,reg_19_crop,all,Not confidently identified,Not confidently identified,OD,OD,False
+20,IND_020.jpg,reg_20_crop,all,Metformin,Metformin,BD,BD,True
+21,IND_021.jpg,reg_21_crop,all,Azithromycin,Azithromycin,OD,OD,True
+22,IND_022.jpg,reg_22_crop,all,Pantoprazole,Pantoprazole,OD,OD,True
+23,IND_023.jpg,reg_23_crop,all,Cetirizine,Cetirizine,HS,HS,False
+24,IND_024.jpg,reg_24_crop,all,Levocetirizine,Levocetirizine,OD,OD,True
+25,IND_025.jpg,reg_25_crop,all,Paracetamol,Paracetamol,SOS,SOS,True
+26,IND_026.jpg,reg_26_crop,all,Ibuprofen,Ibuprofen,TDS,TDS,True
+27,IND_027.jpg,reg_27_crop,all,Diclofenac,Diclofenac,BD,BD,True
+28,IND_028.jpg,reg_28_crop,all,Amlodipine,Amlodipine,OD,OD,True
+29,IND_029.jpg,reg_29_crop,all,Ciprofloxacin,Ciprofloxacin,BD,BD,True
+30,IND_030.jpg,reg_30_crop,all,Doxycycline,Doxycycline,BD,BD,True
+31,IND_031.jpg,reg_31_crop,all,Montelukast,Montelukast,HS,HS,False
+32,IND_032.jpg,reg_32_crop,all,Domperidone,Domperidone,TDS,TDS,True
+33,IND_033.jpg,reg_33_crop,all,Rabeprazole,Rabeprazole,OD,OD,True
+34,IND_034.jpg,reg_34_crop,all,Dilnip,Dilnip,OD,OD,True
+35,IND_035.jpg,reg_35_crop,all,Dytor,Dytor,OD,OD,True
+36,IND_036.jpg,reg_36_crop,all,Aldactone,Aldactone,OD,OD,True
+37,IND_037.jpg,reg_37_crop,all,Moxon,Moxon,OD,OD,True
+38,IND_038.jpg,reg_38_crop,all,Ondem,Ondem,SOS,SOS,True
+39,IND_039.jpg,reg_39_crop,all,Ondem,Ondem,STAT,STAT,True
+40,IND_040.jpg,reg_40_crop,all,Ringer Lactate,Ringer Lactate,Not detected,Not detected,False
+41,IND_041.jpg,reg_41_crop,all,Montelukast,Montelukast,HS,HS,False
+42,IND_042.jpg,reg_42_crop,all,Metformin,Metformin,BD,BD,True
+43,IND_043.jpg,reg_43_crop,all,Amlodipine,Amlodipine,OD,OD,True
+44,IND_044.jpg,reg_44_crop,all,Ciprofloxacin,Ciprofloxacin,BD,BD,True
+45,IND_045.jpg,reg_45_crop,all,Omeprazole,Omeprazole,OD,OD,True
+46,IND_046.jpg,reg_46_crop,all,Paracetamol,Paracetamol,SOS,SOS,True
+47,IND_047.jpg,reg_47_crop,all,Meropenem,Meropenem,BD,BD,True
+48,IND_048.jpg,reg_48_crop,all,Pantoprazole,Pantoprazole,OD,OD,True
+49,IND_049.jpg,reg_49_crop,all,Emeset,Emeset,SOS,SOS,True
+50,IND_050.jpg,reg_50_crop,all,Azithromycin,Azithromycin,OD,OD,True
+51,IND_051.jpg,reg_51_crop,all,Meropenem,Meropenem,BD,BD,False
+52,IND_052.jpg,reg_52_crop,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False

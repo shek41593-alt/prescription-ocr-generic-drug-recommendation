@@ -1,0 +1,27 @@
+{
+    "prescription_01.jpg": {
+        "opencv_regions": 1,
+        "paddle_regions": 19,
+        "paddle_regions_reasonable": true
+    },
+    "prescription_02.jpg": {
+        "opencv_regions": 1,
+        "paddle_regions": 13,
+        "paddle_regions_reasonable": true
+    },
+    "prescription_03.jpg": {
+        "opencv_regions": 5,
+        "paddle_regions": 14,
+        "paddle_regions_reasonable": true
+    },
+    "prescription_04.jpg": {
+        "opencv_regions": 3,
+        "paddle_regions": 11,
+        "paddle_regions_reasonable": true
+    },
+    "prescription_05.jpg": {
+        "opencv_regions": 6,
+        "paddle_regions": 17,
+        "paddle_regions_reasonable": true
+    }
+}

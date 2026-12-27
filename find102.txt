@@ -1,0 +1,3 @@
+e:/Trocr\data\external_raw\roboflow_prescriptions\valid\images: 100
+e:/Trocr\data\external_raw\roboflow_prescriptions\valid\labels: 100
+e:/Trocr\data\processed\detection_binary\labels\val: 100

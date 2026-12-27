@@ -1,0 +1,183 @@
+============================================================
+PHASE 14 — PRESCRIPTION RECONSTRUCTION & SAFE RESOLUTION REPORT
+============================================================
+
+1. FAILURE CASE TEST RESULTS (Step 19 Verification)
+------------------------------------------------------------
+OCR Input   : tab dioxip 10mg 150mg
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.4037
+Reason      : Low-confidence database match (40%)
+Candidates  : [{'name': 'Diclofenac', 'score': 0.4037}, {'name': 'Amlodipine', 'score': 0.3912}, {'name': 'Novobiocin', 'score': 0.3912}]
+--------------------------------------------------
+OCR Input   : tab diox and sorbide
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.4838
+Reason      : Low-confidence database match (48%)
+Candidates  : [{'name': 'Domperidone', 'score': 0.4838}, {'name': 'Doxycycline', 'score': 0.431}, {'name': 'Ciprofloxacin', 'score': 0.3971}]
+--------------------------------------------------
+OCR Input   : tab movel az
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.5178
+Reason      : Low-confidence database match (51%)
+Candidates  : [{'name': 'Montelukast', 'score': 0.5178}, {'name': 'Omeprazole', 'score': 0.4716}, {'name': 'Amlodipine', 'score': 0.3787}]
+--------------------------------------------------
+OCR Input   : Alarmid 20-4
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.3893
+Reason      : Low-confidence database match (38%)
+Candidates  : [{'name': 'Paracetamol', 'score': 0.3893}, {'name': 'Domperidone', 'score': 0.3643}, {'name': 'Azithromycin', 'score': 0.3623}]
+--------------------------------------------------
+OCR Input   : IVC. as per Doxycycline
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.3613
+Reason      : Low-confidence database match (36%)
+Candidates  : [{'name': 'Cyclopenthiazide', 'score': 0.3613}]
+--------------------------------------------------
+OCR Input   : Neo mycin-1
+Status      : MATCHED_WITH_REVIEW
+Medicine    : Neomycin
+Confidence  : 0.8396
+Reason      : Moderate confidence match (83%), review suggested
+Candidates  : [{'name': 'Neomycin', 'score': 0.8396}, {'name': 'Metformin', 'score': 0.5145}, {'name': 'Novobiocin', 'score': 0.5038}]
+--------------------------------------------------
+OCR Input   : Tab Acidox 500mg 100mg
+Status      : NO_CONFIDENT_MATCH
+Medicine    : Not confidently identified
+Confidence  : 0.3179
+Reason      : Low-confidence database match (31%)
+Candidates  : [{'name': 'Neomycin', 'score': 0.3179}, {'name': 'Ibuprofen', 'score': 0.3058}, {'name': 'Cetirizine', 'score': 0.2975}]
+--------------------------------------------------
+
+2. IMAGE PRESCRIPTION RECONSTRUCTION RESULTS (Step 20)
+------------------------------------------------------------
+
+Image: prescription_01.jpg
+Processing Time: 180.21s | Regions: 20
+Medications:
+  Line 2 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Carbutamide' | Reason: Low-confidence match (51% < threshold)
+  Line 3 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Flora Xosco Building Berivatives and Its Derivatives-5' | Reason: Low-confidence match (0% < threshold)
+  Line 4 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab uriguard from Derivatives' | Reason: Low-confidence match (0% < threshold)
+  Line 5 | [MATCHED] Neomycin (93%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Neo mycin' | Reason: High confidence database match (93%)
+  Line 6 | [NO_CONFIDENT_MATCH] Not confidently identified (46%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atwood Ucalid' | Reason: Low-confidence match (46% < threshold)
+  Line 11 | [NO_CONFIDENT_MATCH] Not confidently identified (33%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Griseoceo nard di-5' | Reason: Low-confidence match (33% < threshold)
+  Line 14 | [NO_CONFIDENT_MATCH] Not confidently identified (35%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab uriguard' | Reason: Low-confidence match (35% < threshold)
+  Line 15 | [NO_CONFIDENT_MATCH] Not confidently identified (50%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab uriguardine' | Reason: Low-confidence match (50% < threshold)
+  Line 18 | [NO_CONFIDENT_MATCH] Not confidently identified (28%) - Str: 200mg, Freq: Not detected
+    Raw OCR: 'Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm' | Reason: Low-confidence match (28% < threshold)
+  Line 20 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atconate' | Reason: Low-confidence match (51% < threshold)
+==================================================
+
+Image: prescription_02.jpg
+Processing Time: 143.1s | Regions: 16
+Medications:
+  Line 1 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Swasthi Health Consultants' | Reason: Low-confidence match (0% < threshold)
+  Line 2 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'At Road Kasaragod Methyloxide' | Reason: Low-confidence match (0% < threshold)
+  Line 3 | [NO_CONFIDENT_MATCH] Not confidently identified (31%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab urigu' | Reason: Low-confidence match (31% < threshold)
+  Line 4 | [NO_CONFIDENT_MATCH] Not confidently identified (44%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Consulate physician' | Reason: Low-confidence match (44% < threshold)
+  Line 5 | [NO_CONFIDENT_MATCH] Not confidently identified (38%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Mr. Seltium 70' | Reason: Low-confidence match (38% < threshold)
+  Line 8 | [NO_CONFIDENT_MATCH] Not confidently identified (43%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab provas dihyd' | Reason: Low-confidence match (43% < threshold)
+  Line 9 | [NO_CONFIDENT_MATCH] Not confidently identified (60%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Mkambrazo' | Reason: Low-confidence match (60% < threshold)
+  Line 10 | [NO_CONFIDENT_MATCH] Not confidently identified (34%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'labort 20' | Reason: Low-confidence match (34% < threshold)
+  Line 12 | [NO_CONFIDENT_MATCH] Not confidently identified (48%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Narcodol-5' | Reason: Low-confidence match (48% < threshold)
+  Line 14 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Forapointment distalgesic' | Reason: Low-confidence match (0% < threshold)
+  Line 15 | [NO_CONFIDENT_MATCH] Not confidently identified (53%) - Str: 950mg, Freq: Not detected
+    Raw OCR: 'Trings 950mg 100mg 30mg 500mg 500mg' | Reason: Low-confidence match (53% < threshold)
+==================================================
+
+Image: prescription_03.jpg
+Processing Time: 476.79s | Regions: 13
+Medications:
+  Line 2 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atconate' | Reason: Low-confidence match (51% < threshold)
+  Line 3 | [NO_CONFIDENT_MATCH] Not confidently identified (24%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Hb13485' | Reason: Low-confidence match (24% < threshold)
+  Line 4 | [NO_CONFIDENT_MATCH] Not confidently identified (63%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'iso mycin-5' | Reason: Low-confidence match (63% < threshold)
+  Line 5 | [NO_CONFIDENT_MATCH] Not confidently identified (50%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atconatef' | Reason: Low-confidence match (50% < threshold)
+  Line 6 | [NO_CONFIDENT_MATCH] Not confidently identified (61%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Dipipanone' | Reason: Low-confidence match (61% < threshold)
+  Line 9 | [NO_CONFIDENT_MATCH] Not confidently identified (57%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'fampiget' | Reason: Low-confidence match (57% < threshold)
+  Line 10 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atcomid' | Reason: Low-confidence match (51% < threshold)
+  Line 11 | [NO_CONFIDENT_MATCH] Not confidently identified (47%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'minicope' | Reason: Low-confidence match (47% < threshold)
+  Line 12 | [NO_CONFIDENT_MATCH] Not confidently identified (33%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab redid' | Reason: Low-confidence match (33% < threshold)
+  Line 13 | [NO_CONFIDENT_MATCH] Not confidently identified (48%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'nard' | Reason: Low-confidence match (48% < threshold)
+==================================================
+
+Image: prescription_04.jpg
+Processing Time: 105.71s | Regions: 12
+Medications:
+  Line 1 | [NO_CONFIDENT_MATCH] Not confidently identified (40%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Outpatient Datasheet' | Reason: Low-confidence match (40% < threshold)
+  Line 2 | [NO_CONFIDENT_MATCH] Not confidently identified (47%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab nims dioxide' | Reason: Low-confidence match (47% < threshold)
+  Line 3 | [NO_CONFIDENT_MATCH] Not confidently identified (19%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'HB1296' | Reason: Low-confidence match (19% < threshold)
+  Line 4 | [NO_CONFIDENT_MATCH] Not confidently identified (37%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'sozczczod' | Reason: Low-confidence match (37% < threshold)
+  Line 5 | [NO_CONFIDENT_MATCH] Not confidently identified (35%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab uriguard' | Reason: Low-confidence match (35% < threshold)
+  Line 6 | [NO_CONFIDENT_MATCH] Not confidently identified (61%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Dipipanone' | Reason: Low-confidence match (61% < threshold)
+  Line 7 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Dmithin Madhav Pediatric' | Reason: Low-confidence match (0% < threshold)
+  Line 9 | [NO_CONFIDENT_MATCH] Not confidently identified (44%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'menis' | Reason: Low-confidence match (44% < threshold)
+  Line 10 | [NO_CONFIDENT_MATCH] Not confidently identified (0%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Icycliclasto and it’s Derivatives' | Reason: Low-confidence match (0% < threshold)
+  Line 11 | [NO_CONFIDENT_MATCH] Not confidently identified (42%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'nimsurgical' | Reason: Low-confidence match (42% < threshold)
+  Line 12 | [NO_CONFIDENT_MATCH] Not confidently identified (41%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'nizetz' | Reason: Low-confidence match (41% < threshold)
+==================================================
+
+Image: prescription_05.jpg
+Processing Time: 880.47s | Regions: 15
+Medications:
+  Line 2 | [MATCHED_WITH_REVIEW] Neomycin (83%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Neo mycin-5' | Reason: Moderate confidence match (83%), review suggested
+  Line 3 | [NO_CONFIDENT_MATCH] Not confidently identified (40%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Outpatient Datasheet' | Reason: Low-confidence match (40% < threshold)
+  Line 9 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Carbutamide' | Reason: Low-confidence match (51% < threshold)
+  Line 10 | [NO_CONFIDENT_MATCH] Not confidently identified (51%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab atcomid' | Reason: Low-confidence match (51% < threshold)
+  Line 11 | [NO_CONFIDENT_MATCH] Not confidently identified (43%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'tab covityframe' | Reason: Low-confidence match (43% < threshold)
+  Line 12 | [NO_CONFIDENT_MATCH] Not confidently identified (40%) - Str: Not detected, Freq: BD
+    Raw OCR: 'Zohnt BD X acet-5' | Reason: Low-confidence match (40% < threshold)
+  Line 13 | [NO_CONFIDENT_MATCH] Not confidently identified (52%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Oxityl prodine-5' | Reason: Low-confidence match (52% < threshold)
+  Line 15 | [NO_CONFIDENT_MATCH] Not confidently identified (46%) - Str: Not detected, Freq: Not detected
+    Raw OCR: 'Orljnice(2' | Reason: Low-confidence match (46% < threshold)
+==================================================

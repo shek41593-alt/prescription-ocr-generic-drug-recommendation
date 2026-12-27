@@ -1,0 +1,145 @@
+============================================================
+PHASE 35 TRAINING REPORT
+============================================================
+
+Environment:
+GPU: NOT_READY
+GPU Names: NONE DETECTED
+VRAM: N/A
+CUDA: NONE
+PyTorch: 2.11.0+cpu
+PyTorch Build: cpu
+Transformers: 5.6.0
+System RAM: 7.34 GB
+Disk Free: 113.46 GB
+
+============================================================
+CRITICAL BLOCKER
+============================================================
+
+GPU_STATUS = NOT_READY
+
+The installed PyTorch is a CPU-ONLY build (2.11.0+cpu).
+No CUDA GPU was detected.
+Phase 35 official GPU training CANNOT proceed in this environment.
+
+Per Phase 35 rules:
+"If a suitable CUDA GPU is unavailable: STOP BEFORE TRAINING."
+"Do not silently fall back to CPU for full training."
+"The official Phase-35 experiment requires GPU-enabled training."
+
+TRAINING WAS NOT ATTEMPTED.
+
+------------------------------------------------------------
+DATA
+------------------------------------------------------------
+
+Original training:
+1867
+
+Augmented training:
+1867
+
+Total prepared training:
+3734
+
+Locked test:
+467
+
+Protected test:
+32
+
+------------------------------------------------------------
+TrOCR
+------------------------------------------------------------
+
+Status: BLOCKED_NO_GPU
+Training epochs: 0
+Best checkpoint: NONE
+Final checkpoint: NONE
+Training loss: N/A
+Internal validation loss: N/A
+CER: N/A
+WER: N/A
+Exact Match: N/A
+
+NaN/Inf events: N/A
+OOM events: N/A
+
+Planned configuration saved to:
+E:\Trocr\phase35_training\trocr\config.json
+
+------------------------------------------------------------
+CRNN + CTC
+------------------------------------------------------------
+
+Status: BLOCKED_NO_GPU
+Training epochs: 0
+Best checkpoint: NONE
+Final checkpoint: NONE
+Training loss: N/A
+Internal validation loss: N/A
+CER: N/A
+WER: N/A
+Exact Match: N/A
+
+NaN/Inf events: N/A
+OOM events: N/A
+
+Planned configuration saved to:
+E:\Trocr\phase35_training\crnn_ctc\config.json
+
+------------------------------------------------------------
+FINAL TEST
+------------------------------------------------------------
+
+NOT PERFORMED — training did not execute.
+
+------------------------------------------------------------
+PROTECTION
+------------------------------------------------------------
+
+Test modified:
+NO
+
+Protected resources modified:
+NO
+
+Legacy checkpoints modified:
+NO
+
+E:\Trocr\best modified:
+NO
+
+E:\Trocr\data\ground_truth modified:
+NO
+
+GLM-OCR trained:
+NO
+
+PP-OCRv5 trained:
+NO
+
+Donut trained:
+NO
+
+------------------------------------------------------------
+RESOLUTION OPTIONS
+------------------------------------------------------------
+
+To proceed with Phase 35, one of the following is required:
+
+OPTION A: Install PyTorch with CUDA support
+  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+  (Requires an NVIDIA GPU with compatible drivers)
+
+OPTION B: Use a cloud GPU environment
+  Transfer the Phase-34 dataset and Phase-35 configs to a
+  GPU-enabled environment (Kaggle, Colab, AWS, etc.)
+
+OPTION C: Use the project's existing Kaggle integration
+  The project already contains kaggle_medicine_loader.py and
+  check_kaggle_environment.py, suggesting prior Kaggle usage.
+  Upload Phase-34 data to Kaggle and run training there.
+
+============================================================

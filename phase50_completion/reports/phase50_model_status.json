@@ -1,0 +1,46 @@
+{
+  "architecture": "Five-Model Prescription OCR Architecture",
+  "models": {
+    "TrOCR": {
+      "name": "TrOCR Handwritten Optical Character Recognition",
+      "status": "READY",
+      "load_count": 1,
+      "role": "Primary Handwritten Text Recognition",
+      "checkpoint": "E:\\Trocr\\best",
+      "sha256": "1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9",
+      "verified": true
+    },
+    "PaddleOCR": {
+      "name": "PaddleOCR Printed Text Engine",
+      "status": "READY",
+      "load_count": 1,
+      "role": "Printed Text & Structural Complementary OCR",
+      "verified": true
+    },
+    "ResNet_Region_Classifier": {
+      "name": "Line-Aware ResNet Region Type Classifier",
+      "status": "READY",
+      "load_count": 1,
+      "role": "Handwritten vs Printed vs Other Non-Text Routing",
+      "verified": true
+    },
+    "CRNN": {
+      "name": "Convolutional Recurrent Neural Network",
+      "status": "BLOCKED",
+      "reason": "Weights not present in production environment. Adapter interface prepared for future activation.",
+      "verified": false
+    },
+    "Donut": {
+      "name": "Donut Vision Encoder-Decoder Transformer",
+      "status": "BLOCKED",
+      "reason": "Weights not present in production environment. Adapter interface prepared for future activation.",
+      "verified": false
+    },
+    "GLM_4V": {
+      "name": "GLM-4V Multimodal Context VLM",
+      "status": "BLOCKED",
+      "reason": "Weights not present in production environment. Adapter interface prepared for future activation.",
+      "verified": false
+    }
+  }
+}

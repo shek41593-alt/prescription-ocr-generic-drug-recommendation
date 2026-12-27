@@ -1,0 +1,1786 @@
+{
+  "document_id": "IND_0005",
+  "original_image": "data/indian_domain/clean\\IND_0005.jpg",
+  "total_regions": 123,
+  "lines": [
+    {
+      "line_id": "line_001",
+      "bbox": [
+        1,
+        19,
+        590,
+        63
+      ],
+      "line_text": "YENEPOYA Medical",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0005_r003",
+          "bbox": [
+            1,
+            19,
+            18,
+            63
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r002",
+          "bbox": [
+            50,
+            19,
+            590,
+            63
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "YENEPOYA Medical"
+        },
+        {
+          "region_id": "IND_0005_r001",
+          "bbox": [
+            195,
+            44,
+            560,
+            61
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_002",
+      "bbox": [
+        0,
+        54,
+        483,
+        79
+      ],
+      "line_text": "",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0005_r005",
+          "bbox": [
+            0,
+            67,
+            17,
+            79
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r000",
+          "bbox": [
+            195,
+            54,
+            321,
+            63
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r004",
+          "bbox": [
+            195,
+            67,
+            483,
+            79
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_003",
+      "bbox": [
+        0,
+        82,
+        590,
+        112
+      ],
+      "line_text": "5582932",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0005_r007",
+          "bbox": [
+            0,
+            82,
+            16,
+            93
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r009",
+          "bbox": [
+            0,
+            101,
+            15,
+            112
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r006",
+          "bbox": [
+            195,
+            82,
+            423,
+            93
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r008",
+          "bbox": [
+            522,
+            101,
+            590,
+            112
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "5582932"
+        }
+      ]
+    },
+    {
+      "line_id": "line_004",
+      "bbox": [
+        0,
+        117,
+        590,
+        152
+      ],
+      "line_text": "ICU-DOCTOR'S RECORD & PROGRESS NOTES",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0005_r014",
+          "bbox": [
+            0,
+            117,
+            15,
+            152
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r012",
+          "bbox": [
+            82,
+            125,
+            498,
+            146
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "ICU-DOCTOR'S RECORD & PROGRESS NOTES"
+        },
+        {
+          "region_id": "IND_0005_r013",
+          "bbox": [
+            516,
+            117,
+            590,
+            127
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r011",
+          "bbox": [
+            517,
+            129,
+            590,
+            140
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_005",
+      "bbox": [
+        41,
+        143,
+        590,
+        227
+      ],
+      "line_text": "DATE/TIME CLINICAL NOTES AND ADVICE INV 2ri26 poyt ey od",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0005_r018",
+          "bbox": [
+            41,
+            164,
+            590,
+            227
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "DATE/TIME CLINICAL NOTES AND ADVICE INV 2ri26 poyt ey od"
+        },
+        {
+          "region_id": "IND_0005_r010",
+          "bbox": [
+            519,
+            143,
+            590,
+            152
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_006",
+      "bbox": [
+        267,
+        204,
+        417,
+        224
+      ],
+      "line_text": "oyt",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0005_r017",
+          "bbox": [
+            267,
+            204,
+            323,
+            223
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "oyt"
+        },
+        {
+          "region_id": "IND_0005_r016",
+          "bbox": [
+            323,
+            204,
+            357,
+            224
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r015",
+          "bbox": [
+            359,
+            205,
+            417,
+            218
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_007",
+      "bbox": [
+        40,
+        230,
+        549,
+        253
+      ],
+      "line_text": "",
+      "region_count": 6,
+      "regions": [
+        {
+          "region_id": "IND_0005_r024",
+          "bbox": [
+            40,
+            230,
+            57,
+            253
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r023",
+          "bbox": [
+            72,
+            230,
+            125,
+            253
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r019",
+          "bbox": [
+            290,
+            234,
+            337,
+            250
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r022",
+          "bbox": [
+            339,
+            230,
+            378,
+            247
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r020",
+          "bbox": [
+            381,
+            232,
+            422,
+            247
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r021",
+          "bbox": [
+            531,
+            230,
+            549,
+            253
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_008",
+      "bbox": [
+        0,
+        263,
+        550,
+        314
+      ],
+      "line_text": "MIXED_REVIEW_REQUIRED",
+      "region_count": 9,
+      "regions": [
+        {
+          "region_id": "IND_0005_r029",
+          "bbox": [
+            0,
+            263,
+            56,
+            286
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r036",
+          "bbox": [
+            0,
+            287,
+            61,
+            308
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r035",
+          "bbox": [
+            106,
+            287,
+            123,
+            314
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r028",
+          "bbox": [
+            107,
+            263,
+            124,
+            286
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r027",
+          "bbox": [
+            294,
+            263,
+            362,
+            286
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r026",
+          "bbox": [
+            369,
+            263,
+            403,
+            279
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r034",
+          "bbox": [
+            372,
+            287,
+            455,
+            308
+          ],
+          "region_type": "MIXED",
+          "candidate_text": "MIXED_REVIEW_REQUIRED"
+        },
+        {
+          "region_id": "IND_0005_r025",
+          "bbox": [
+            532,
+            263,
+            550,
+            286
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r033",
+          "bbox": [
+            533,
+            287,
+            550,
+            314
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_009",
+      "bbox": [
+        276,
+        290,
+        512,
+        314
+      ],
+      "line_text": "",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0005_r030",
+          "bbox": [
+            276,
+            296,
+            329,
+            314
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r031",
+          "bbox": [
+            330,
+            291,
+            367,
+            308
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r032",
+          "bbox": [
+            457,
+            290,
+            512,
+            303
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_010",
+      "bbox": [
+        36,
+        321,
+        552,
+        363
+      ],
+      "line_text": "",
+      "region_count": 11,
+      "regions": [
+        {
+          "region_id": "IND_0005_r047",
+          "bbox": [
+            36,
+            338,
+            54,
+            363
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r041",
+          "bbox": [
+            37,
+            321,
+            54,
+            337
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r046",
+          "bbox": [
+            104,
+            338,
+            122,
+            363
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r040",
+          "bbox": [
+            105,
+            321,
+            122,
+            337
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r039",
+          "bbox": [
+            283,
+            321,
+            325,
+            337
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r042",
+          "bbox": [
+            300,
+            343,
+            338,
+            362
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r038",
+          "bbox": [
+            329,
+            321,
+            409,
+            337
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r043",
+          "bbox": [
+            339,
+            340,
+            373,
+            358
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r045",
+          "bbox": [
+            380,
+            338,
+            434,
+            363
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r037",
+          "bbox": [
+            534,
+            321,
+            551,
+            337
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r044",
+          "bbox": [
+            535,
+            338,
+            552,
+            363
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_011",
+      "bbox": [
+        35,
+        388,
+        552,
+        403
+      ],
+      "line_text": "",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0005_r051",
+          "bbox": [
+            35,
+            388,
+            52,
+            403
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r050",
+          "bbox": [
+            103,
+            388,
+            120,
+            403
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r049",
+          "bbox": [
+            284,
+            388,
+            332,
+            403
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r048",
+          "bbox": [
+            536,
+            388,
+            552,
+            403
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_012",
+      "bbox": [
+        34,
+        424,
+        553,
+        450
+      ],
+      "line_text": "",
+      "region_count": 8,
+      "regions": [
+        {
+          "region_id": "IND_0005_r059",
+          "bbox": [
+            34,
+            424,
+            51,
+            450
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r058",
+          "bbox": [
+            102,
+            424,
+            119,
+            450
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r057",
+          "bbox": [
+            170,
+            424,
+            207,
+            448
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r055",
+          "bbox": [
+            213,
+            426,
+            280,
+            449
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r054",
+          "bbox": [
+            294,
+            427,
+            363,
+            450
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r053",
+          "bbox": [
+            373,
+            427,
+            401,
+            441
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r052",
+          "bbox": [
+            403,
+            427,
+            464,
+            446
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r056",
+          "bbox": [
+            536,
+            424,
+            553,
+            450
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_013",
+      "bbox": [
+        33,
+        459,
+        554,
+        484
+      ],
+      "line_text": "Mero",
+      "region_count": 8,
+      "regions": [
+        {
+          "region_id": "IND_0005_r067",
+          "bbox": [
+            33,
+            459,
+            50,
+            484
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r066",
+          "bbox": [
+            101,
+            459,
+            118,
+            484
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r065",
+          "bbox": [
+            166,
+            459,
+            202,
+            484
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r060",
+          "bbox": [
+            215,
+            464,
+            272,
+            476
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Mero"
+        },
+        {
+          "region_id": "IND_0005_r062",
+          "bbox": [
+            292,
+            461,
+            322,
+            474
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r061",
+          "bbox": [
+            323,
+            463,
+            392,
+            474
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r064",
+          "bbox": [
+            392,
+            459,
+            471,
+            473
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r063",
+          "bbox": [
+            537,
+            459,
+            554,
+            484
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_014",
+      "bbox": [
+        32,
+        491,
+        555,
+        516
+      ],
+      "line_text": "",
+      "region_count": 5,
+      "regions": [
+        {
+          "region_id": "IND_0005_r072",
+          "bbox": [
+            32,
+            491,
+            49,
+            516
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r071",
+          "bbox": [
+            100,
+            491,
+            118,
+            516
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r069",
+          "bbox": [
+            192,
+            492,
+            271,
+            516
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r068",
+          "bbox": [
+            274,
+            494,
+            416,
+            516
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r070",
+          "bbox": [
+            537,
+            491,
+            555,
+            516
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_015",
+      "bbox": [
+        31,
+        526,
+        555,
+        551
+      ],
+      "line_text": "",
+      "region_count": 6,
+      "regions": [
+        {
+          "region_id": "IND_0005_r078",
+          "bbox": [
+            31,
+            526,
+            48,
+            551
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r077",
+          "bbox": [
+            99,
+            526,
+            116,
+            551
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r073",
+          "bbox": [
+            195,
+            530,
+            239,
+            551
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r074",
+          "bbox": [
+            244,
+            528,
+            346,
+            544
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r076",
+          "bbox": [
+            366,
+            526,
+            427,
+            542
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r075",
+          "bbox": [
+            538,
+            526,
+            555,
+            551
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_016",
+      "bbox": [
+        0,
+        556,
+        590,
+        646
+      ],
+      "line_text": "",
+      "region_count": 9,
+      "regions": [
+        {
+          "region_id": "IND_0005_r096",
+          "bbox": [
+            0,
+            556,
+            67,
+            583
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r088",
+          "bbox": [
+            0,
+            579,
+            79,
+            622
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r095",
+          "bbox": [
+            96,
+            556,
+            115,
+            646
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r090",
+          "bbox": [
+            193,
+            558,
+            238,
+            581
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r092",
+          "bbox": [
+            248,
+            557,
+            296,
+            573
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r091",
+          "bbox": [
+            314,
+            557,
+            344,
+            587
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r089",
+          "bbox": [
+            353,
+            560,
+            380,
+            573
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r094",
+          "bbox": [
+            393,
+            556,
+            490,
+            573
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r093",
+          "bbox": [
+            496,
+            556,
+            590,
+            646
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_017",
+      "bbox": [
+        201,
+        586,
+        490,
+        615
+      ],
+      "line_text": "",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0005_r087",
+          "bbox": [
+            201,
+            586,
+            245,
+            615
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r085",
+          "bbox": [
+            257,
+            591,
+            345,
+            609
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r084",
+          "bbox": [
+            347,
+            596,
+            378,
+            607
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r086",
+          "bbox": [
+            392,
+            590,
+            490,
+            605
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_018",
+      "bbox": [
+        33,
+        619,
+        486,
+        646
+      ],
+      "line_text": "Dxa",
+      "region_count": 5,
+      "regions": [
+        {
+          "region_id": "IND_0005_r079",
+          "bbox": [
+            33,
+            623,
+            63,
+            644
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r082",
+          "bbox": [
+            209,
+            622,
+            259,
+            646
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r083",
+          "bbox": [
+            272,
+            619,
+            333,
+            635
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Dxa"
+        },
+        {
+          "region_id": "IND_0005_r081",
+          "bbox": [
+            334,
+            622,
+            407,
+            645
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r080",
+          "bbox": [
+            423,
+            622,
+            486,
+            637
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_019",
+      "bbox": [
+        25,
+        650,
+        557,
+        692
+      ],
+      "line_text": "Nohowli Budent",
+      "region_count": 7,
+      "regions": [
+        {
+          "region_id": "IND_0005_r104",
+          "bbox": [
+            25,
+            650,
+            44,
+            692
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r103",
+          "bbox": [
+            94,
+            650,
+            112,
+            692
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r100",
+          "bbox": [
+            247,
+            651,
+            296,
+            673
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r099",
+          "bbox": [
+            310,
+            651,
+            436,
+            668
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Nohowli"
+        },
+        {
+          "region_id": "IND_0005_r098",
+          "bbox": [
+            368,
+            673,
+            454,
+            692
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Budent"
+        },
+        {
+          "region_id": "IND_0005_r102",
+          "bbox": [
+            445,
+            650,
+            528,
+            692
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r101",
+          "bbox": [
+            540,
+            650,
+            557,
+            692
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_020",
+      "bbox": [
+        22,
+        676,
+        558,
+        741
+      ],
+      "line_text": "VC NeS MIXED_REVIEW_REQUIRED",
+      "region_count": 5,
+      "regions": [
+        {
+          "region_id": "IND_0005_r112",
+          "bbox": [
+            22,
+            699,
+            41,
+            741
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r111",
+          "bbox": [
+            92,
+            699,
+            110,
+            741
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r110",
+          "bbox": [
+            265,
+            699,
+            349,
+            721
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "VC"
+        },
+        {
+          "region_id": "IND_0005_r097",
+          "bbox": [
+            309,
+            676,
+            363,
+            692
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "NeS"
+        },
+        {
+          "region_id": "IND_0005_r109",
+          "bbox": [
+            455,
+            699,
+            558,
+            741
+          ],
+          "region_type": "MIXED",
+          "candidate_text": "MIXED_REVIEW_REQUIRED"
+        }
+      ]
+    },
+    {
+      "line_id": "line_021",
+      "bbox": [
+        355,
+        703,
+        590,
+        741
+      ],
+      "line_text": "DN",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0005_r108",
+          "bbox": [
+            355,
+            703,
+            404,
+            719
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "DN"
+        },
+        {
+          "region_id": "IND_0005_r105",
+          "bbox": [
+            355,
+            727,
+            395,
+            737
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r107",
+          "bbox": [
+            406,
+            704,
+            457,
+            741
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r106",
+          "bbox": [
+            572,
+            719,
+            590,
+            734
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_022",
+      "bbox": [
+        0,
+        742,
+        590,
+        780
+      ],
+      "line_text": "",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0005_r117",
+          "bbox": [
+            0,
+            742,
+            590,
+            780
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r115",
+          "bbox": [
+            354,
+            747,
+            389,
+            758
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r116",
+          "bbox": [
+            397,
+            742,
+            432,
+            767
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_023",
+      "bbox": [
+        67,
+        775,
+        590,
+        805
+      ],
+      "line_text": "Medication/Immunzation./Pain.Manaaem rd (lf Applicable):At admission relating to Care Plan /Care Plan Changes/Be",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0005_r113",
+          "bbox": [
+            67,
+            789,
+            359,
+            805
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "Medication/Immunzation./Pain.Manaaem"
+        },
+        {
+          "region_id": "IND_0005_r114",
+          "bbox": [
+            98,
+            775,
+            590,
+            797
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "rd (lf Applicable):At admission relating to Care Plan /Care Plan Changes/Be"
+        }
+      ]
+    },
+    {
+      "line_id": "line_024",
+      "bbox": [
+        267,
+        815,
+        406,
+        831
+      ],
+      "line_text": "",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0005_r119",
+          "bbox": [
+            267,
+            815,
+            336,
+            831
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r118",
+          "bbox": [
+            358,
+            815,
+            406,
+            831
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_025",
+      "bbox": [
+        13,
+        846,
+        590,
+        920
+      ],
+      "line_text": "",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0005_r122",
+          "bbox": [
+            13,
+            846,
+            590,
+            920
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0005_r121",
+          "bbox": [
+            534,
+            861,
+            590,
+            870
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_026",
+      "bbox": [
+        0,
+        899,
+        18,
+        920
+      ],
+      "line_text": "",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0005_r120",
+          "bbox": [
+            0,
+            899,
+            18,
+            920
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    }
+  ],
+  "medicines": [
+    {
+      "ocr_text": "YENEPOYA Medical",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9918515086174011
+    },
+    {
+      "ocr_text": "5582932",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9921612739562988
+    },
+    {
+      "ocr_text": "ICU-DOCTOR'S RECORD & PROGRESS NOTES",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9317677617073059
+    },
+    {
+      "ocr_text": "oyt",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5907730460166931
+    },
+    {
+      "ocr_text": "DATE/TIME CLINICAL NOTES AND ADVICE INV 2ri26 poyt ey od",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8487275004386902
+    },
+    {
+      "ocr_text": "Mero",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.6218939423561096
+    },
+    {
+      "ocr_text": "Dxa",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7732453346252441
+    },
+    {
+      "ocr_text": "NeS",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5794135928153992
+    },
+    {
+      "ocr_text": "Budent",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "REVIEW_REQUIRED",
+      "confidence": 0.8642711639404297
+    },
+    {
+      "ocr_text": "Nohowli",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7706475257873535
+    },
+    {
+      "ocr_text": "DN",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.6652360558509827
+    },
+    {
+      "ocr_text": "VC",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5557759404182434
+    },
+    {
+      "ocr_text": "Medication/Immunzation./Pain.Manaaem",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8989771604537964
+    },
+    {
+      "ocr_text": "rd (lf Applicable):At admission relating to Care Plan /Care Plan Changes/Be",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9376792311668396
+    }
+  ],
+  "cost_layer": "PRICE_DATA_UNAVAILABLE",
+  "pharmacy_layer": "PHARMACY_DATA_UNAVAILABLE"
+}

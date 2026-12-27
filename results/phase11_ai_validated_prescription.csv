@@ -1,0 +1,70 @@
+image,region_id,original_ocr,clean_ocr,local_candidate,local_confidence,ai_candidate,ai_confidence,final_medicine,final_confidence,dataset_agreement,dataset_sources,strength,dosage,frequency,duration,quantity,decision,status,evidence
+prescription_01.jpg,1,Dr. Methyl–,Dr. Methyl–,Metformin,0.4442,,0.0,,0.0,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Dr. Methyl–
+prescription_01.jpg,2,Flora Xosco Building Berivatives and Its Derivatives-5,Flora Xosco Building Berivatives and Its Derivatives-5,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Flora Xosco Building Berivatives and Its Derivatives-5
+prescription_01.jpg,3,tab uriguard from Derivatives,tab uriguard from Derivatives,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguard from Derivatives
+prescription_01.jpg,4,Neo mycin,Neo mycin,Neomycin,0.931,,0.0,Neomycin,0.931,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,ACCEPT,LOCAL_MATCH,Neo mycin
+prescription_01.jpg,5,co op atcomad Uadald,co op atcomad Uadald,Ciprofloxacin,0.3522,Ciprofloxacin,0.3522,Ciprofloxacin,0.3522,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,co op atcomad Uadald
+prescription_01.jpg,6,tab teriguard,tab teriguard,Montelukast,0.4343,Montelukast,0.4343,Montelukast,0.4343,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab teriguard
+prescription_01.jpg,7,Griseoceo nard di-5,Griseoceo nard di-5,Levocetirizine,0.3336,Levocetirizine,0.3336,Levocetirizine,0.3336,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Griseoceo nard di-5
+prescription_01.jpg,8,tab uriguard,tab uriguard,Rabeprazole,0.3536,Rabeprazole,0.3536,Rabeprazole,0.3536,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguard
+prescription_01.jpg,9,tab uriguardine,tab uriguardine,Cetirizine,0.5082,Cetirizine,0.5082,Cetirizine,0.5082,1/3,['LOCAL_LEXICON'],200mg,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguardine
+prescription_01.jpg,10,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm,Cyclopenthiazide,0.2834,Cyclopenthiazide,0.2834,Cyclopenthiazide,0.2834,1/3,['DRUG_BANK_MOCK'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm
+prescription_01.jpg,11,Sunday holiday,Sunday holiday,Doxycycline,0.3603,,0.0,,0.0,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Sunday holiday
+prescription_01.jpg,12,tab atconate,tab atconate,Pantoprazole,0.5167,Pantoprazole,0.5167,Pantoprazole,0.5167,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atconate
+prescription_02.jpg,1,Swarthi Health consultants,Swarthi Health consultants,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Swarthi Health consultants
+prescription_02.jpg,2,tab urigu,tab urigu,Ibuprofen,0.3109,Ibuprofen,0.3109,Ibuprofen,0.3109,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab urigu
+prescription_02.jpg,3,Consulate physician,Consulate physician,Cyclopenthiazide,0.4401,,0.0,,0.0,1/3,['DRUG_BANK_MOCK'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Consulate physician
+prescription_02.jpg,4,Mr. Seltium 70,Mr. Seltium 70,Montelukast,0.3823,Montelukast,0.3823,Montelukast,0.3823,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Mr. Seltium 70
+prescription_02.jpg,5,27f12f23,27f12f23,Metformin,0.2014,Metformin,0.2014,Metformin,0.2014,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,27f12f23
+prescription_02.jpg,6,tab distal,tab distal,Diclofenac,0.4037,Diclofenac,0.4037,Diclofenac,0.4037,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab distal
+prescription_02.jpg,7,tab propanone Dihydrocodeine,tab propanone Dihydrocodeine,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab propanone Dihydrocodeine
+prescription_02.jpg,8,Mkambrazo,Mkambrazo,Rabeprazole,0.6043,Rabeprazole,0.6043,Rabeprazole,0.6043,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Mkambrazo
+prescription_02.jpg,9,labort 20,labort 20,Rabeprazole,0.3405,Rabeprazole,0.3405,Rabeprazole,0.3405,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,labort 20
+prescription_02.jpg,10,tab narcosyl D,tab narcosyl D,Paracetamol,0.4891,Paracetamol,0.4891,Paracetamol,0.4891,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab narcosyl D
+prescription_02.jpg,11,Forapointment distalgesic,Forapointment distalgesic,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Forapointment distalgesic
+prescription_02.jpg,12,tab uriguard,tab uriguard,Rabeprazole,0.3536,Rabeprazole,0.3536,Rabeprazole,0.3536,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguard
+prescription_03.jpg,1,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL",YENEPOYA MEDICAL COLLEGE HOSPITAL CLINICAL NOTESANDADVICE YENICAL NOTES AND ADVICE CLINVESTIGATIONS CLINEPOYA CL,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL"
+prescription_03.jpg,2,tab atconate,tab atconate,Pantoprazole,0.5167,Pantoprazole,0.5167,Pantoprazole,0.5167,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atconate
+prescription_03.jpg,3,Hb13485,Hb13485,Rabeprazole,0.2484,,0.0,,0.0,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Hb13485
+prescription_03.jpg,4,iso mycin-5,iso mycin-5,Neomycin,0.6333,Neomycin,0.6333,Neomycin,0.6333,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,iso mycin-5
+prescription_03.jpg,5,tab atconatef,tab atconatef,Pantoprazole,0.5048,Pantoprazole,0.5048,Pantoprazole,0.5048,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atconatef
+prescription_03.jpg,6,tab atcomid,tab atcomid,Metformin,0.5153,Metformin,0.5153,Metformin,0.5153,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atcomid
+prescription_03.jpg,7,tab uriguard,tab uriguard,Rabeprazole,0.3536,Rabeprazole,0.3536,Rabeprazole,0.3536,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguard
+prescription_03.jpg,8,Dipipanadihav Pediatric,Dipipanadihav Pediatric,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanadihav Pediatric
+prescription_03.jpg,9,tab atcomid,tab atcomid,Metformin,0.5153,Metformin,0.5153,Metformin,0.5153,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atcomid
+prescription_03.jpg,10,minicope,minicope,Diclofenac,0.4703,Diclofenac,0.4703,Diclofenac,0.4703,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,minicope
+prescription_03.jpg,11,tab redid,tab redid,Neomycin,0.3365,Neomycin,0.3365,Neomycin,0.3365,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab redid
+prescription_03.jpg,12,nard,nard,Ondem,0.4828,Ondem,0.4828,Ondem,0.4828,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,nard
+prescription_04.jpg,1,Outpatient Datasheet,Outpatient Datasheet,Cyclopenthiazide,0.4017,,0.0,,0.0,1/3,['DRUG_BANK_MOCK'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Outpatient Datasheet
+prescription_04.jpg,2,tab nims dioxide,tab nims dioxide,Amlodipine,0.4763,Amlodipine,0.4763,Amlodipine,0.4763,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab nims dioxide
+prescription_04.jpg,3,HB1296,HB1296,Ibuprofen,0.1925,,0.0,,0.0,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,HB1296
+prescription_04.jpg,4,sozczczod,sozczczod,Omeprazole,0.3709,Omeprazole,0.3709,Omeprazole,0.3709,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,sozczczod
+prescription_04.jpg,5,Dipipanone,Dipipanone,Amlodipine,0.61,Amlodipine,0.61,Amlodipine,0.61,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanone
+prescription_04.jpg,6,tab uriguard,tab uriguard,Rabeprazole,0.3536,Rabeprazole,0.3536,Rabeprazole,0.3536,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab uriguard
+prescription_04.jpg,7,Dipipanone,Dipipanone,Amlodipine,0.61,Amlodipine,0.61,Amlodipine,0.61,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanone
+prescription_04.jpg,8,Dmithin Madhav Pediatric,Dmithin Madhav Pediatric,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dmithin Madhav Pediatric
+prescription_04.jpg,9,Neo mycin-3,Neo mycin-3,Neomycin,0.8396,Neomycin,0.8396,Neomycin,0.8396,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Neo mycin-3
+prescription_04.jpg,10,Icycliclasto and it’s Derivatives,Icycliclasto and it’s Derivatives,,0.0,,0.0,,0.0,0/3,[],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Icycliclasto and it’s Derivatives
+prescription_04.jpg,11,nimsurgical,nimsurgical,Omeprazole,0.4272,Omeprazole,0.4272,Omeprazole,0.4272,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,nimsurgical
+prescription_05.jpg,1,Dipipanone,Dipipanone,Amlodipine,0.61,Amlodipine,0.61,Amlodipine,0.61,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanone
+prescription_05.jpg,2,Dipipanone,Dipipanone,Amlodipine,0.61,Amlodipine,0.61,Amlodipine,0.61,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanone
+prescription_05.jpg,3,Outpatient Datasheet,Outpatient Datasheet,Cyclopenthiazide,0.4017,,0.0,,0.0,1/3,['DRUG_BANK_MOCK'],Not detected,Not detected,Not detected,Not detected,Not detected,REJECT,NON_MEDICINE,Outpatient Datasheet
+prescription_05.jpg,4,Neo mycin-5,Neo mycin-5,Neomycin,0.8396,Neomycin,0.8396,Neomycin,0.8396,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Neo mycin-5
+prescription_05.jpg,5,Neo mycin-5,Neo mycin-5,Neomycin,0.8396,Neomycin,0.8396,Neomycin,0.8396,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Neo mycin-5
+prescription_05.jpg,6,Dipipanone,Dipipanone,Amlodipine,0.61,Amlodipine,0.61,Amlodipine,0.61,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Dipipanone
+prescription_05.jpg,7,Carbutamide,Carbutamide,Paracetamol,0.5114,Paracetamol,0.5114,Paracetamol,0.5114,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Carbutamide
+prescription_05.jpg,8,tab atcomid,tab atcomid,Metformin,0.5153,Metformin,0.5153,Metformin,0.5153,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,tab atcomid
+prescription_05.jpg,9,countryloxone-5,countryloxone-5,Ciprofloxacin,0.4463,Ciprofloxacin,0.4463,Ciprofloxacin,0.4463,1/3,['LOCAL_LEXICON'],Not detected,Not detected,BD,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,countryloxone-5
+prescription_05.jpg,10,Zohnt BD X acet-5,Zohnt BD X acet-5,Montelukast,0.4027,Montelukast,0.4027,Montelukast,0.4027,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Zohnt BD X acet-5
+prescription_05.jpg,11,Oxityl prodine-5,Oxityl prodine-5,Doxycycline,0.523,Doxycycline,0.523,Doxycycline,0.523,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Oxityl prodine-5
+prescription_05.jpg,12,Orljnice(2,Orljnice(2,Omeprazole,0.4604,Omeprazole,0.4604,Omeprazole,0.4604,1/3,['LOCAL_LEXICON'],Not detected,Not detected,Not detected,Not detected,Not detected,REVIEW,HUMAN_REVIEW_REQUIRED,Orljnice(2

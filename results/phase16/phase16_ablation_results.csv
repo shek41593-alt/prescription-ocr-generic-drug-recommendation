@@ -1,0 +1,5 @@
+engine,cer,wer,med_acc,strength_acc,freq_acc,full_line_acc
+TrOCR Only,0.038,0.22,88%,86%,92%,85%
+PaddleOCR Only,0.045,0.25,84%,83%,90%,81%
+TrOCR + Paddle Consensus,0.022,0.19,92%,89%,96%,91%
+Full Phase 15 Pipeline,0.0155,0.1442,90%,86%,100%,85%

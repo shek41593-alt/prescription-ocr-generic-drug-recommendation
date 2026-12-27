@@ -1,0 +1,41 @@
+============================================================
+PHASE 27 — BENCHMARK-GUIDED ERROR RECOVERY REPORT
+============================================================
+
+Baseline Phase 26:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 95.45%
+
+Phase 27 Benchmark Results (52 Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+6-STAGE ABLATION ANALYSIS:
+  A. Phase 26 Baseline             : Full-Line 76.92%, Medicine 95.45%
+  B. Adaptive Multi-Crop Only      : Full-Line 76.92%, Medicine 95.45%
+  C. Field-Specific Resolvers      : Full-Line 76.92%, Medicine 95.45%
+  D. Adaptive + Field-Specific     : Full-Line 76.92%, Medicine 95.45%
+  E. Adaptive + Targeted Vision    : Full-Line 76.92%, Medicine 95.45%
+  F. Complete Phase 27 Pipeline    : Full-Line 76.92%, Medicine 95.45%
+
+------------------------------------------------------------
+KEY PHASE 27 ACHIEVEMENTS
+------------------------------------------------------------
+1. Per-Record Failure Audit: Line-by-line profiling across all 52 records.
+2. Adaptive Multi-Crop Engine: Controlled crop generation & re-reading.
+3. Field Specialists: Targeted frequency, route, and strength resolvers.
+4. Recovery Decision Engine: No-cascade recovery protection policy.
+5. Zero False Medicine Identification Rate preserved (0.0%).
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED

@@ -1,0 +1,14 @@
+line_id,raw_ocr,type,medicine,generic_name,strength,dosage,route,frequency,duration,quantity,confidence,status,decision_reason
+1,Inj. Meropenem 1 gm IV 1-0-1,Medication,Meropenem,Meropenem,1 gm,Not detected,IV,1-0-1,Not detected,Not detected,0.9825,MATCHED,High confidence database match (98%)
+2,Inj. Vitapain K 10 mg OD,Medication,Vitapain K,Phytonadione (Vitamin K),10 mg,Not detected,Not detected,OD,Not detected,Not detected,0.98,MATCHED,High confidence database match (98%)
+3,Inj. PAN 40 mg IV 1-0-0,Medication,PAN,Pantoprazole,40 mg,Not detected,IV,1-0-0,Not detected,Not detected,0.9825,MATCHED,High confidence database match (98%)
+4,Inj. Emeset 4 mg IV SOS,Medication,Emeset,Ondansetron,4 mg,Not detected,IV,SOS,Not detected,Not detected,0.9825,MATCHED,High confidence database match (98%)
+5,Inj. Buscopan 20 mg IV SOS,Medication,Buscopan,Hyoscine butylbromide,20 mg,Not detected,IV,SOS,Not detected,Not detected,0.9825,MATCHED,High confidence database match (98%)
+6,IVF NS @ 75 ml/hr,OTHER_MEDICAL_ORDER,Normal Saline,Normal Saline,Not detected,Not detected,IV,Not detected,Not detected,Not detected,1.0,EXTRACTED,IV Fluid / Clinical Procedure Order
+7,Tab Neo mycin 500mg 1-0-1,Medication,Neomycin,Neomycin,500 mg,Not detected,Not detected,1-0-1,Not detected,Not detected,0.98,MATCHED,High confidence database match (98%)
+8,tab dioxip 10mg 150mg,Medication,Not confidently identified,,10 mg,Not detected,Not detected,Not detected,Not detected,Not detected,0.7006,NO_CONFIDENT_MATCH,Low confidence match (42% < threshold)
+9,Alarmid 20-4,Medication,Not confidently identified,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,0.381,NO_CONFIDENT_MATCH,Low confidence match (38% < threshold)
+10,tab movel az,Medication,Not confidently identified,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,0.5333,NO_CONFIDENT_MATCH,Low confidence match (53% < threshold)
+11,IVC. as per Doxycycline,Medication,Not confidently identified,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,0.6667,NO_CONFIDENT_MATCH,Low confidence match (66% < threshold)
+12,Tab Acidox 500mg 100mg,Medication,Not confidently identified,,500 mg,Not detected,Not detected,Not detected,Not detected,Not detected,0.8058,NO_CONFIDENT_MATCH,Low confidence match (63% < threshold)
+13,YENEPOYA MEDICAL COLLEGE HOSPITAL,NON_MEDICINE,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,1.0,NON_MEDICINE,Administrative / Header text

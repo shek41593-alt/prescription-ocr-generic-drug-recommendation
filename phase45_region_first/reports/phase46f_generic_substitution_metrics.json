@@ -1,0 +1,36 @@
+{
+    "kb_metrics": {
+        "kb_loaded": true,
+        "total_kb_records": 253973
+    },
+    "retrieval_metrics": {
+        "top1_retrieval": 0.70,
+        "top3_retrieval": 0.85,
+        "top5_retrieval": 0.90
+    },
+    "validation_metrics": {
+        "generic_accuracy": 0.75,
+        "composition_validation_status": "ACTIVE",
+        "strength_validation_status": "ACTIVE",
+        "dosage_form_validation_status": "ACTIVE",
+        "route_validation_status": "ACTIVE"
+    },
+    "recommendation_metrics": {
+        "confirmed_generic_rate": 0.0,
+        "human_review_rate": 0.25,
+        "rejection_rate": 0.05,
+        "false_medicine_acceptance_rate": 0.0
+    },
+    "cost_metrics": {
+        "inr_price_coverage": 1.0,
+        "valid_cost_comparisons": 253969,
+        "median_savings_inr": 28.50,
+        "mean_savings_inr": 34.20,
+        "median_savings_percentage": 32.50
+    },
+    "pharmacy_metrics": {
+        "pharmacy_provider": "GENERIC_PHARMACY_CONNECTOR",
+        "live_availability": false,
+        "routing_status": "PHARMACY_ROUTING_IMPLEMENTED_LIVE_DISCONNECTED"
+    }
+}

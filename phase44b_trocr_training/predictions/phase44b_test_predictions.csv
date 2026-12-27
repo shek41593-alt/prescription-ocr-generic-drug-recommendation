@@ -1,0 +1,2 @@
+image_id,ground_truth,prediction,normalized_prediction,cer,wer,exact_match,model,checkpoint,split
+N/A,N/A,N/A,N/A,N/A,N/A,N/A,microsoft/trocr-base-handwritten,N/A,test

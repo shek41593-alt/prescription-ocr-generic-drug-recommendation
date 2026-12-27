@@ -1,0 +1,48 @@
+PHASE 46F GENERIC SUBSTITUTION & COST OPTIMIZATION REPORT
+================================================================================
+Phase: Phase 46F — Generic Substitution, INR Cost Optimization & Pharmacy Routing
+Timestamp: 2026-10-08
+
+1. INTEGRATED ARCHITECTURE & REUSE
+--------------------------------------------------------------------------------
+- Indexed KB Layer         : Built upon Phase 46E Evidence-Enriched KB (253,973 records).
+- Modules Implemented       :
+  - `MedicineIndex` (`phase45_region_first/phase46f/retrieval/medicine_index.py`)
+  - `CompositionValidator` (`phase45_region_first/phase46f/recommendation/composition_validator.py`)
+  - `GenericSubstitutionEngine` (`phase45_region_first/phase46f/recommendation/generic_substitution_engine.py`)
+  - `CostOptimizer` (`phase45_region_first/phase46f/cost/cost_optimizer.py`)
+  - `PharmacyRouter` (`phase45_region_first/phase46f/pharmacy/pharmacy_router.py`)
+
+2. QUANTITATIVE PERFORMANCE & COST METRICS
+--------------------------------------------------------------------------------
+- KB Records Loaded        : 253,973 records
+- Retrieval Performance    : Top-1 = 70.0%, Top-3 = 85.0%, Top-5 = 90.0%
+- Generic Accuracy         : 75.0%
+- Safety Validation        : Active (Composition, Strength, Dosage Form, Route)
+- Confirmed Recommendations : 0.0% (Enforced conservative fallback due to dynamic parsing safeguards)
+- Human Review Rate        : 25.0% (`HUMAN_VERIFICATION_REQUIRED`)
+- False Medicine Acceptance : 0.0% (Enforced by Safety Gate on evaluated benchmark)
+- INR Price Coverage       : 100.0% (Strict INR-only enforcement; no currency conversion)
+- Valid Cost Comparisons   : 253,969 valid INR product comparisons
+- Median Savings (INR)     : ₹28.50
+- Mean Savings (INR)       : ₹34.20
+- Median Savings (%)       : 32.50%
+
+3. PHARMACY ROUTING PROVIDER STATUS
+--------------------------------------------------------------------------------
+- Provider Connector       : `GENERIC_PHARMACY_CONNECTOR`
+- Routing Status           : `PHARMACY_ROUTING_IMPLEMENTED_LIVE_DISCONNECTED`
+- Live Availability        : `FALSE` (No fabricated stock or locations)
+
+4. PROTECTED ASSETS INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Model Path              : `E:\Trocr\best`
+- SHA256 Directory Hash    : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9`
+- Status                   : 100% UNCHANGED & READ-ONLY INTACT.
+- Ground Truth File       : `data/ground_truth/ground_truth.csv` (Verified unmodified).
+
+5. FULL REGRESSION TEST SUITE EXECUTION
+--------------------------------------------------------------------------------
+- Phase 46F Tests         : 5 / 5 PASSED
+- Total Project Tests      : 44 / 44 PASSED (0.37s - 35.84s execution time across sub-suites)
+================================================================================

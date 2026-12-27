@@ -1,0 +1,65 @@
+image,region_id,original_ocr,phase9c_medicine,phase10_medicine,phase11_medicine,phase11_status
+prescription_01.jpg,1,Dr. Methyl–,Metformin,,,NON_MEDICINE
+prescription_01.jpg,2,Flora Xosco Building Berivatives and Its Derivatives-5,,,,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,3,tab uriguard from Derivatives,,,,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,4,Neo mycin,Neomycin,Neomycin,Neomycin,LOCAL_MATCH
+prescription_01.jpg,5,co op atcomad Uadald,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,6,tab teriguard,Montelukast,Montelukast,Montelukast,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,7,Griseoceo nard di-5,Levocetirizine,Levocetirizine,Levocetirizine,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,8,tab uriguard,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,9,tab uriguardine,Cetirizine,Cetirizine,Cetirizine,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,10,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm,Cyclopenthiazide,,Cyclopenthiazide,HUMAN_REVIEW_REQUIRED
+prescription_01.jpg,11,Sunday holiday,Doxycycline,,,NON_MEDICINE
+prescription_01.jpg,12,tab atconate,Pantoprazole,Pantoprazole,Pantoprazole,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,1,Swarthi Health consultants,,,,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,2,tab urigu,Ibuprofen,Ibuprofen,Ibuprofen,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,3,Consulate physician,Cyclopenthiazide,,,NON_MEDICINE
+prescription_02.jpg,4,Mr. Seltium 70,Montelukast,Montelukast,Montelukast,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,5,27f12f23,Metformin,Metformin,Metformin,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,6,tab distal,Diclofenac,Diclofenac,Diclofenac,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,7,tab propanone Dihydrocodeine,,,,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,8,Mkambrazo,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,9,labort 20,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,10,tab narcosyl D,Paracetamol,Paracetamol,Paracetamol,HUMAN_REVIEW_REQUIRED
+prescription_02.jpg,11,Forapointment distalgesic,,,,NON_MEDICINE
+prescription_02.jpg,12,tab uriguard,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,1,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL",,,,NON_MEDICINE
+prescription_03.jpg,2,tab atconate,Pantoprazole,Pantoprazole,Pantoprazole,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,3,Hb13485,Rabeprazole,,,NON_MEDICINE
+prescription_03.jpg,4,iso mycin-5,Neomycin,Neomycin,Neomycin,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,5,tab atconatef,Pantoprazole,Pantoprazole,Pantoprazole,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,6,tab atcomid,Metformin,Metformin,Metformin,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,7,tab uriguard,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,8,Dipipanadihav Pediatric,,,,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,9,tab atcomid,Metformin,Metformin,Metformin,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,10,minicope,Diclofenac,Diclofenac,Diclofenac,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,11,tab redid,Neomycin,Neomycin,Neomycin,HUMAN_REVIEW_REQUIRED
+prescription_03.jpg,12,nard,Ondem,Ondem,Ondem,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,1,Outpatient Datasheet,Cyclopenthiazide,,,NON_MEDICINE
+prescription_04.jpg,2,tab nims dioxide,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,3,HB1296,Ibuprofen,,,NON_MEDICINE
+prescription_04.jpg,4,sozczczod,Omeprazole,Omeprazole,Omeprazole,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,5,Dipipanone,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,6,tab uriguard,Rabeprazole,Rabeprazole,Rabeprazole,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,7,Dipipanone,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,8,Dmithin Madhav Pediatric,,,,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,9,Neo mycin-3,Neomycin,Neomycin,Neomycin,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,10,Icycliclasto and it’s Derivatives,,,,HUMAN_REVIEW_REQUIRED
+prescription_04.jpg,11,nimsurgical,Omeprazole,Omeprazole,Omeprazole,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,1,Dipipanone,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,2,Dipipanone,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,3,Outpatient Datasheet,Cyclopenthiazide,,,NON_MEDICINE
+prescription_05.jpg,4,Neo mycin-5,Neomycin,Neomycin,Neomycin,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,5,Neo mycin-5,Neomycin,Neomycin,Neomycin,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,6,Dipipanone,Amlodipine,Amlodipine,Amlodipine,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,7,Carbutamide,Paracetamol,Paracetamol,Paracetamol,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,8,tab atcomid,Metformin,Metformin,Metformin,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,9,countryloxone-5,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,10,Zohnt BD X acet-5,Montelukast,,Montelukast,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,11,Oxityl prodine-5,Doxycycline,Doxycycline,Doxycycline,HUMAN_REVIEW_REQUIRED
+prescription_05.jpg,12,Orljnice(2,Omeprazole,Omeprazole,Omeprazole,HUMAN_REVIEW_REQUIRED

@@ -1,0 +1,2 @@
+expected_records,actual_records,unique_sample_ids,duplicate_sample_ids,missing_sample_ids,verified,uncertain,unreadable,no_target_text,verified_nonempty,verified_empty,reviewer_verified,medicine_text_present,dosage_present,frequency_present,pii_present,pii_unclear,pii_requiring_redaction,train_eligible,validation_eligible,hold_unused,protected_test_images,train_test_overlap,validation_test_overlap,cross_split_duplicates,invalid_values,missing_required_fields
+86,17,17,0,69,17,0,0,0,17,0,17,1,0,0,0,0,0,14,3,0,32,0,0,0,0,0

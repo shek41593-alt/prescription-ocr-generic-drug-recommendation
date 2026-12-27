@@ -1,0 +1,31 @@
+medicine_id,brand_name,generic_name,composition,strength_value,dosage_form,manufacturer,price,source,source_record_id,record_quality,recommendation_ready
+med_00001,Neomycin,Neomycin,Neomycin,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,0,PARTIAL,True
+med_00002,Meropenem,Meropenem,Meropenem,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,1,PARTIAL,True
+med_00003,Vitapain K,Phytonadione (Vitamin K),Phytonadione (Vitamin K),UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,2,PARTIAL,True
+med_00004,PAN,Pantoprazole,Pantoprazole,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,3,PARTIAL,True
+med_00005,Emeset,Ondansetron,Ondansetron,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,4,PARTIAL,True
+med_00006,Buscopan,Hyoscine butylbromide,Hyoscine butylbromide,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,5,PARTIAL,True
+med_00007,Normal Saline,Sodium Chloride 0.9%,Sodium Chloride 0.9%,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,6,PARTIAL,True
+med_00008,Ringer Lactate,Ringer Lactate,Ringer Lactate,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,7,PARTIAL,True
+med_00009,Dilnip,Cilnidipine,Cilnidipine,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,8,PARTIAL,True
+med_00010,Dytor,Torsemide,Torsemide,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,9,PARTIAL,True
+med_00011,Aldactone,Spironolactone,Spironolactone,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,10,PARTIAL,True
+med_00012,Moxon,Moxonidine,Moxonidine,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,11,PARTIAL,True
+med_00013,Acidose,Sodium Bicarbonate,Sodium Bicarbonate,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,12,PARTIAL,True
+med_00014,Ondem,Ondansetron,Ondansetron,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,13,PARTIAL,True
+med_00015,Paracetamol,Paracetamol,Paracetamol,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,14,PARTIAL,True
+med_00016,Amoxicillin,Amoxicillin,Amoxicillin,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,15,PARTIAL,True
+med_00017,Azithromycin,Azithromycin,Azithromycin,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,16,PARTIAL,True
+med_00018,Cetirizine,Cetirizine,Cetirizine,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,17,PARTIAL,True
+med_00019,Levocetirizine,Levocetirizine,Levocetirizine,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,18,PARTIAL,True
+med_00020,Pantoprazole,Pantoprazole,Pantoprazole,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,19,PARTIAL,True
+med_00021,Omeprazole,Omeprazole,Omeprazole,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,20,PARTIAL,True
+med_00022,Metformin,Metformin,Metformin,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,21,PARTIAL,True
+med_00023,Ibuprofen,Ibuprofen,Ibuprofen,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,22,PARTIAL,True
+med_00024,Diclofenac,Diclofenac,Diclofenac,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,23,PARTIAL,True
+med_00025,Amlodipine,Amlodipine,Amlodipine,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,24,PARTIAL,True
+med_00026,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,25,PARTIAL,True
+med_00027,Doxycycline,Doxycycline,Doxycycline,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,26,PARTIAL,True
+med_00028,Montelukast,Montelukast,Montelukast,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,27,PARTIAL,True
+med_00029,Domperidone,Domperidone,Domperidone,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,28,PARTIAL,True
+med_00030,Rabeprazole,Rabeprazole,Rabeprazole,UNKNOWN,UNKNOWN,UNKNOWN,PRICE_DATA_UNAVAILABLE,data/medicine_lexicon.json,29,PARTIAL,True

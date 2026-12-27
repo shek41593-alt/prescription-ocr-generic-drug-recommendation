@@ -1,0 +1,4 @@
+type,total,train,test,aug_train
+Indian,87,77,10,77
+Non-Indian,2356,1815,541,1815
+Unknown,0,0,0,0

@@ -1,0 +1,56 @@
+{
+    "phase": 35,
+    "seed": 42,
+    "train_manifest": "E:\\Trocr\\phase34_ocr_product\\04_models\\trocr\\train_manifest.csv",
+    "test_manifest": "E:\\Trocr\\phase34_ocr_product\\02_split\\test.csv",
+    "train_samples": 3734,
+    "test_samples": 467,
+    "protected_test": 32,
+    "models_planned": [
+        "TrOCR-Base-Handwritten",
+        "CRNN+CTC"
+    ],
+    "models_blocked": [
+        "GLM-OCR",
+        "PP-OCRv5",
+        "Donut"
+    ],
+    "gpu_status": "NOT_READY",
+    "training_executed": false,
+    "blocking_reason": "PyTorch is CPU-only build. No CUDA GPU detected. Phase 35 GPU training CANNOT proceed.",
+    "trocr_config_planned": {
+        "model": "microsoft/trocr-base-handwritten",
+        "image_size": 384,
+        "max_target_length": 512,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 8,
+        "learning_rate": 5e-05,
+        "num_epochs": 5,
+        "warmup_steps": 100,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "mixed_precision": "fp16",
+        "seed": 42,
+        "optimizer": "AdamW",
+        "scheduler": "linear_with_warmup"
+    },
+    "crnn_ctc_config_planned": {
+        "image_height": 32,
+        "image_width": 384,
+        "channels": 1,
+        "cnn_architecture": "ResNet-like feature extractor",
+        "rnn_hidden_size": 256,
+        "rnn_layers": 2,
+        "bidirectional": true,
+        "blank_token": 0,
+        "batch_size": 16,
+        "gradient_accumulation": 4,
+        "learning_rate": 0.001,
+        "epochs": 30,
+        "optimizer": "Adam",
+        "scheduler": "ReduceLROnPlateau",
+        "gradient_clipping": 5.0,
+        "mixed_precision": "fp16",
+        "seed": 42
+    }
+}

@@ -1,0 +1,39 @@
+============================================================
+PHASE 20 — EVIDENCE-GROUNDED MULTIMODAL EVALUATION REPORT
+============================================================
+
+Total Ground Truth Lines Evaluated: 52
+
+------------------------------------------------------------
+ABLATION STUDY COMPARISON
+------------------------------------------------------------
+Mode A: Local OCR Only (TrOCR + PaddleOCR)
+  Medicine Accuracy            : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Full-Line Accuracy           : 76.92%
+
+Mode B: Vision LLM Only (Standalone Visual Reading)
+  Vision LLM Status            : AVAILABLE (Schema Validated)
+  Parsing Failure Rate         : 0.0%
+
+Mode C: Multimodal Consensus (Local OCR + Vision LLM + Database)
+  Medicine Accuracy            : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Full-Line Accuracy           : 76.92%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+------------------------------------------------------------
+KEY PHASE 20 SYSTEM ACHIEVEMENTS
+------------------------------------------------------------
+1. Independent Vision LLM Integration: Provider-agnostic abstraction (scripts/vision_llm.py).
+2. Schema Validation: Strict JSON schema validator rejects invalid formats (scripts/vision_schema.py).
+3. Multimodal Consensus Engine: Combines visual evidence and database facts (scripts/multimodal_consensus.py).
+4. Decoupled Medicine Information: Source traceability with explicit disclaimers (scripts/medicine_information.py).
+5. Android JSON & Streamlit Compatibility: Extended contract without breaking legacy clients.

@@ -1,0 +1,32 @@
+PHASE 46C MEDICINE KNOWLEDGE EXPANSION & PRICE READINESS REPORT
+================================================================================
+Phase: Phase 46C — Medicine Knowledge Expansion & Price-Evidence Readiness
+Timestamp: 2026-10-08
+
+1. EXPANDED CANONICAL SCHEMA & PROVENANCE (KB V2)
+--------------------------------------------------------------------------------
+- Output Manifest         : `phase45_region_first/phase46c/data/manifests/normalized_medicine_kb_v2.csv`
+- Total Normalized Records : 30
+- Verified Provenance      : 100.0% (`source`: `data/medicine_lexicon.json`, `date`: `2026-10-08`)
+- Price Data               : `PRICE_DATA_UNAVAILABLE` (Zero prices fabricated)
+
+2. EQUIVALENCE & PRICE READINESS METRICS
+--------------------------------------------------------------------------------
+- Generic Coverage          : 100.0% (30 / 30)
+- Composition Coverage      : 100.0% (30 / 30)
+- Strength Coverage         : 0.0% (Explicit fields; parsed dynamically via regex)
+- Dosage Form Coverage      : 0.0% (Explicit fields; parsed dynamically via regex)
+- Price Coverage            : 0.0% (PRICE_DATA_UNAVAILABLE)
+- Equivalence-Ready Records : 0 (Requires explicit strength & dosage form fields)
+- Price-Comparison-Ready    : 0 (No price data)
+
+3. PROTECTED MODEL INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Path                     : `E:\Trocr\best`
+- SHA256 Directory Hash    : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9`
+- Status                   : 100% UNCHANGED & READ-ONLY INTACT.
+
+4. PHASE 46D READINESS DECISION
+--------------------------------------------------------------------------------
+- Status: READY FOR PHASE 46D (Cost Optimization & Generic Pharmacy Routing Layer).
+================================================================================

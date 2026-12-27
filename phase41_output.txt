@@ -1,0 +1,26 @@
+1. Existing Indian images: 87
+2. MIRAGE actual usable images: 0
+3. IEEE actual usable images: 0
+4. IEEE confirmed Indian images: 0
+5. IEEE probable/unknown images: 0
+6. Cross-source duplicate count: 0
+7. Final unique Indian images: 87
+8. Indian TRAIN count: 77
+9. Indian TEST count: 10
+10. Actual TRAIN/TEST ratio: 88.5/11.5
+11. Indian prescription groups: 10
+12. Indian documents: NOT_AVAILABLE
+13. Indian doctors if available: NOT_AVAILABLE
+14. Indian augmented TRAIN count: 77
+15. Effective training records: 154
+16. Train/test leakage: 0
+17. Indian training sufficiency: LIMITED_BUT_USABLE
+18. Indian test sufficiency: LIMITED_BUT_USABLE
+19. General OCR training count: 2683
+20. Experiment A status: PREPARED
+21. Experiment B status: PREPARED
+22. Overall dataset status: INDIAN_DATASET_READY_WITH_LIMITATIONS
+23. Exact report path: E:\Trocr\phase41_indian_dataset\11_reports\phase41_indian_dataset_report.txt
+24. Exact status path: E:\Trocr\phase41_indian_dataset\11_reports\PHASE41_STATUS.txt
+25. Confirmation that Phase 36 and Phase 40 were unchanged: Confirmed
+26. Confirmation that no model training occurred: Confirmed

@@ -1,0 +1,186 @@
+sample_id,image_path,text,source,domain,split
+IND_0089,data/indian_domain/clean/IND_0089.jpg,"YENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+DOCTOR'S RECORD & PROGRESS NOTES
+5593079/M23613
+Mr.U MANJA NAIK
+47Y/Male
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+22-018-20261:27PM
+222
+y91B-Sugey
+(ATD)
+2TaDCHyMORALFORTE DSI-11
+3Tab.PAN y0mg
+1-0-0
+yTaD.CALPOL-T1-1-.
+5.MR) pelvis
+Clilo O kin
+mne Pebi
+K
+Se",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0039,data/indian_domain/clean/IND_0039.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medics
+University Road,DeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+NURSE'SSIGNATURE &NAM
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Datea
+Date
+TE
+TDOXOLIN
+DOSE
+ROUTE
+FREQUENCY
+0-
+4oon
+AMB
+CHANGE INACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE8
+MEDICATION NAME
+Date &
+Date
+Date Dat
+GENERIC (BRAND)
+Time
+Time
+T.DyNAGLIpT-M
+Spm
+DOSE
+ROUTE
+FREQUENCY
+Spmyror
+500ngp0-01
+CHANGEINACTALADMSYRATION (IFANY
+NURSE'SSIGNATU
+Date &
+MEDICATION NAME
+DateDate
+Time
+GENERIC (BRAND)
+Time
+12
+T.DAPAGLYN-M
+X
+DOSE
+ROUTE
+FREQUENCY
+LOX
+too
+10
+moa
+Dr.POOJASB
+Every drug entry must include the name / employee iD No.and Signature of the
+Note.
+LDate and time of prescription along with name and sign of the prescriber needs to be include
+i.Do not use error prone abbreviations ikeHShs.ODIUUcc HCTMTXE/DMgSO
+v.Do not write dosage with a trailing zero (Eg1.0mg)",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0037,data/indian_domain/clean/IND_0037.jpg,"(A CONSTITUENT COLLEGE O
+YENEPOYA
+Accredited by NAAC with'A+Grad
+YMCH/MR/011.1
+Medical
+University Road,DeralakatteMangalore-575 018
+College Hospital
+Ph.0824-2204668/2204669/2204670
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+DATE/TIME
+200m
+INy.LACOSAMIDE
+9)
+bwoo
+SueeCAL
+u9TAB
+1OM9
+CLOBA2eM
+12)A8.
+KMGReg
+Assistant ProfessorGeneral Me
+ions.Cross sig",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0106,data/indian_domain/clean/IND_0106.jpg,"E/TIME
+28/2c
+cSB Med
+Sorn
+Cae Heiewed
+ptconcious
+Watli h ne FD
+ds m
+Hatan.
+yOOUL
+TaLAmos 5g
+Good wine
+T.BCOSPIRIN+CLOPIDOREL+ATORA
+No seizwr
+OE:
+Bp:11070mmg
+ScoRin gOtD(s|ub) 1.
+Teb
+PR94bpm.
+PA1-B/
+13b0ds
+Tog.
+30
+CUSSS27Up
+No mumi
+CNS EyUSMC.
+Tone  i dll
+poweR
+10
+yls
+3
+yis
+L
+FLpTSHTOo
+plantau:B|fle
+OADSNDS
+refoee
+RSB| Rhonchi 
+Peghird
+unselling Record (lf Applicable:At admiss
+0
+ation/immunizaion /Pan Man",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0116,data/indian_domain/clean/IND_0116.jpg,"UnyRoDrak angar-875018.
+Ph.0824-2204688/2204609/2204670
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTESAND ADIVICEE
+OATETAME
+byrtho
+25/4/7
+7:00rm
+Pon60f lyAr
+treniginfa
+Pr
+oe iitahstabe
+G
+Atebnrle
+Mang
+A
+AW
+D+ns nbaut semo
+ny 7nnaos
+C symp crenaftncomesos
+rocedure/M
+on/Immunization/Pain Mane
+oyp
+Before &Anter Su
+5 Signature of Doct
+Name & Signature of Patien/Patient Party
+erpreter.Name. Sign",indian_domain_acquired,indian_prescription,VALIDATION
+REC_1970,E:/Trocr/data/processed/recognition/images/HM_Haloperidol-4.png,,,,VALIDATION
+REC_1971,E:/Trocr/data/processed/recognition/images/HM_Peyot-2.png,,,,VALIDATION
+REC_1972,E:/Trocr/data/processed/recognition/images/HM_Cartisone-5.png,,,,VALIDATION
+REC_1973,E:/Trocr/data/processed/recognition/images/HM_Diphenyl_Pyraline_Hydrochloride.png,,,,VALIDATION
+REC_1974,E:/Trocr/data/processed/recognition/images/HM_Diphenyl_Pyraline_Hydrochloride-1.png,,,,VALIDATION

@@ -1,0 +1,25 @@
+===============================================================================
+PHASE 44C STAGING REPORT
+===============================================================================
+Timestamp: 2026-10-07T23:35:50.010966
+Source Manifests:
+ - trocr_train.csv
+ - trocr_validation.csv
+ - test_manifest_locked.csv
+
+Expected Counts: Train=1964, Validation=12, Test=17, Total=1993
+Actual Counts: Train=1964, Validation=12, Test=17, Total=1993
+
+Physical Images Staged: 1979
+Missing Images: 0
+Corrupt Images: 0
+Empty Train Transcriptions: 0
+Empty Validation Transcriptions: 0
+
+Train/Test Overlap: 0
+Validation/Test Overlap: 0
+Train/Validation Overlap: 0
+Group Leakage: 0
+
+Final Status: STAGING_COMPLETE
+===============================================================================

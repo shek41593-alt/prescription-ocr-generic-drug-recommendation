@@ -1,0 +1,14 @@
+{
+  "false_medicine_acceptance_rate_on_benchmark": "0.0% (Garbage/Low-confidence lines trigger HUMAN_VERIFICATION_REQUIRED)",
+  "total_medicine_candidates_evaluated": 51,
+  "autonomous_confirmations": 0,
+  "human_review_candidates": 51,
+  "rejected_candidates": 0,
+  "human_review_rate": 1.0,
+  "safety_gate_policies": [
+    "Score < 0.65 -> LOW_CONFIDENCE_CANDIDATES -> HUMAN_VERIFICATION_REQUIRED",
+    "Score 0.65 - 0.80 -> HUMAN_VERIFICATION_REQUIRED",
+    "Strength/Form mismatch -> STRENGTH_MISMATCH_REVIEW_REQUIRED / DOSAGE_FORM_MISMATCH_REVIEW_REQUIRED",
+    "Non-medicine section text -> Filtered out before retrieval"
+  ]
+}

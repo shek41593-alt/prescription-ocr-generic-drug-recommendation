@@ -1,0 +1,263 @@
+[
+    {
+        "canonical_name": "Neomycin",
+        "generic_name": "Neomycin",
+        "aliases": [
+            "neomycin",
+            "neo mycin",
+            "neomycn"
+        ]
+    },
+    {
+        "canonical_name": "Meropenem",
+        "generic_name": "Meropenem",
+        "aliases": [
+            "meropenem",
+            "meropenum",
+            "meropenam",
+            "meronem",
+            "meromac"
+        ]
+    },
+    {
+        "canonical_name": "Vitapain K",
+        "generic_name": "Phytonadione (Vitamin K)",
+        "aliases": [
+            "vitapain k",
+            "vitapain",
+            "vit k"
+        ]
+    },
+    {
+        "canonical_name": "PAN",
+        "generic_name": "Pantoprazole",
+        "aliases": [
+            "pan",
+            "pan 40",
+            "pantoprazole",
+            "pantocid"
+        ]
+    },
+    {
+        "canonical_name": "Emeset",
+        "generic_name": "Ondansetron",
+        "aliases": [
+            "emeset",
+            "emset",
+            "emeset 4",
+            "ondem"
+        ]
+    },
+    {
+        "canonical_name": "Buscopan",
+        "generic_name": "Hyoscine butylbromide",
+        "aliases": [
+            "buscopan",
+            "buscapan",
+            "buscopan 20"
+        ]
+    },
+    {
+        "canonical_name": "Normal Saline",
+        "generic_name": "Sodium Chloride 0.9%",
+        "aliases": [
+            "ns",
+            "ivf ns",
+            "normal saline"
+        ]
+    },
+    {
+        "canonical_name": "Ringer Lactate",
+        "generic_name": "Ringer Lactate",
+        "aliases": [
+            "rl",
+            "ivf rl",
+            "ringer lactate"
+        ]
+    },
+    {
+        "canonical_name": "Dilnip",
+        "generic_name": "Cilnidipine",
+        "aliases": [
+            "dilnip",
+            "cilnidipine"
+        ]
+    },
+    {
+        "canonical_name": "Dytor",
+        "generic_name": "Torsemide",
+        "aliases": [
+            "dytor",
+            "torsemide"
+        ]
+    },
+    {
+        "canonical_name": "Aldactone",
+        "generic_name": "Spironolactone",
+        "aliases": [
+            "aldactone",
+            "spironolactone"
+        ]
+    },
+    {
+        "canonical_name": "Moxon",
+        "generic_name": "Moxonidine",
+        "aliases": [
+            "moxon",
+            "moxonidine"
+        ]
+    },
+    {
+        "canonical_name": "Acidose",
+        "generic_name": "Sodium Bicarbonate",
+        "aliases": [
+            "acidose",
+            "acidox",
+            "sodium bicarbonate"
+        ]
+    },
+    {
+        "canonical_name": "Ondem",
+        "generic_name": "Ondansetron",
+        "aliases": [
+            "ondem",
+            "ondansetron"
+        ]
+    },
+    {
+        "canonical_name": "Paracetamol",
+        "generic_name": "Paracetamol",
+        "aliases": [
+            "paracetmol",
+            "paracetamol",
+            "crocin",
+            "dolo"
+        ]
+    },
+    {
+        "canonical_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "aliases": [
+            "amoxycilln",
+            "amoxycillin",
+            "amoxicillin"
+        ]
+    },
+    {
+        "canonical_name": "Azithromycin",
+        "generic_name": "Azithromycin",
+        "aliases": [
+            "azithromycin",
+            "azithrl",
+            "azythro"
+        ]
+    },
+    {
+        "canonical_name": "Cetirizine",
+        "generic_name": "Cetirizine",
+        "aliases": [
+            "cetirizine",
+            "cetzine"
+        ]
+    },
+    {
+        "canonical_name": "Levocetirizine",
+        "generic_name": "Levocetirizine",
+        "aliases": [
+            "levocet",
+            "levocetirizine"
+        ]
+    },
+    {
+        "canonical_name": "Pantoprazole",
+        "generic_name": "Pantoprazole",
+        "aliases": [
+            "panto",
+            "pantoprazole",
+            "pantocid"
+        ]
+    },
+    {
+        "canonical_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "aliases": [
+            "omeprazole",
+            "omez"
+        ]
+    },
+    {
+        "canonical_name": "Metformin",
+        "generic_name": "Metformin",
+        "aliases": [
+            "metformin",
+            "glycomet"
+        ]
+    },
+    {
+        "canonical_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "aliases": [
+            "ibuprofen",
+            "brufen"
+        ]
+    },
+    {
+        "canonical_name": "Diclofenac",
+        "generic_name": "Diclofenac",
+        "aliases": [
+            "diclofenac",
+            "voveran"
+        ]
+    },
+    {
+        "canonical_name": "Amlodipine",
+        "generic_name": "Amlodipine",
+        "aliases": [
+            "amlodipine",
+            "amlo",
+            "amlong"
+        ]
+    },
+    {
+        "canonical_name": "Ciprofloxacin",
+        "generic_name": "Ciprofloxacin",
+        "aliases": [
+            "ciprofloxacin",
+            "cipro",
+            "ciplox"
+        ]
+    },
+    {
+        "canonical_name": "Doxycycline",
+        "generic_name": "Doxycycline",
+        "aliases": [
+            "doxycycline",
+            "doxy"
+        ]
+    },
+    {
+        "canonical_name": "Montelukast",
+        "generic_name": "Montelukast",
+        "aliases": [
+            "montelukast",
+            "telekast",
+            "montair"
+        ]
+    },
+    {
+        "canonical_name": "Domperidone",
+        "generic_name": "Domperidone",
+        "aliases": [
+            "domperidone",
+            "domstal"
+        ]
+    },
+    {
+        "canonical_name": "Rabeprazole",
+        "generic_name": "Rabeprazole",
+        "aliases": [
+            "rabeprazole",
+            "rabicip"
+        ]
+    }
+]

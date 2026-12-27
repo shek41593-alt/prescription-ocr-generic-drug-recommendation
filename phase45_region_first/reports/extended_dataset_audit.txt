@@ -1,0 +1,16 @@
+EXTENDED DATASET AUDIT REPORT
+================================================================================
+Total Physical Images Verified: 11340
+Exact Duplicate Hashes: 1326
+Corrupt Files: 0
+
+Class Breakdown:
+  - HANDWRITTEN : 3114 (27.46%)
+  - MIXED       : 126 (1.11%)
+  - OTHER       : 5220 (46.03%)
+  - PRINTED     : 2880 (25.4%)
+
+Transcription Annotations Present: NO
+Assigned Role: REGION_TYPE_CLASSIFICATION
+Subtask: HANDWRITTEN_PRINTED_SEPARATION
+================================================================================

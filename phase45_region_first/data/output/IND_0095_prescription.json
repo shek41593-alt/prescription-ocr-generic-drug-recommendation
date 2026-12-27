@@ -1,0 +1,10 @@
+{
+  "document_id": "IND_0095",
+  "original_image": "data/indian_domain/clean/IND_0095.jpg",
+  "region_overlay_image": "phase45_region_first/data/output\\IND_0095_regions.png",
+  "total_regions_detected": 4,
+  "handwritten_regions": 0,
+  "extracted_medicines": [],
+  "cost_layer": "PRICE_DATA_UNAVAILABLE",
+  "pharmacy_layer": "PHARMACY_DATA_UNAVAILABLE"
+}

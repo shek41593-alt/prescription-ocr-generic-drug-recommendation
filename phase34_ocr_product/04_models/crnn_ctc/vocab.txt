@@ -1,0 +1,1 @@
+# Extracted from 1867 TRAIN samples ONLY\n# Num chars: 8\n# Max length: 12\n# Blank token: [CTC_BLANK]\n \na\ne\nl\nm\np\nt\nx

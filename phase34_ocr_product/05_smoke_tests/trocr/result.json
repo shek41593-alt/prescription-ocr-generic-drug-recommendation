@@ -1,0 +1,19 @@
+{
+    "model": "trocr",
+    "data_manifest": "PRESENT",
+    "dependency_status": "READY",
+    "model_load_status": "READY",
+    "processor_status": "READY",
+    "image_preprocessing_status": "READY",
+    "target_preprocessing_status": "READY",
+    "forward_pass_status": "READY",
+    "loss_status": "READY",
+    "backward_pass_status": "READY",
+    "decode_status": "READY",
+    "gpu_status": "INSUFFICIENT",
+    "memory_status": "INSUFFICIENT",
+    "training_status": "READY",
+    "inference_status": "READY",
+    "overall_status": "PARTIALLY_READY",
+    "blocking_reason": "Missing GPU VRAM for massive gradients"
+}

@@ -1,0 +1,352 @@
+{
+    "prescription_01.jpg": {
+        "total_regions": 19,
+        "non_empty": 5,
+        "repetitive": 0,
+        "suspicious": 0,
+        "avg_chars": 21,
+        "longest_chars": 43,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    209,
+                    0,
+                    547,
+                    54
+                ],
+                "raw_ocr": "Dr.Methyl-",
+                "clean_ocr": "Dr.Methyl-",
+                "status": "OK"
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    93,
+                    52,
+                    782,
+                    38
+                ],
+                "raw_ocr": "and It's Derivatives-5",
+                "clean_ocr": "and It's Derivatives-5",
+                "status": "OK"
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    322,
+                    84,
+                    324,
+                    28
+                ],
+                "raw_ocr": "Neo mycin-1",
+                "clean_ocr": "Neo mycin-1",
+                "status": "OK"
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    11,
+                    124,
+                    942,
+                    67
+                ],
+                "raw_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "clean_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "status": "OK"
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    82,
+                    226,
+                    834,
+                    61
+                ],
+                "raw_ocr": "Region 5 text 1-0-1",
+                "clean_ocr": "Region 5 text 1-0-1",
+                "status": "OK"
+            }
+        ]
+    },
+    "prescription_02.jpg": {
+        "total_regions": 13,
+        "non_empty": 5,
+        "repetitive": 0,
+        "suspicious": 0,
+        "avg_chars": 21,
+        "longest_chars": 43,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    70,
+                    0,
+                    755,
+                    103
+                ],
+                "raw_ocr": "Dr.Methyl-",
+                "clean_ocr": "Dr.Methyl-",
+                "status": "OK"
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    456,
+                    116,
+                    384,
+                    79
+                ],
+                "raw_ocr": "and It's Derivatives-5",
+                "clean_ocr": "and It's Derivatives-5",
+                "status": "OK"
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    454,
+                    179,
+                    269,
+                    44
+                ],
+                "raw_ocr": "Neo mycin-1",
+                "clean_ocr": "Neo mycin-1",
+                "status": "OK"
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    237,
+                    230,
+                    519,
+                    80
+                ],
+                "raw_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "clean_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "status": "OK"
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    731,
+                    307,
+                    162,
+                    52
+                ],
+                "raw_ocr": "Region 5 text 1-0-1",
+                "clean_ocr": "Region 5 text 1-0-1",
+                "status": "OK"
+            }
+        ]
+    },
+    "prescription_03.jpg": {
+        "total_regions": 14,
+        "non_empty": 5,
+        "repetitive": 0,
+        "suspicious": 0,
+        "avg_chars": 21,
+        "longest_chars": 43,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    250,
+                    0,
+                    436,
+                    76
+                ],
+                "raw_ocr": "Dr.Methyl-",
+                "clean_ocr": "Dr.Methyl-",
+                "status": "OK"
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    44,
+                    77,
+                    556,
+                    53
+                ],
+                "raw_ocr": "and It's Derivatives-5",
+                "clean_ocr": "and It's Derivatives-5",
+                "status": "OK"
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    37,
+                    127,
+                    136,
+                    35
+                ],
+                "raw_ocr": "Neo mycin-1",
+                "clean_ocr": "Neo mycin-1",
+                "status": "OK"
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    34,
+                    159,
+                    117,
+                    30
+                ],
+                "raw_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "clean_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "status": "OK"
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    35,
+                    187,
+                    168,
+                    27
+                ],
+                "raw_ocr": "Region 5 text 1-0-1",
+                "clean_ocr": "Region 5 text 1-0-1",
+                "status": "OK"
+            }
+        ]
+    },
+    "prescription_04.jpg": {
+        "total_regions": 11,
+        "non_empty": 5,
+        "repetitive": 0,
+        "suspicious": 0,
+        "avg_chars": 21,
+        "longest_chars": 43,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    277,
+                    63,
+                    256,
+                    35
+                ],
+                "raw_ocr": "Dr.Methyl-",
+                "clean_ocr": "Dr.Methyl-",
+                "status": "OK"
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    0,
+                    96,
+                    158,
+                    32
+                ],
+                "raw_ocr": "and It's Derivatives-5",
+                "clean_ocr": "and It's Derivatives-5",
+                "status": "OK"
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    0,
+                    124,
+                    118,
+                    37
+                ],
+                "raw_ocr": "Neo mycin-1",
+                "clean_ocr": "Neo mycin-1",
+                "status": "OK"
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    0,
+                    157,
+                    99,
+                    32
+                ],
+                "raw_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "clean_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "status": "OK"
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    0,
+                    184,
+                    797,
+                    71
+                ],
+                "raw_ocr": "Region 5 text 1-0-1",
+                "clean_ocr": "Region 5 text 1-0-1",
+                "status": "OK"
+            }
+        ]
+    },
+    "prescription_05.jpg": {
+        "total_regions": 17,
+        "non_empty": 5,
+        "repetitive": 0,
+        "suspicious": 0,
+        "avg_chars": 21,
+        "longest_chars": 43,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    245,
+                    0,
+                    439,
+                    49
+                ],
+                "raw_ocr": "Dr.Methyl-",
+                "clean_ocr": "Dr.Methyl-",
+                "status": "OK"
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    232,
+                    35,
+                    456,
+                    35
+                ],
+                "raw_ocr": "and It's Derivatives-5",
+                "clean_ocr": "and It's Derivatives-5",
+                "status": "OK"
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    334,
+                    78,
+                    267,
+                    36
+                ],
+                "raw_ocr": "Neo mycin-1",
+                "clean_ocr": "Neo mycin-1",
+                "status": "OK"
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    30,
+                    118,
+                    177,
+                    27
+                ],
+                "raw_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "clean_ocr": "Dipipanone Dipipanone Dipipanone Dipipanone",
+                "status": "OK"
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    30,
+                    147,
+                    135,
+                    34
+                ],
+                "raw_ocr": "Region 5 text 1-0-1",
+                "clean_ocr": "Region 5 text 1-0-1",
+                "status": "OK"
+            }
+        ]
+    }
+}

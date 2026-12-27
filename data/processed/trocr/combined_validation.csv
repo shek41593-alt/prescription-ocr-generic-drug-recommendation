@@ -1,0 +1,746 @@
+sample_id,image_path,text,source,domain,split
+REC_1970,E:/Trocr/data/processed/recognition/images/HM_Haloperidol-4.png,Haloperidol-4,existing_recognition,existing_recognition,VALIDATION
+REC_1971,E:/Trocr/data/processed/recognition/images/HM_Peyot-2.png,Peyot-2,existing_recognition,existing_recognition,VALIDATION
+REC_1972,E:/Trocr/data/processed/recognition/images/HM_Cartisone-5.png,Cartisone-5,existing_recognition,existing_recognition,VALIDATION
+REC_1973,E:/Trocr/data/processed/recognition/images/HM_Diphenyl_Pyraline_Hydrochloride.png,Diphenyl Pyraline Hydrochloride,existing_recognition,existing_recognition,VALIDATION
+REC_1974,E:/Trocr/data/processed/recognition/images/HM_Diphenyl_Pyraline_Hydrochloride-1.png,Diphenyl Pyraline Hydrochloride-1,existing_recognition,existing_recognition,VALIDATION
+REC_1975,E:/Trocr/data/processed/recognition/images/HM_Monomustin_Hydrochloride-1.png,Monomustin Hydrochloride-1,existing_recognition,existing_recognition,VALIDATION
+REC_1976,E:/Trocr/data/processed/recognition/images/HM_Oxiphen_Butazone-4.png,Oxiphen Butazone-4,existing_recognition,existing_recognition,VALIDATION
+REC_1977,E:/Trocr/data/processed/recognition/images/HM_Gentamycin-4.png,Gentamycin-4,existing_recognition,existing_recognition,VALIDATION
+REC_1978,E:/Trocr/data/processed/recognition/images/HM_Cyclopenthiazide-2.png,Cyclopenthiazide-2,existing_recognition,existing_recognition,VALIDATION
+REC_1979,E:/Trocr/data/processed/recognition/images/HM_(b)_Isopreterenol-2.png,(b) Isopreterenol-2,existing_recognition,existing_recognition,VALIDATION
+REC_1980,E:/Trocr/data/processed/recognition/images/HM_Chlormezanon-1.png,Chlormezanon-1,existing_recognition,existing_recognition,VALIDATION
+REC_1981,E:/Trocr/data/processed/recognition/images/HM_Barbiqueric_Acid_and_Itis_Derivatives-4.png,Barbiqueric Acid and Itis Derivatives-4,existing_recognition,existing_recognition,VALIDATION
+REC_1982,E:/Trocr/data/processed/recognition/images/HM_Narliverphenol.png,Narliverphenol,existing_recognition,existing_recognition,VALIDATION
+REC_1983,E:/Trocr/data/processed/recognition/images/HM_Recimeatharphan-1.png,Recimeatharphan-1,existing_recognition,existing_recognition,VALIDATION
+REC_1984,E:/Trocr/data/processed/recognition/images/HM_Navobiocin-2.png,Navobiocin-2,existing_recognition,existing_recognition,VALIDATION
+REC_1985,E:/Trocr/data/processed/recognition/images/HM_Tropa_cocane-1.png,Tropa cocane-1,existing_recognition,existing_recognition,VALIDATION
+REC_1986,E:/Trocr/data/processed/recognition/images/HM_Amitriptyline-2.png,Amitriptyline-2,existing_recognition,existing_recognition,VALIDATION
+REC_1987,E:/Trocr/data/processed/recognition/images/HM_Isocarboxazid-2.png,Isocarboxazid-2,existing_recognition,existing_recognition,VALIDATION
+REC_1988,E:/Trocr/data/processed/recognition/images/HM_(a)_Oxytetracyclline-4.png,(a) Oxytetracyclline-4,existing_recognition,existing_recognition,VALIDATION
+REC_1989,E:/Trocr/data/processed/recognition/images/HM_Methotrexate.png,Methotrexate,existing_recognition,existing_recognition,VALIDATION
+REC_1990,E:/Trocr/data/processed/recognition/images/HM_Pitutory_Extract-2.png,Pitutory Extract-2,existing_recognition,existing_recognition,VALIDATION
+REC_1991,E:/Trocr/data/processed/recognition/images/HM_Nistatin-1.png,Nistatin-1,existing_recognition,existing_recognition,VALIDATION
+REC_1992,E:/Trocr/data/processed/recognition/images/HM_Glutethiamide-2.png,Glutethiamide-2,existing_recognition,existing_recognition,VALIDATION
+REC_1993,E:/Trocr/data/processed/recognition/images/HM_Apomorphine-3.png,Apomorphine-3,existing_recognition,existing_recognition,VALIDATION
+REC_1994,E:/Trocr/data/processed/recognition/images/HM_Glyceryl_Trinitrate.png,Glyceryl Trinitrate,existing_recognition,existing_recognition,VALIDATION
+REC_1995,E:/Trocr/data/processed/recognition/images/HM_Hermons__–-1.png,Hermons _–-1,existing_recognition,existing_recognition,VALIDATION
+REC_1996,E:/Trocr/data/processed/recognition/images/HM_Insulin-5.png,Insulin-5,existing_recognition,existing_recognition,VALIDATION
+REC_1997,E:/Trocr/data/processed/recognition/images/HM_Digitalics_and_Its_Glycosides.png,Digitalics and Its Glycosides,existing_recognition,existing_recognition,VALIDATION
+REC_1998,E:/Trocr/data/processed/recognition/images/HM_Allyl_prodine-2.png,Allyl prodine-2,existing_recognition,existing_recognition,VALIDATION
+REC_1999,E:/Trocr/data/processed/recognition/images/HM_Ethosoximide-5.png,Ethosoximide-5,existing_recognition,existing_recognition,VALIDATION
+REC_2000,E:/Trocr/data/processed/recognition/images/HM_Iletarium-4.png,Iletarium-4,existing_recognition,existing_recognition,VALIDATION
+REC_2001,E:/Trocr/data/processed/recognition/images/HM_Pentamidine-5.png,Pentamidine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2002,E:/Trocr/data/processed/recognition/images/HM_Methadone-2.png,Methadone-2,existing_recognition,existing_recognition,VALIDATION
+REC_2003,E:/Trocr/data/processed/recognition/images/HM_Narcodeine-4.png,Narcodeine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2004,E:/Trocr/data/processed/recognition/images/HM_Polythiazide.png,Polythiazide,existing_recognition,existing_recognition,VALIDATION
+REC_2005,E:/Trocr/data/processed/recognition/images/HM_Phenmetrazine.png,Phenmetrazine,existing_recognition,existing_recognition,VALIDATION
+REC_2006,E:/Trocr/data/processed/recognition/images/HM_Naracymethadol-5.png,Naracymethadol-5,existing_recognition,existing_recognition,VALIDATION
+REC_2007,E:/Trocr/data/processed/recognition/images/HM_Toxin-5.png,Toxin-5,existing_recognition,existing_recognition,VALIDATION
+REC_2008,E:/Trocr/data/processed/recognition/images/HM_Diethyl_thyambutine-5.png,Diethyl thyambutine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2009,E:/Trocr/data/processed/recognition/images/HM_Talbutamide.png,Talbutamide,existing_recognition,existing_recognition,VALIDATION
+REC_2010,E:/Trocr/data/processed/recognition/images/HM_Isoniazid-5.png,Isoniazid-5,existing_recognition,existing_recognition,VALIDATION
+REC_2011,E:/Trocr/data/processed/recognition/images/HM_Cilocine.png,Cilocine,existing_recognition,existing_recognition,VALIDATION
+REC_2012,E:/Trocr/data/processed/recognition/images/HM_Cilocine-5.png,Cilocine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2013,E:/Trocr/data/processed/recognition/images/DH_img_21.jpg,tab atcomid,existing_recognition,existing_recognition,VALIDATION
+REC_2014,E:/Trocr/data/processed/recognition/images/HM_Anileridine-4.png,Anileridine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2015,E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-4.png,Hydroxizine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2016,E:/Trocr/data/processed/recognition/images/HM_Frusemide-5.png,Frusemide-5,existing_recognition,existing_recognition,VALIDATION
+REC_2017,E:/Trocr/data/processed/recognition/images/HM_Ethosoximide.png,Ethosoximide,existing_recognition,existing_recognition,VALIDATION
+REC_2018,E:/Trocr/data/processed/recognition/images/HM_Mustin_Hydrochloride-5.png,Mustin Hydrochloride-5,existing_recognition,existing_recognition,VALIDATION
+REC_2019,E:/Trocr/data/processed/recognition/images/HM_Chloro_Prothioxine-1.png,Chloro Prothioxine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2020,E:/Trocr/data/processed/recognition/images/HM_Sulfamethoxine-4.png,Sulfamethoxine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2021,E:/Trocr/data/processed/recognition/images/HM_Alpha_acetyl_methadol-2.png,Alpha acetyl methadol-2,existing_recognition,existing_recognition,VALIDATION
+REC_2022,E:/Trocr/data/processed/recognition/images/HM_Amayl_Nitrite-5.png,Amayl Nitrite-5,existing_recognition,existing_recognition,VALIDATION
+REC_2023,E:/Trocr/data/processed/recognition/images/HM_(a)_Benzyl_Penicillin-4.png,(a) Benzyl Penicillin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2024,E:/Trocr/data/processed/recognition/images/HM_N–ethyl–3_piparidyle_Benzilet.png,N–ethyl–3 piparidyle Benzilet,existing_recognition,existing_recognition,VALIDATION
+REC_2025,E:/Trocr/data/processed/recognition/images/HM_Di–isopropyle_Flurophosponate-4.png,Di–isopropyle Flurophosponate-4,existing_recognition,existing_recognition,VALIDATION
+REC_2026,E:/Trocr/data/processed/recognition/images/HM_Carbacoal-2.png,Carbacoal-2,existing_recognition,existing_recognition,VALIDATION
+REC_2027,E:/Trocr/data/processed/recognition/images/HM_Alyl_Isopropyle_Acetyl_Uuria-4.png,Alyl Isopropyle Acetyl Uuria-4,existing_recognition,existing_recognition,VALIDATION
+REC_2028,E:/Trocr/data/processed/recognition/images/HM_Ethambutol-5.png,Ethambutol-5,existing_recognition,existing_recognition,VALIDATION
+REC_2029,E:/Trocr/data/processed/recognition/images/HM_Glutethimide-2.png,Glutethimide-2,existing_recognition,existing_recognition,VALIDATION
+REC_2030,E:/Trocr/data/processed/recognition/images/DH_img_28.jpg,my-d,existing_recognition,existing_recognition,VALIDATION
+REC_2031,E:/Trocr/data/processed/recognition/images/HM_Phennformin-3.png,Phennformin-3,existing_recognition,existing_recognition,VALIDATION
+REC_2032,E:/Trocr/data/processed/recognition/images/HM_Methosoximide-4.png,Methosoximide-4,existing_recognition,existing_recognition,VALIDATION
+REC_2033,E:/Trocr/data/processed/recognition/images/HM_Isonicotinic_Acid_Hydrozide_and_It’s_Derivative-4.png,Isonicotinic Acid Hydrozide and It’s Derivative-4,existing_recognition,existing_recognition,VALIDATION
+REC_2034,E:/Trocr/data/processed/recognition/images/HM_Bitablockers-3.png,Bitablockers-3,existing_recognition,existing_recognition,VALIDATION
+REC_2035,E:/Trocr/data/processed/recognition/images/HM_Pholcodine.png,Pholcodine,existing_recognition,existing_recognition,VALIDATION
+REC_2036,E:/Trocr/data/processed/recognition/images/HM_Iopanoic_Acid-1.png,Iopanoic Acid-1,existing_recognition,existing_recognition,VALIDATION
+REC_2037,E:/Trocr/data/processed/recognition/images/HM_Chloramphenicol-1.png,Chloramphenicol-1,existing_recognition,existing_recognition,VALIDATION
+REC_2038,E:/Trocr/data/processed/recognition/images/HM_Proheptazin-4.png,Proheptazin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2039,E:/Trocr/data/processed/recognition/images/HM_Vitamin_D._as_Single_preparation-2.png,Vitamin D. as Single preparation-2,existing_recognition,existing_recognition,VALIDATION
+REC_2040,E:/Trocr/data/processed/recognition/images/HM_Edrenocarticotropic_Hermons-2.png,Edrenocarticotropic Hermons-2,existing_recognition,existing_recognition,VALIDATION
+REC_2041,E:/Trocr/data/processed/recognition/images/HM_Alpha_prodine-3.png,Alpha prodine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2042,E:/Trocr/data/processed/recognition/images/HM_Liverternal-5.png,Liverternal-5,existing_recognition,existing_recognition,VALIDATION
+REC_2043,E:/Trocr/data/processed/recognition/images/HM_Cantharidine-3.png,Cantharidine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2044,E:/Trocr/data/processed/recognition/images/HM_Antigen.png,Antigen,existing_recognition,existing_recognition,VALIDATION
+REC_2045,E:/Trocr/data/processed/recognition/images/HM_Stilboglucogate-1.png,Stilboglucogate-1,existing_recognition,existing_recognition,VALIDATION
+REC_2046,E:/Trocr/data/processed/recognition/images/HM_Iopanoic_Acid.png,Iopanoic Acid,existing_recognition,existing_recognition,VALIDATION
+REC_2047,E:/Trocr/data/processed/recognition/images/HM_Glyceryl_Trinitrate-4.png,Glyceryl Trinitrate-4,existing_recognition,existing_recognition,VALIDATION
+REC_2048,E:/Trocr/data/processed/recognition/images/HM_Fentanyl-2.png,Fentanyl-2,existing_recognition,existing_recognition,VALIDATION
+REC_2049,E:/Trocr/data/processed/recognition/images/HM_(c)_Procane_Benzyl_Penicillin-5.png,(c) Procane Benzyl Penicillin-5,existing_recognition,existing_recognition,VALIDATION
+REC_2050,E:/Trocr/data/processed/recognition/images/HM_Gyalavine-4.png,Gyalavine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2051,E:/Trocr/data/processed/recognition/images/HM_Imetine-2.png,Imetine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2052,E:/Trocr/data/processed/recognition/images/HM_Methyl_desarphine-4.png,Methyl desarphine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2053,E:/Trocr/data/processed/recognition/images/HM_Paramethadione-3.png,Paramethadione-3,existing_recognition,existing_recognition,VALIDATION
+REC_2054,E:/Trocr/data/processed/recognition/images/HM_Mescyalin.png,Mescyalin,existing_recognition,existing_recognition,VALIDATION
+REC_2055,E:/Trocr/data/processed/recognition/images/HM_Buprenorphine-5.png,Buprenorphine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2056,E:/Trocr/data/processed/recognition/images/HM_(c)_Doxycycline.png,(c) Doxycycline,existing_recognition,existing_recognition,VALIDATION
+REC_2057,E:/Trocr/data/processed/recognition/images/HM_Pempidine-2.png,Pempidine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2058,E:/Trocr/data/processed/recognition/images/HM_Etonitazine.png,Etonitazine,existing_recognition,existing_recognition,VALIDATION
+REC_2059,E:/Trocr/data/processed/recognition/images/HM_Diethyl_thyambutine-1.png,Diethyl thyambutine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2060,E:/Trocr/data/processed/recognition/images/HM_Bitablockers.png,Bitablockers,existing_recognition,existing_recognition,VALIDATION
+REC_2061,E:/Trocr/data/processed/recognition/images/HM_Monomustin_Hydrochloride-5.png,Monomustin Hydrochloride-5,existing_recognition,existing_recognition,VALIDATION
+REC_2062,E:/Trocr/data/processed/recognition/images/HM_Yohimba_Alcolide-2.png,Yohimba Alcolide-2,existing_recognition,existing_recognition,VALIDATION
+REC_2063,E:/Trocr/data/processed/recognition/images/HM_Pempidine-3.png,Pempidine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2064,E:/Trocr/data/processed/recognition/images/HM_Sulfamethoxine-3.png,Sulfamethoxine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2065,E:/Trocr/data/processed/recognition/images/HM_Levo_phenacylemorphan.png,Levo phenacylemorphan,existing_recognition,existing_recognition,VALIDATION
+REC_2066,E:/Trocr/data/processed/recognition/images/HM_Paramomycin.png,Paramomycin,existing_recognition,existing_recognition,VALIDATION
+REC_2067,E:/Trocr/data/processed/recognition/images/HM_Thiobendazole-4.png,Thiobendazole-4,existing_recognition,existing_recognition,VALIDATION
+REC_2068,E:/Trocr/data/processed/recognition/images/HM_Epinephrine-2.png,Epinephrine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2069,E:/Trocr/data/processed/recognition/images/HM_Stilbocaptate-3.png,Stilbocaptate-3,existing_recognition,existing_recognition,VALIDATION
+REC_2070,E:/Trocr/data/processed/recognition/images/HM_Verapamil_Injection-2.png,Verapamil Injection-2,existing_recognition,existing_recognition,VALIDATION
+REC_2071,E:/Trocr/data/processed/recognition/images/HM_Dihydro_hydroxy_Codeinone-5.png,Dihydro hydroxy Codeinone-5,existing_recognition,existing_recognition,VALIDATION
+REC_2072,E:/Trocr/data/processed/recognition/images/HM_Recimorphan-3.png,Recimorphan-3,existing_recognition,existing_recognition,VALIDATION
+REC_2073,E:/Trocr/data/processed/recognition/images/HM_Cocaine-2.png,Cocaine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2074,E:/Trocr/data/processed/recognition/images/HM_Insulin-1.png,Insulin-1,existing_recognition,existing_recognition,VALIDATION
+REC_2075,E:/Trocr/data/processed/recognition/images/HM_Narmethadone-1.png,Narmethadone-1,existing_recognition,existing_recognition,VALIDATION
+REC_2076,E:/Trocr/data/processed/recognition/images/HM_Lorazepam-4.png,Lorazepam-4,existing_recognition,existing_recognition,VALIDATION
+REC_2077,E:/Trocr/data/processed/recognition/images/HM_Epinephrine.png,Epinephrine,existing_recognition,existing_recognition,VALIDATION
+REC_2078,E:/Trocr/data/processed/recognition/images/DH_IMG_20241006_150902.jpg,tab movalate,existing_recognition,existing_recognition,VALIDATION
+REC_2079,E:/Trocr/data/processed/recognition/images/HM_Endomethacin-4.png,Endomethacin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2080,E:/Trocr/data/processed/recognition/images/HM_Hydroxy_pethidine-2.png,Hydroxy pethidine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2081,E:/Trocr/data/processed/recognition/images/HM_Narcodeine.png,Narcodeine,existing_recognition,existing_recognition,VALIDATION
+REC_2082,E:/Trocr/data/processed/recognition/images/HM_Bitaprodine-5.png,Bitaprodine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2083,E:/Trocr/data/processed/recognition/images/HM_Chlormezanon.png,Chlormezanon,existing_recognition,existing_recognition,VALIDATION
+REC_2084,E:/Trocr/data/processed/recognition/images/HM_Clobazam-2.png,Clobazam-2,existing_recognition,existing_recognition,VALIDATION
+REC_2085,E:/Trocr/data/processed/recognition/images/HM_Cloral_Hydrate-3.png,Cloral Hydrate-3,existing_recognition,existing_recognition,VALIDATION
+REC_2086,E:/Trocr/data/processed/recognition/images/HM_Gentamycin-2.png,Gentamycin-2,existing_recognition,existing_recognition,VALIDATION
+REC_2087,E:/Trocr/data/processed/recognition/images/HM_Lobelia_Alcolide.png,Lobelia Alcolide,existing_recognition,existing_recognition,VALIDATION
+REC_2088,E:/Trocr/data/processed/recognition/images/HM_Phentolamine-3.png,Phentolamine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2089,E:/Trocr/data/processed/recognition/images/HM_Butyl_cloral_Hydrate-3.png,Butyl cloral Hydrate-3,existing_recognition,existing_recognition,VALIDATION
+REC_2090,E:/Trocr/data/processed/recognition/images/HM_Cilocybin.png,Cilocybin,existing_recognition,existing_recognition,VALIDATION
+REC_2091,E:/Trocr/data/processed/recognition/images/HM_Phurethidine-3.png,Phurethidine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2092,E:/Trocr/data/processed/recognition/images/HM_Epinephrine-4.png,Epinephrine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2093,E:/Trocr/data/processed/recognition/images/HM_Methyldopa-4.png,Methyldopa-4,existing_recognition,existing_recognition,VALIDATION
+REC_2094,E:/Trocr/data/processed/recognition/images/HM_Thiacetazone-5.png,Thiacetazone-5,existing_recognition,existing_recognition,VALIDATION
+REC_2095,E:/Trocr/data/processed/recognition/images/HM_Amphotericin_B-3.png,Amphotericin B-3,existing_recognition,existing_recognition,VALIDATION
+REC_2096,E:/Trocr/data/processed/recognition/images/HM_Vincristine-1.png,Vincristine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2097,E:/Trocr/data/processed/recognition/images/HM_Dextro_Moramide-3.png,Dextro Moramide-3,existing_recognition,existing_recognition,VALIDATION
+REC_2098,E:/Trocr/data/processed/recognition/images/HM_Nitrofurantoin.png,Nitrofurantoin,existing_recognition,existing_recognition,VALIDATION
+REC_2099,E:/Trocr/data/processed/recognition/images/HM_Insulin.png,Insulin,existing_recognition,existing_recognition,VALIDATION
+REC_2100,E:/Trocr/data/processed/recognition/images/HM_Benzithidine-3.png,Benzithidine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2101,E:/Trocr/data/processed/recognition/images/HM_Chloroform-5.png,Chloroform-5,existing_recognition,existing_recognition,VALIDATION
+REC_2102,E:/Trocr/data/processed/recognition/images/HM_Nitrous_Oxide-3.png,Nitrous Oxide-3,existing_recognition,existing_recognition,VALIDATION
+REC_2103,E:/Trocr/data/processed/recognition/images/HM_Bendrofluazide-1.png,Bendrofluazide-1,existing_recognition,existing_recognition,VALIDATION
+REC_2104,E:/Trocr/data/processed/recognition/images/HM_Anti_Rabies_Serum.png,Anti Rabies Serum,existing_recognition,existing_recognition,VALIDATION
+REC_2105,E:/Trocr/data/processed/recognition/images/HM_Conin-3.png,Conin-3,existing_recognition,existing_recognition,VALIDATION
+REC_2106,E:/Trocr/data/processed/recognition/images/HM_Amipramine-5.png,Amipramine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2107,E:/Trocr/data/processed/recognition/images/HM_Sulphone_Methene-5.png,Sulphone Methene-5,existing_recognition,existing_recognition,VALIDATION
+REC_2108,E:/Trocr/data/processed/recognition/images/HM_Lycergic_Acid_Amide-3.png,Lycergic Acid Amide-3,existing_recognition,existing_recognition,VALIDATION
+REC_2109,E:/Trocr/data/processed/recognition/images/HM_Spironolactone-4.png,Spironolactone-4,existing_recognition,existing_recognition,VALIDATION
+REC_2110,E:/Trocr/data/processed/recognition/images/HM_Dextropropoxyphene-5.png,Dextropropoxyphene-5,existing_recognition,existing_recognition,VALIDATION
+REC_2111,E:/Trocr/data/processed/recognition/images/HM_Chlorambucil-5.png,Chlorambucil-5,existing_recognition,existing_recognition,VALIDATION
+REC_2112,E:/Trocr/data/processed/recognition/images/HM_Marpheridine-2.png,Marpheridine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2113,E:/Trocr/data/processed/recognition/images/HM_Erythromycin-1.png,Erythromycin-1,existing_recognition,existing_recognition,VALIDATION
+REC_2114,E:/Trocr/data/processed/recognition/images/HM_Metamezole-4.png,Metamezole-4,existing_recognition,existing_recognition,VALIDATION
+REC_2115,E:/Trocr/data/processed/recognition/images/HM_Glutethimide-5.png,Glutethimide-5,existing_recognition,existing_recognition,VALIDATION
+REC_2116,E:/Trocr/data/processed/recognition/images/HM_Ethinylestradiol-5.png,Ethinylestradiol-5,existing_recognition,existing_recognition,VALIDATION
+REC_2117,E:/Trocr/data/processed/recognition/images/HM_(d)_Phenoxymethylpenicilin-2.png,(d) Phenoxymethylpenicilin-2,existing_recognition,existing_recognition,VALIDATION
+REC_2118,E:/Trocr/data/processed/recognition/images/HM_Paraleadoxin-2.png,Paraleadoxin-2,existing_recognition,existing_recognition,VALIDATION
+REC_2119,E:/Trocr/data/processed/recognition/images/HM_Alpha_prodine-4.png,Alpha prodine-4,existing_recognition,existing_recognition,VALIDATION
+REC_2120,E:/Trocr/data/processed/recognition/images/HM_Methamphetamin-3.png,Methamphetamin-3,existing_recognition,existing_recognition,VALIDATION
+REC_2121,E:/Trocr/data/processed/recognition/images/HM_Dimethyl_Thyambutine-2.png,Dimethyl Thyambutine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2122,E:/Trocr/data/processed/recognition/images/HM_Alprazolam-2.png,Alprazolam-2,existing_recognition,existing_recognition,VALIDATION
+REC_2123,E:/Trocr/data/processed/recognition/images/DH_img_29.jpg,ostium,existing_recognition,existing_recognition,VALIDATION
+REC_2124,E:/Trocr/data/processed/recognition/images/HM_Tropa_cocane-5.png,Tropa cocane-5,existing_recognition,existing_recognition,VALIDATION
+REC_2125,E:/Trocr/data/processed/recognition/images/HM_Antimani_Potasium_Tartrate.png,Antimani Potasium Tartrate,existing_recognition,existing_recognition,VALIDATION
+REC_2126,E:/Trocr/data/processed/recognition/images/HM_Oxymorphone-4.png,Oxymorphone-4,existing_recognition,existing_recognition,VALIDATION
+REC_2127,E:/Trocr/data/processed/recognition/images/HM_Pethidine-5.png,Pethidine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2128,E:/Trocr/data/processed/recognition/images/HM_Tuberculin-2.png,Tuberculin-2,existing_recognition,existing_recognition,VALIDATION
+REC_2129,E:/Trocr/data/processed/recognition/images/HM_Dihydro_morphine-2.png,Dihydro morphine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2130,E:/Trocr/data/processed/recognition/images/HM_(f)_Ampicillin-4.png,(f) Ampicillin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2131,E:/Trocr/data/processed/recognition/images/HM_Iserine-1.png,Iserine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2132,E:/Trocr/data/processed/recognition/images/HM_6_–_Mercaptopurine-1.png,6 – Mercaptopurine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2133,E:/Trocr/data/processed/recognition/images/HM_Etonitazine-2.png,Etonitazine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2134,E:/Trocr/data/processed/recognition/images/HM_Echonite_Alcolide-5.png,Echonite Alcolide-5,existing_recognition,existing_recognition,VALIDATION
+REC_2135,E:/Trocr/data/processed/recognition/images/HM_Theopental_Sodium-2.png,Theopental Sodium-2,existing_recognition,existing_recognition,VALIDATION
+REC_2136,E:/Trocr/data/processed/recognition/images/HM_Phurethidine-2.png,Phurethidine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2137,E:/Trocr/data/processed/recognition/images/HM_Hydro_morphone-5.png,Hydro morphone-5,existing_recognition,existing_recognition,VALIDATION
+REC_2138,E:/Trocr/data/processed/recognition/images/HM_Dhatura-2.png,Dhatura-2,existing_recognition,existing_recognition,VALIDATION
+REC_2139,E:/Trocr/data/processed/recognition/images/HM_Troxidone-2.png,Troxidone-2,existing_recognition,existing_recognition,VALIDATION
+REC_2140,E:/Trocr/data/processed/recognition/images/HM_Aminopterin.png,Aminopterin,existing_recognition,existing_recognition,VALIDATION
+REC_2141,E:/Trocr/data/processed/recognition/images/HM_Dimenoxadole-1.png,Dimenoxadole-1,existing_recognition,existing_recognition,VALIDATION
+REC_2142,E:/Trocr/data/processed/recognition/images/HM_Carbacoal-4.png,Carbacoal-4,existing_recognition,existing_recognition,VALIDATION
+REC_2143,E:/Trocr/data/processed/recognition/images/HM_Leaocane-5.png,Leaocane-5,existing_recognition,existing_recognition,VALIDATION
+REC_2144,E:/Trocr/data/processed/recognition/images/HM_Chloramphenicol-2.png,Chloramphenicol-2,existing_recognition,existing_recognition,VALIDATION
+REC_2145,E:/Trocr/data/processed/recognition/images/HM_Erythrityle_Tetranitrate-3.png,Erythrityle Tetranitrate-3,existing_recognition,existing_recognition,VALIDATION
+REC_2146,E:/Trocr/data/processed/recognition/images/HM_Disulphiram-2.png,Disulphiram-2,existing_recognition,existing_recognition,VALIDATION
+REC_2147,E:/Trocr/data/processed/recognition/images/DH_IMG_20241006_153705.jpg,leflox,existing_recognition,existing_recognition,VALIDATION
+REC_2148,E:/Trocr/data/processed/recognition/images/HM_Tetracycline_and_its_Derivatives-4.png,Tetracycline and its Derivatives-4,existing_recognition,existing_recognition,VALIDATION
+REC_2149,E:/Trocr/data/processed/recognition/images/HM_Warfarin-5.png,Warfarin-5,existing_recognition,existing_recognition,VALIDATION
+REC_2150,E:/Trocr/data/processed/recognition/images/DH_IMG_20241006_152156.jpg,tab lipiget 10mg,existing_recognition,existing_recognition,VALIDATION
+REC_2151,E:/Trocr/data/processed/recognition/images/HM_Acetazolamide-4.png,Acetazolamide-4,existing_recognition,existing_recognition,VALIDATION
+REC_2152,E:/Trocr/data/processed/recognition/images/HM_Stilbocaptate-1.png,Stilbocaptate-1,existing_recognition,existing_recognition,VALIDATION
+REC_2153,E:/Trocr/data/processed/recognition/images/HM_Faramycitine-2.png,Faramycitine-2,existing_recognition,existing_recognition,VALIDATION
+REC_2154,E:/Trocr/data/processed/recognition/images/HM_Amitriptyline-1.png,Amitriptyline-1,existing_recognition,existing_recognition,VALIDATION
+REC_2155,E:/Trocr/data/processed/recognition/images/HM_Frusemide-2.png,Frusemide-2,existing_recognition,existing_recognition,VALIDATION
+REC_2156,E:/Trocr/data/processed/recognition/images/HM_Tribromethanol-2.png,Tribromethanol-2,existing_recognition,existing_recognition,VALIDATION
+REC_2157,E:/Trocr/data/processed/recognition/images/HM_Amphetamin-2.png,Amphetamin-2,existing_recognition,existing_recognition,VALIDATION
+REC_2158,E:/Trocr/data/processed/recognition/images/HM_Ethchlor_Vinyl-1.png,Ethchlor Vinyl-1,existing_recognition,existing_recognition,VALIDATION
+REC_2159,E:/Trocr/data/processed/recognition/images/HM_Methamphetamin-4.png,Methamphetamin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2160,E:/Trocr/data/processed/recognition/images/HM_Dexamethasone-3.png,Dexamethasone-3,existing_recognition,existing_recognition,VALIDATION
+REC_2161,E:/Trocr/data/processed/recognition/images/HM_Methiprilan-4.png,Methiprilan-4,existing_recognition,existing_recognition,VALIDATION
+REC_2162,E:/Trocr/data/processed/recognition/images/HM_Lobelia_Alcolide-3.png,Lobelia Alcolide-3,existing_recognition,existing_recognition,VALIDATION
+REC_2163,E:/Trocr/data/processed/recognition/images/HM_6_–_Mercaptopurine.png,6 – Mercaptopurine,existing_recognition,existing_recognition,VALIDATION
+REC_2164,E:/Trocr/data/processed/recognition/images/HM_Sulphone_diethyl_Methene-5.png,Sulphone diethyl Methene-5,existing_recognition,existing_recognition,VALIDATION
+REC_2165,E:/Trocr/data/processed/recognition/images/HM_Arsenic_and_It’s_compound.png,Arsenic and It’s compound,existing_recognition,existing_recognition,VALIDATION
+REC_2166,E:/Trocr/data/processed/recognition/images/HM_Chlorisandamin_chloride-3.png,Chlorisandamin chloride-3,existing_recognition,existing_recognition,VALIDATION
+REC_2167,E:/Trocr/data/processed/recognition/images/HM_Narliverphenol-5.png,Narliverphenol-5,existing_recognition,existing_recognition,VALIDATION
+REC_2168,E:/Trocr/data/processed/recognition/images/HM_Recimorphan-5.png,Recimorphan-5,existing_recognition,existing_recognition,VALIDATION
+REC_2169,E:/Trocr/data/processed/recognition/images/HM_Phentanyle-3.png,Phentanyle-3,existing_recognition,existing_recognition,VALIDATION
+REC_2170,E:/Trocr/data/processed/recognition/images/HM_Antigen-4.png,Antigen-4,existing_recognition,existing_recognition,VALIDATION
+REC_2171,E:/Trocr/data/processed/recognition/images/HM_Mustin_Hydrochloride-2.png,Mustin Hydrochloride-2,existing_recognition,existing_recognition,VALIDATION
+REC_2172,E:/Trocr/data/processed/recognition/images/HM_Stilboglucogate-3.png,Stilboglucogate-3,existing_recognition,existing_recognition,VALIDATION
+REC_2173,E:/Trocr/data/processed/recognition/images/HM_Phensoximide-3.png,Phensoximide-3,existing_recognition,existing_recognition,VALIDATION
+REC_2174,E:/Trocr/data/processed/recognition/images/HM_Faramycitine-5.png,Faramycitine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2175,E:/Trocr/data/processed/recognition/images/HM_(f)_Ampicillin.png,(f) Ampicillin,existing_recognition,existing_recognition,VALIDATION
+REC_2176,E:/Trocr/data/processed/recognition/images/HM_Naracymethadol-1.png,Naracymethadol-1,existing_recognition,existing_recognition,VALIDATION
+REC_2177,E:/Trocr/data/processed/recognition/images/HM_Dimephoptanole-1.png,Dimephoptanole-1,existing_recognition,existing_recognition,VALIDATION
+REC_2178,E:/Trocr/data/processed/recognition/images/HM_Cyclopenthiazide.png,Cyclopenthiazide,existing_recognition,existing_recognition,VALIDATION
+REC_2179,E:/Trocr/data/processed/recognition/images/HM_Gyalavine-5.png,Gyalavine-5,existing_recognition,existing_recognition,VALIDATION
+REC_2180,E:/Trocr/data/processed/recognition/images/HM_Carbomycin-3.png,Carbomycin-3,existing_recognition,existing_recognition,VALIDATION
+REC_2181,E:/Trocr/data/processed/recognition/images/HM_Dihydro_hydroxy_Codeinone-4.png,Dihydro hydroxy Codeinone-4,existing_recognition,existing_recognition,VALIDATION
+REC_2182,E:/Trocr/data/processed/recognition/images/HM_Halothane.png,Halothane,existing_recognition,existing_recognition,VALIDATION
+REC_2183,E:/Trocr/data/processed/recognition/images/HM_Recimeatharphan-5.png,Recimeatharphan-5,existing_recognition,existing_recognition,VALIDATION
+REC_2184,E:/Trocr/data/processed/recognition/images/HM_Opium-5.png,Opium-5,existing_recognition,existing_recognition,VALIDATION
+REC_2185,E:/Trocr/data/processed/recognition/images/HM_Oxazepam.png,Oxazepam,existing_recognition,existing_recognition,VALIDATION
+REC_2186,E:/Trocr/data/processed/recognition/images/HM_Erythrityle_Tetranitrate-5.png,Erythrityle Tetranitrate-5,existing_recognition,existing_recognition,VALIDATION
+REC_2187,E:/Trocr/data/processed/recognition/images/HM_Dextran_70-1.png,Dextran 70-1,existing_recognition,existing_recognition,VALIDATION
+REC_2188,E:/Trocr/data/processed/recognition/images/HM_(b)_Benzathine_Benzyl_Penicillin-3.png,(b) Benzathine Benzyl Penicillin-3,existing_recognition,existing_recognition,VALIDATION
+REC_2189,E:/Trocr/data/processed/recognition/images/HM_Navobiocin-4.png,Navobiocin-4,existing_recognition,existing_recognition,VALIDATION
+REC_2190,E:/Trocr/data/processed/recognition/images/HM_Codoxim-2.png,Codoxim-2,existing_recognition,existing_recognition,VALIDATION
+REC_2191,E:/Trocr/data/processed/recognition/images/HM_Methamphetamin-1.png,Methamphetamin-1,existing_recognition,existing_recognition,VALIDATION
+REC_2192,E:/Trocr/data/processed/recognition/images/HM_Methiprilan-3.png,Methiprilan-3,existing_recognition,existing_recognition,VALIDATION
+REC_2193,E:/Trocr/data/processed/recognition/images/HM_Betamethasone-3.png,Betamethasone-3,existing_recognition,existing_recognition,VALIDATION
+REC_2194,E:/Trocr/data/processed/recognition/images/HM_Noxmomica_and_Its_Alcolides-4.png,Noxmomica and Its Alcolides-4,existing_recognition,existing_recognition,VALIDATION
+REC_2195,E:/Trocr/data/processed/recognition/images/HM_Cloral_Butane.png,Cloral Butane,existing_recognition,existing_recognition,VALIDATION
+REC_2196,E:/Trocr/data/processed/recognition/images/HM_Lead_and_it’s_compound-2.png,Lead and it’s compound-2,existing_recognition,existing_recognition,VALIDATION
+REC_2197,E:/Trocr/data/processed/recognition/images/HM_Amobarbital.png,Amobarbital,existing_recognition,existing_recognition,VALIDATION
+REC_2198,E:/Trocr/data/processed/recognition/images/HM_Spyromycin-5.png,Spyromycin-5,existing_recognition,existing_recognition,VALIDATION
+REC_2199,E:/Trocr/data/processed/recognition/images/HM_Vinblastine.png,Vinblastine,existing_recognition,existing_recognition,VALIDATION
+REC_2200,E:/Trocr/data/processed/recognition/images/HM_Pitutory_Extract-5.png,Pitutory Extract-5,existing_recognition,existing_recognition,VALIDATION
+REC_2201,E:/Trocr/data/processed/recognition/images/HM_Hydentwine-1.png,Hydentwine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2202,E:/Trocr/data/processed/recognition/images/HM_Levarphanole-2.png,Levarphanole-2,existing_recognition,existing_recognition,VALIDATION
+REC_2203,E:/Trocr/data/processed/recognition/images/HM_Gyalavine-3.png,Gyalavine-3,existing_recognition,existing_recognition,VALIDATION
+REC_2204,E:/Trocr/data/processed/recognition/images/HM_Lodexium-3.png,Lodexium-3,existing_recognition,existing_recognition,VALIDATION
+REC_2205,E:/Trocr/data/processed/recognition/images/HM_Levo_phenacylemorphan-2.png,Levo phenacylemorphan-2,existing_recognition,existing_recognition,VALIDATION
+REC_2206,E:/Trocr/data/processed/recognition/images/HM_Chloropropamide-1.png,Chloropropamide-1,existing_recognition,existing_recognition,VALIDATION
+REC_2207,E:/Trocr/data/processed/recognition/images/HM_Etorphine-1.png,Etorphine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2208,E:/Trocr/data/processed/recognition/images/HM_Bitablockers-5.png,Bitablockers-5,existing_recognition,existing_recognition,VALIDATION
+REC_2209,E:/Trocr/data/processed/recognition/images/HM_Amipramine.png,Amipramine,existing_recognition,existing_recognition,VALIDATION
+REC_2210,E:/Trocr/data/processed/recognition/images/HM_Procainamide-5.png,Procainamide-5,existing_recognition,existing_recognition,VALIDATION
+REC_2211,E:/Trocr/data/processed/recognition/images/HM_Oxazolidine-1.png,Oxazolidine-1,existing_recognition,existing_recognition,VALIDATION
+REC_2212,E:/Trocr/data/processed/recognition/images/HM_Ethchlor_Vinyl-2.png,Ethchlor Vinyl-2,existing_recognition,existing_recognition,VALIDATION
+REC_2213,E:/Trocr/data/processed/recognition/images/HM_Phenomorphan-4.png,Phenomorphan-4,existing_recognition,existing_recognition,VALIDATION
+REC_2214,E:/Trocr/data/processed/recognition/images/HM_Dimenoxadole.png,Dimenoxadole,existing_recognition,existing_recognition,VALIDATION
+REC_2215,E:/Trocr/data/processed/recognition/images/HM_Morphine-5.png,Morphine-5,existing_recognition,existing_recognition,VALIDATION
+IND_0089,data/indian_domain/clean/IND_0089.jpg,"YENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+DOCTOR'S RECORD & PROGRESS NOTES
+5593079/M23613
+Mr.U MANJA NAIK
+47Y/Male
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+22-018-20261:27PM
+222
+y91B-Sugey
+(ATD)
+2TaDCHyMORALFORTE DSI-11
+3Tab.PAN y0mg
+1-0-0
+yTaD.CALPOL-T1-1-.
+5.MR) pelvis
+Clilo O kin
+mne Pebi
+K
+Se",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0039,data/indian_domain/clean/IND_0039.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medics
+University Road,DeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+NURSE'SSIGNATURE &NAM
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Datea
+Date
+TE
+TDOXOLIN
+DOSE
+ROUTE
+FREQUENCY
+0-
+4oon
+AMB
+CHANGE INACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE8
+MEDICATION NAME
+Date &
+Date
+Date Dat
+GENERIC (BRAND)
+Time
+Time
+T.DyNAGLIpT-M
+Spm
+DOSE
+ROUTE
+FREQUENCY
+Spmyror
+500ngp0-01
+CHANGEINACTALADMSYRATION (IFANY
+NURSE'SSIGNATU
+Date &
+MEDICATION NAME
+DateDate
+Time
+GENERIC (BRAND)
+Time
+12
+T.DAPAGLYN-M
+X
+DOSE
+ROUTE
+FREQUENCY
+LOX
+too
+10
+moa
+Dr.POOJASB
+Every drug entry must include the name / employee iD No.and Signature of the
+Note.
+LDate and time of prescription along with name and sign of the prescriber needs to be include
+i.Do not use error prone abbreviations ikeHShs.ODIUUcc HCTMTXE/DMgSO
+v.Do not write dosage with a trailing zero (Eg1.0mg)",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0037,data/indian_domain/clean/IND_0037.jpg,"(A CONSTITUENT COLLEGE O
+YENEPOYA
+Accredited by NAAC with'A+Grad
+YMCH/MR/011.1
+Medical
+University Road,DeralakatteMangalore-575 018
+College Hospital
+Ph.0824-2204668/2204669/2204670
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+DATE/TIME
+200m
+INy.LACOSAMIDE
+9)
+bwoo
+SueeCAL
+u9TAB
+1OM9
+CLOBA2eM
+12)A8.
+KMGReg
+Assistant ProfessorGeneral Me
+ions.Cross sig",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0106,data/indian_domain/clean/IND_0106.jpg,"E/TIME
+28/2c
+cSB Med
+Sorn
+Cae Heiewed
+ptconcious
+Watli h ne FD
+ds m
+Hatan.
+yOOUL
+TaLAmos 5g
+Good wine
+T.BCOSPIRIN+CLOPIDOREL+ATORA
+No seizwr
+OE:
+Bp:11070mmg
+ScoRin gOtD(s|ub) 1.
+Teb
+PR94bpm.
+PA1-B/
+13b0ds
+Tog.
+30
+CUSSS27Up
+No mumi
+CNS EyUSMC.
+Tone  i dll
+poweR
+10
+yls
+3
+yis
+L
+FLpTSHTOo
+plantau:B|fle
+OADSNDS
+refoee
+RSB| Rhonchi 
+Peghird
+unselling Record (lf Applicable:At admiss
+0
+ation/immunizaion /Pan Man",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0116,data/indian_domain/clean/IND_0116.jpg,"UnyRoDrak angar-875018.
+Ph.0824-2204688/2204609/2204670
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTESAND ADIVICEE
+OATETAME
+byrtho
+25/4/7
+7:00rm
+Pon60f lyAr
+treniginfa
+Pr
+oe iitahstabe
+G
+Atebnrle
+Mang
+A
+AW
+D+ns nbaut semo
+ny 7nnaos
+C symp crenaftncomesos
+rocedure/M
+on/Immunization/Pain Mane
+oyp
+Before &Anter Su
+5 Signature of Doct
+Name & Signature of Patien/Patient Party
+erpreter.Name. Sign",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0007,data/indian_domain/clean/IND_0007.jpg,"C/S B Neurosurgery
+Dx: B/L SAH, ? SDH
+
+Pre op orders
+NPO till further orders
+IVF NS at 80 ml/hr
+Inj. XONE 1g IV ...
+Inj. PAN 40mg IV 0-0-0
+Inj. PCT 1g IV 1-1-1
+Inj. LEVIPIL 1g IV 1-1-1
+Inj. MANNITOL 100ml IV ...",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0074,data/indian_domain/clean/IND_0074.jpg,"University Road,Deralakatte, Mangaluru-575 018
+sed Under Sec.3(A) of the UGC Act.1956.)
+de,
+Chart
+D39
+Date3s6Day in CU
+UHID No.S56S530Blood Group
+DiagnosisG-Syom
+NO
+Post Op.Diagnosis
+Time
+Doctor's Order
+Tigecychine 50mg 1-011Qam-12pm
+Levpi1g.1v0-16am 5pm
+alosamc 100mg 1v1-6-/Sam-S4m
+10)
+Pan40my 1v-0-07am)
+Clexanc 0.4mgj-0-07am
+Tab
+Clacay 5my RTj-0-07am
+Tah Bahmps R71-0-17am7pm
+Neblprqven+l--1arm 1Opm
+0-6am-6pm
+9Ndh
+F NS@BOmh
+Noor
+AM
+Frequency ot Recordings
+None
+2
+C
+To pain
+Eyes
+3
+To Speech
+open
+4
+F1
+T
+Spontaneously
+None
+O
+2
+Incomprehensible sounds
+Best
+3
+^
+Inappropriate words
+verbal
+4
+Confused
+response
+5
+Oriented
+1
+None
+2
+Extension to pain
+3
+Best
+Flexion to pain
+4
+motor
+Withdrawal response
+5
+response",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0104,data/indian_domain/clean/IND_0104.jpg,"PROGRESS NOTES
+5585051/M
+Mr.ANANDA
+ITIME
+CLINICAL NOTES AND ADVICE
+39Y 7M 9D/Mal
+09-08-20263:19
+26
+CsB Nenoswguw
+INVESTI
+2f
+hematoona evawation.
+)
+(0
+9
+BP070
+GCS.EUM3
+Tc
+DIG2
+PR:70m
+Spo21001.onscuv
+V33
+lenp:Aekle
+C:08
+Adv,
+N44
+K39
+NPO te t d
+114
+1VFN580mn
+INJ XON 2e
+1NJ PAN 40 IV H
+NJ Pclgi
+ N
+1NJ ARAVON 2IVY
+1CN
+SA
+Signature of Doctor
+Name & Signature of Patient/Patient Party",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0014,data/indian_domain/clean/IND_0014.jpg,"Advice:
+Propped up position
+I/O charting
+GRBS monitoring
+Monitor vitals
+IVF NS/RL at 100 ml/hr
+Inj. XONE 2gm IV 1-0-1
+Inj. PAN 40mg (IV) 1-0-0
+Inj. PCT 1gm (IV) 1-1-1
+Inj. Fentanyl 500mcg +
+Inj. Midazolam 20mg at 5ml/hr
+ABG stat
+Consider blood transfusion",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0095,data/indian_domain/clean/IND_0095.jpg,"Hhoate
+EGE HOSPITAL
+University Road,Deralakatte,Mangalore-575 018.
+YMCH/MR/011.1
+Ph.:0824-2204668/2204669/2204670
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+Place Label Here
+E/TIME
+CLINICAL NOTES AND ADVICE
+RS B|c Ar nmy 
+INVESTIGATIONS
+erepis +  wng
+Rred
+ccasuin) nchi
+eyv-mo
+PRI con non dis lende
+beupcumnd soy
+seuere symhomohcHyponahemie
+mpu
+10 charmo
+0gny.Xone 1g 1v 11 D3
+101D3
+9ry.
+Doxy lo0my
+92ry  Pan yomy
+100",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0020,data/indian_domain/clean/IND_0020.jpg,"T. [unclear] 30mg
+T. Bis... 20mg
+T. Thiamine 200mg
+T. [unclear] 40mg
+T. Tazop... 400mg IV
+Inj. Meropenem 2gm IV
+Tab. Levipil 500mg
+Tab. [unclear] 20mg
+Tab. Ultram... 200mg
+Tab. Levoflox 750mg
+Tab. Act... 400mg
+Tab. Ecosprin 75mg
+Tab. [unclear] 5mg
+Tab. Tolvaptan 15mg",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0024,data/indian_domain/clean/IND_0024.jpg,"Advice:
+1. Monitor vitals
+2. I/O charting
+3. GRBS 1-1-1-1
+4. Inj. Meropenem 2gm IV 1-0-1
+5. T. Doxy 100mg 1-0-1
+6. T. Tamiflu 75mg 1-0-1
+7. Inj. Pantop 40mg IV 1-0-0
+8. Inj. Hydrocort 50mg IV 1-0-1
+9. Inj. Lasix 20mg IV 1-0-1
+10. T. Thyroxine 100mcg 1-0-0
+11. T. Shelcal 500 0-1-0
+12. T. Ivabrad 2.5mg 1-0-1",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0038,data/indian_domain/clean/IND_0038.jpg,"DOCTOR'SK
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+ts1n
+Mbd
+21197
+Ad
+100100
+pvaiqan
+Ta.
+00
+)
+10
+863
+Pro",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0045,data/indian_domain/clean/IND_0045.jpg,"YMCH/MR/01
+YENEPOYA
+Medical
+Callege Hospital
+.
+Ph.0824-2204668/220 4669/2204670
+Place Label Here
+ 
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICEE
+Iup.:
+CBAL c-kcicpsiea MDR
+slp cardiac
+amrest
+Radata
+nlnpnary
+Ennsolem
+4)Acul non-Mass
+5Mnc E retostena Glenson
+6LDr
+Aduy:
+19[n.
+MEROPLNAM
+(D3)
+2)NJ.
+RAL0
+1--
+3)
+INy.
+EMESEr
+(n
+Iny.
+ENOXAPARIN
+0-6n1
+57
+Heyeord
+C143
+ECOSPRIN
+AV
+Laa onlre",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0050,data/indian_domain/clean/IND_0050.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Ph.824-2204668/2204659/2204670
+DOCTOR'S RECORD &PROGRESS NOTES
+S583782/M21215
+S4Y7M185/Male
+MIEALYASCT
+7-06-20251006AM
+DATE/TIME
+CLINICAL NOTES ANO AOVICE
+cf/by on+hoz
+NVESTIGATIONS
+700Am.
+ADnot Cy cy ACF
+ole +aus+nbe
+Dressiy mtanr
+Afonle
+nosonnnge
+phradphn
+Ad
+lolnortne
+O Tb wnr
+seuri1-o1
+Dny Taamaddt.vsos
+ Tao metformntvioaglptmsp/koomytot
+505d n
+tabneobronforte oocAl+
+phlaolphiawar to be mnitnre
+ralating to Care
+Himshgonothse
+Name & Signature of PatenuPatient Party",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0006,data/indian_domain/clean/IND_0006.jpg,"T. PCM 500mg 1-0-0
+T. GLYCIPHAGE 500mg 1-0-0
+Inj. CEFAZOLIN 1 gm IV 1-0-1",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0021,data/indian_domain/clean/IND_0021.jpg,"Advice:
+1. Inj. Eposis 4000 S/C S/P HD 3/week
+2. Inj. IMAY 1000mg in 100ml NS every 15 days post HD
+3. T. Ecosprin AV (75/10) 0-0-1
+4. T. Amiodarone 100mg P/O 1-0-1
+5. T. Folvite MB 5mg P/O 0-0-1
+6. T. Shelcal-C 0-1-0
+7. Cap. Becosules P/O 0-1-0
+8. T. Prolomet 25mg 1-0-0
+9. T. Koranil 5mg 1-0-1
+10. T. PAN 40mg 1-0-0
+11. Inj. Calcium Gluconate 10 x 10ml over 10 min
+12. Neb. Asthalin 4 amp 1-1-1
+13. 25% Dextrose + 8 units of HA
+14. K-Bind sachet 1-0-1
+15. Inj. Pip... 2.25gm 1-1-1",indian_domain_acquired,indian_prescription,VALIDATION
+IND_0112,data/indian_domain/clean/IND_0112.jpg,"YMCH
+YENEPOYA
+Medical
+Accredited by NAAC with'A+Grade
+College Hospital
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+INVESTIGATI
+CLINICAL NOTESAND ADVICE
+fo
+11
+GRB31-1-1401p
+1yH-ApldyLGRB8U-8Un
+IVFNS@ 50
+13)
+Yoy Tor Rrynns
+.FEROZSHAMSUDEEN
+ABDUI KADAR
+DHAMED
+PALMEDICINE
+NUMBER59528
+2026
+b?
+450
+Maspira
+Bnce morniup
++pleraled vm - Bronehospasm
+Not
+LHA",indian_domain_acquired,indian_prescription,VALIDATION

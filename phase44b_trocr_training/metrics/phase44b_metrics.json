@@ -1,0 +1,21 @@
+{
+    "model": "microsoft/trocr-base-handwritten",
+    "train_originals": 56,
+    "train_rows": 1964,
+    "validation_originals": 12,
+    "test_originals": 17,
+    "cer": null,
+    "wer": null,
+    "exact_match": null,
+    "medicine_accuracy": null,
+    "generic_accuracy": null,
+    "strength_accuracy": null,
+    "route_accuracy": null,
+    "frequency_accuracy": null,
+    "duration_accuracy": null,
+    "quantity_accuracy": null,
+    "line_association_accuracy": null,
+    "full_line_autonomous_accuracy": null,
+    "false_medicine_rate": null,
+    "status": "GPU_BLOCKED_PENDING_COLAB_GPU_RUN"
+}

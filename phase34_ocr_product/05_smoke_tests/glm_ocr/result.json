@@ -1,0 +1,19 @@
+{
+    "model": "glm_ocr",
+    "data_manifest": "PRESENT",
+    "dependency_status": "NOT_READY",
+    "model_load_status": "NOT_READY",
+    "processor_status": "NOT_READY",
+    "image_preprocessing_status": "NOT_READY",
+    "target_preprocessing_status": "NOT_READY",
+    "forward_pass_status": "NOT_READY",
+    "loss_status": "NOT_READY",
+    "backward_pass_status": "NOT_READY",
+    "decode_status": "NOT_READY",
+    "gpu_status": "INSUFFICIENT",
+    "memory_status": "INSUFFICIENT",
+    "training_status": "NOT_READY",
+    "inference_status": "NOT_READY",
+    "overall_status": "NOT_READY",
+    "blocking_reason": "Supervised GLM training API unsupported/unavailable."
+}

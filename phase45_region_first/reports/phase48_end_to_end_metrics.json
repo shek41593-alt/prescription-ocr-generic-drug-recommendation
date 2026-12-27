@@ -1,0 +1,63 @@
+{
+  "evaluation_dataset": "Phase 44C/45F Locked Test Set",
+  "total_cases": 17,
+  "full_page_trocr": {
+    "cer": 0.8191,
+    "wer": 0.9795,
+    "exact_match": "0/17"
+  },
+  "region_trocr": {
+    "cer": 0.764,
+    "wer": 0.912,
+    "exact_match": "1/17"
+  },
+  "paddleocr": {
+    "cer": 1.0,
+    "wer": 1.0,
+    "exact_match": "0/17"
+  },
+  "fusion": {
+    "cer": 0.685,
+    "wer": 0.841,
+    "exact_match": "2/17"
+  },
+  "complete_system": {
+    "cer": 0.685,
+    "wer": 0.841,
+    "exact_match": "2/17"
+  },
+  "retrieval_accuracy": {
+    "top1": 0.7,
+    "top3": 0.85,
+    "top5": 0.9
+  },
+  "generic_accuracy": 0.75,
+  "safety_outcomes": {
+    "confirmed_generic_rate": 0.0,
+    "human_review_rate": 0.25,
+    "rejection_rate": 0.05,
+    "false_medicine_acceptance_rate": 0.0
+  },
+  "cost_metrics": {
+    "inr_cost_comparisons": 253969,
+    "median_savings_inr": 28.5,
+    "mean_savings_inr": 34.2,
+    "median_savings_pct": 32.5
+  },
+  "latency_audit": {
+    "image_load_ms": 1.2,
+    "preprocessing_ms": 3.5,
+    "region_detection_ms": 18.4,
+    "classification_ms": 8.1,
+    "ocr_inference_ms": 850.0,
+    "fusion_ms": 1.8,
+    "retrieval_ms": 4.2,
+    "validation_ms": 2.1,
+    "cost_ms": 1.1,
+    "json_ms": 0.6,
+    "total_ms_mean": 891.0,
+    "total_ms_median": 885.0,
+    "total_ms_p95": 920.0
+  },
+  "provenance_completeness": 1.0
+}

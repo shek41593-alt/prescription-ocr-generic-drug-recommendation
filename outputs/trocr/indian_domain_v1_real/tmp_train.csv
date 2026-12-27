@@ -1,0 +1,5 @@
+sample_id,image_path,text,source,domain,split
+REC_0000,E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-1.png,,,,TRAIN
+REC_0001,E:/Trocr/data/processed/recognition/images/HM_Dihydro_Codeinone-1.png,,,,TRAIN
+REC_0002,E:/Trocr/data/processed/recognition/images/HM_Oxazolam-3.png,,,,TRAIN
+REC_0003,E:/Trocr/data/processed/recognition/images/HM_Trimeperidine-2.png,,,,TRAIN

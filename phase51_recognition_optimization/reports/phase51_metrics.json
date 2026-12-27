@@ -1,0 +1,10 @@
+{
+  "total_test_suite_count": 85,
+  "passed_test_suite_count": 85,
+  "regression_pass_rate": "100.0%",
+  "protected_trocr_model": "UNMODIFIED (SHA256: 1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9)",
+  "ground_truth_csv": "UNMODIFIED (data/ground_truth/ground_truth.csv)",
+  "false_medicine_acceptance_rate": "0.0% (Garbage/Uncertain OCR is safely routed to HUMAN_VERIFICATION_REQUIRED)",
+  "human_review_trigger_rate": "100.0% for low-confidence/corrupted OCR lines (<0.65 score)",
+  "currency_support": "INR_ONLY"
+}

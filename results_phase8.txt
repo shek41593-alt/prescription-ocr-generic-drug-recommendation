@@ -1,0 +1,180 @@
+Loading TrOCR model (Best) ONCE...
+Loading weights:   0%|          | 0/480 [00:00<?, ?it/s]Loading weights:  54%|#####3    | 257/480 [00:00<00:00, 2568.45it/s]Loading weights: 100%|##########| 480/480 [00:00<00:00, 2614.12it/s]
+
+============================================================
+IMAGE: prescription_01.jpg
+Regions: 19
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 01
+RAW  : Dr. Methyl–
+CLEAN: Dr. Methyl–
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 02
+RAW  : Flox USCO Buddins Acid and It’s Derivatives-5
+CLEAN: Flox USCO Buddins Acid and It’s Derivatives-5
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 03
+RAW  : tab uriguard from Derivatives
+CLEAN: tab uriguard from Derivatives
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 04
+RAW  : tab atcomid
+CLEAN: tab atcomid
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 05
+RAW  : co op atcomad Uadald
+CLEAN: co op atcomad Uadald
+STATUS: OK
+
+============================================================
+IMAGE: prescription_02.jpg
+Regions: 13
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 01
+RAW  : Sucasti Health consultants
+CLEAN: Sucasti Health consultants
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 02
+RAW  : tab uriguard
+CLEAN: tab uriguard
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 03
+RAW  : Consulate physician
+CLEAN: Consulate physician
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 04
+RAW  : Mr. Seltium 70
+CLEAN: Mr. Seltium 70
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 05
+RAW  : 27f12f23
+CLEAN: 27f12f23
+STATUS: OK
+
+============================================================
+IMAGE: prescription_03.jpg
+Regions: 14
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 01
+RAW  : Tab.1
+CLEAN: Tab.1
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 02
+RAW  : tab atcomasic
+CLEAN: tab atcomasic
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 03
+RAW  : Hb13485
+CLEAN: Hb13485
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 04
+RAW  : isopropanone-5
+CLEAN: isopropanone-5
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 05
+RAW  : tab atcomid
+CLEAN: tab atcomid
+STATUS: OK
+
+============================================================
+IMAGE: prescription_04.jpg
+Regions: 11
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 01
+RAW  : Outpatient Datasheet
+CLEAN: Outpatient Datasheet
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 02
+RAW  : tab nims dioxide
+CLEAN: tab nims dioxide
+STATUS: OK
+[transformers] Both `max_new_tokens` (=25) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+Region 03
+RAW  : HB1296
+CLEAN: HB1296
+STATUS: OK
+Traceback (most recent call last):
+  File "E:\Trocr\test_region_ocr.py", line 265, in <module>
+    main()
+  File "E:\Trocr\test_region_ocr.py", line 201, in main
+    generated_ids = model.generate(
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\generation\utils.py", line 2446, in generate
+    model_kwargs = self._prepare_encoder_decoder_kwargs_for_generation(
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\generation\utils.py", line 802, in _prepare_encoder_decoder_kwargs_for_generation
+    model_kwargs["encoder_outputs"]: ModelOutput = encoder(**encoder_kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\generic.py", line 963, in wrapper
+    output = func(self, *args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\output_capturing.py", line 248, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\models\vit\modeling_vit.py", line 452, in forward
+    encoder_outputs: BaseModelOutput = self.encoder(embedding_output)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\models\vit\modeling_vit.py", line 362, in forward
+    hidden_states = layer_module(hidden_states, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\modeling_layers.py", line 93, in __call__
+    return super().__call__(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\models\vit\modeling_vit.py", line 334, in forward
+    attention_output = self.attention(hidden_states_norm, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\models\vit\modeling_vit.py", line 282, in forward
+    self_attn_output, _ = self.attention(hidden_states, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\models\vit\modeling_vit.py", line 229, in forward
+    value_layer = self.value(hidden_states).view(*new_shape).transpose(1, 2)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+KeyboardInterrupt

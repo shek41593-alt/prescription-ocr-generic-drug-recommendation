@@ -1,0 +1,2 @@
+med_accuracy,generic_accuracy,strength_accuracy,route_accuracy,frequency_accuracy,association_accuracy,full_line_v1_accuracy,full_line_v2_accuracy,other_order_accuracy,counts
+92.31,71.15,71.15,71.15,71.15,100.0,71.15,71.15,100.0,"{'total_records': 52, 'med_records': 52, 'other_order_records': 0, 'full_line_v1_correct': 37, 'full_line_v2_correct': 37}"

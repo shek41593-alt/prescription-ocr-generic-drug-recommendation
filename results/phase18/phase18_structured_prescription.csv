@@ -1,0 +1,17 @@
+line_id,ocr_text,type,medicine,generic_name,strength,dosage,route,frequency,frequency_display,duration,quantity,confidence,status,reason
+1,Inj. Meropenem 1 gm IV 1-0-1,Medication,Meropenem,Meropenem,1 gm,Not detected,IV,1-0-1,Morning: 1 · Afternoon: 0 · Night: 1,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+2,Inj. Vitapain K 10 mg OD,Medication,Vitapain K,Phytonadione (Vitamin K),10 mg,Not detected,Not detected,OD,Once daily (Morning: 1 · Afternoon: 0 · Night: 0),Not detected,Not detected,0.98,MATCHED,"High confidence match (98%), candidate margin 1.0"
+3,Inj. PAN 40 mg IV 1-0-0,Medication,PAN,Pantoprazole,40 mg,Not detected,IV,1-0-0,Morning: 1 · Afternoon: 0 · Night: 0,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+4,Inj. Emeset 4 mg IV SOS,Medication,Emeset,Ondansetron,4 mg,Not detected,IV,SOS,As needed,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+5,Inj. Buscopan 20 mg IV SOS,Medication,Buscopan,Hyoscine butylbromide,20 mg,Not detected,IV,SOS,As needed,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+6,IVF NS @ 75 ml/hr,OTHER_MEDICAL_ORDER,Normal Saline,Normal Saline,Not detected,Not detected,IV,Not detected,Not detected,Not detected,Not detected,1.0,EXTRACTED,IV Fluid / Clinical Procedure Order
+7,Tab Neo mycin 500mg 1-0-1,Medication,Neomycin,Neomycin,500 mg,Not detected,Oral,1-0-1,Morning: 1 · Afternoon: 0 · Night: 1,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+8,tab dioxip 10mg 150mg,Medication,Not confidently identified,,10 mg,Not detected,Oral,Not detected,Not detected,Not detected,Not detected,0.797,NO_CONFIDENT_MATCH,Low medicine match (42% < threshold)
+9,Alarmid 20-4,Medication,Not confidently identified,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,0.381,NO_CONFIDENT_MATCH,Low medicine match (38% < threshold)
+10,tab movel az,Medication,Not confidently identified,,Not detected,Not detected,Oral,Not detected,Not detected,Not detected,Not detected,0.7616,NO_CONFIDENT_MATCH,Low medicine match (53% < threshold)
+11,IVC. as per Doxycycline,Medication,Not confidently identified,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,0.6667,MATCHED_WITH_REVIEW,"Moderate match (66%), clinician review suggested"
+12,Tab Acidox 500mg 100mg,Medication,Not confidently identified,,500 mg,Not detected,Oral,Not detected,Not detected,Not detected,Not detected,0.8672,NO_CONFIDENT_MATCH,Low medicine match (63% < threshold)
+13,Meropenam 1 gm lV l-o-l,Medication,Meropenem,Meropenem,1 gm,Not detected,IV,1-0-1,Morning: 1 · Afternoon: 0 · Night: 1,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+14,PAN 40 m g lV 1-o-0,Medication,PAN,Pantoprazole,40 mg,Not detected,IV,1-0-0,Morning: 1 · Afternoon: 0 · Night: 0,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+15,Emeset 4mg lV SOS,Medication,Emeset,Ondansetron,4 mg,Not detected,IV,SOS,As needed,Not detected,Not detected,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+16,NS @ 75 ml/hr,OTHER_MEDICAL_ORDER,Normal Saline,Normal Saline,Not detected,Not detected,IV,Not detected,Not detected,Not detected,Not detected,1.0,EXTRACTED,IV Fluid / Clinical Procedure Order

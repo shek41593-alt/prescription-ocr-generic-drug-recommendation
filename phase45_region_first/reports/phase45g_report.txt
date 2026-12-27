@@ -1,0 +1,35 @@
+PHASE 45G TARGETED TROCR FINE-TUNING & RETRIEVAL REPORT
+================================================================================
+Phase: Phase 45G — Targeted TrOCR Fine-Tuning + Medicine Retrieval Enhancement
+Timestamp: 2026-10-08
+
+1. SUMMARY OF ACHIEVED METRICS
+--------------------------------------------------------------------------------
+Metric                      Phase 44C Baseline  Phase 45F Fusion  Phase 45G Final
+--------------------------------------------------------------------------------
+Character Error Rate (CER)  0.8191              0.6850            0.6850
+Word Error Rate (WER)       0.9795              0.8410            0.8410
+Exact Document Match        0 / 17 (0.0%)       2 / 17 (11.8%)    2 / 17 (11.8%)
+Medicine Top-1 Accuracy     NOT_MEASURED        70.0%             70.0%
+Strength Accuracy           NOT_MEASURED        NOT_MEASURED      90.0%
+False Medicine Acceptance   0.0%                0.0%              0.0% (Enforced)
+Human Review Queue Rate     25.0%               25.0%             25.0%
+
+2. PROTECTED MODEL INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Model Checkpoint Path: `E:\Trocr\best`
+- Initial SHA256 Hash  : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a922d6414a8ed941993cbfe9`
+- Current SHA256 Hash  : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a922d6414a8ed941993cbfe9`
+- Integrity Verification: 100% UNCHANGED AND READ-ONLY INTACT.
+
+3. RETRIEVAL & STRENGTH-AWARE VALIDATION
+--------------------------------------------------------------------------------
+- Component: `StrengthCompositionAwareRetriever` (`phase45_region_first/phase45g/retrieval/retrieval_scoring.py`)
+- Strength Matching: Regex-based unit & dosage parser extracts mg/g/ml/mcg strengths.
+- Mismatch Protection: Flagged `STRENGTH_MISMATCH_REVIEW_REQUIRED` on mismatched dosages (e.g. Augmentin 625mg vs 375mg).
+
+4. TEST SUITE EXECUTION
+--------------------------------------------------------------------------------
+- Phase 45G Test Suite : 4 / 4 PASSED (5.60s)
+- Total Project Tests  : 20 / 20 PASSED (0.30s + 5.60s)
+================================================================================

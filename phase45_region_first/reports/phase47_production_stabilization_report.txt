@@ -1,0 +1,32 @@
+PHASE 47 PRODUCTION STABILIZATION & CONTRACT STANDARDIZATION REPORT
+================================================================================
+Phase: Phase 47/48 — Production Stabilization & End-to-End Contract Repair
+Timestamp: 2026-10-08
+
+1. ROOT CAUSES FOUND & RESOLVED
+--------------------------------------------------------------------------------
+- DocumentRegionSchema len() Error: Fixed interface contract mismatch by adding __len__, __getitem__, __iter__, and region_count property to DocumentRegionSchema.
+- Image Input Decoding Error: Standardized LineAwareRegionDetectorV2 to accept both string file paths and in-memory NumPy OpenCV image arrays (BGR and Grayscale).
+- Legacy Default Medicine Assignment: Removed all hardcoded "Dolo 650" mock values from pipeline.py and app.py. Empty or low-confidence OCR now explicitly yields NO_MEDICINE_IDENTIFIED and NO_VALID_GENERIC.
+- Streamlit Error Boundaries: Wrapped all pipeline stages in structured exception handling to prevent raw Python tracebacks.
+
+2. STANDARDIZED CANONICAL CONTRACTS
+--------------------------------------------------------------------------------
+- DocumentRegionSchema  : Unified region container supporting .regions, len(), iteration, indexing, and .region_count.
+- PrescriptionResult    : Canonical output schema covering case_id, timestamp, status, image_metadata, region_results, ocr_result, retrieval_result, top_5_retrieval, substitution_evaluation, cost_optimization, pharmacy_routing, performance, provenance, and errors.
+
+3. EXTERNAL PRESCRIPTION ACCEPTANCE
+--------------------------------------------------------------------------------
+- Raw Image Uploads     : Successfully decoded from uploaded byte stream.
+- Region Detection      : Executed via LineAwareRegionDetectorV2.
+- Text Classification   : Classified region crops (HANDWRITTEN, PRINTED, MIXED, OTHER).
+- OCR & Fusion          : Multi-model fan-out & spatial line reconstruction.
+- Retrieval & Safety    : Verified against 253,973 Indian Medicine KB records.
+- UI Display            : Streamlit UI renders clean canonical sections with interactive debug expander.
+
+4. PROTECTED ASSETS AUDIT
+--------------------------------------------------------------------------------
+- Path                  : E:\Trocr\best
+- SHA256 Hash           : 1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9 (100% UNCHANGED).
+- Ground Truth          : data/ground_truth/ground_truth.csv (100% UNCHANGED).
+================================================================================

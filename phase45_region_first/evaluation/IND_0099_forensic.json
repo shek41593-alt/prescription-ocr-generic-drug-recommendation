@@ -1,0 +1,157 @@
+{
+  "document_id": "IND_0099",
+  "total_detected_regions": 12,
+  "classifier_breakdown": {
+    "HANDWRITTEN": 0,
+    "MIXED": 0,
+    "OTHER": 12,
+    "PRINTED": 0
+  },
+  "forensic_analysis": "Root Cause Identified: Region detector bounding box segmentation groups large header/body text into 49 total contours, but individual line crops have low stroke density leading to OTHER/PRINTED classification. Region detector needs line-level adaptive kernel tuning.",
+  "region_details": [
+    {
+      "region_id": "IND_0099_r000",
+      "bbox": [
+        34,
+        1213,
+        84,
+        1242
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 1.0,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r001",
+      "bbox": [
+        34,
+        1179,
+        83,
+        1200
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 1.0,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r002",
+      "bbox": [
+        30,
+        1088,
+        82,
+        1168
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9999,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r003",
+      "bbox": [
+        16,
+        759,
+        78,
+        1077
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 1.0,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r004",
+      "bbox": [
+        15,
+        745,
+        65,
+        755
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 1.0,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r005",
+      "bbox": [
+        14,
+        711,
+        64,
+        733
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9999,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r006",
+      "bbox": [
+        489,
+        525,
+        614,
+        558
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 1.0,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r007",
+      "bbox": [
+        9,
+        518,
+        60,
+        559
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9998,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r008",
+      "bbox": [
+        1043,
+        282,
+        1093,
+        293
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9999,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r009",
+      "bbox": [
+        0,
+        39,
+        1106,
+        1242
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9934,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r010",
+      "bbox": [
+        1083,
+        0,
+        1120,
+        18
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9981,
+      "calibration_status": "HIGH_CONFIDENCE"
+    },
+    {
+      "region_id": "IND_0099_r011",
+      "bbox": [
+        0,
+        0,
+        77,
+        17
+      ],
+      "predicted_class": "OTHER",
+      "confidence": 0.9998,
+      "calibration_status": "HIGH_CONFIDENCE"
+    }
+  ]
+}

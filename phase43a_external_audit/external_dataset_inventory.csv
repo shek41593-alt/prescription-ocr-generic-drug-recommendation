@@ -1,0 +1,5 @@
+dataset_name,source_directory,file_count,image_count,annotation_count,metadata_count,text_count,format,status
+Extended Dataset,E:\Trocr\data\external\Extended Dataset,4,0,4,0,0,Zip Archives (.zip),UNEXTRACTED_ARCHIVE
+Handwriting224,E:\Trocr\data\external\Handwriting224,5914,5914,0,0,0,Images: JPG (.jpg),VERIFIED_PARTIAL_GT (Class Label Only)
+MNIST_LAYOUTS,E:\Trocr\data\external\MNIST_LAYOUTS,10,0,4,1,0,NumPy Arrays (.npy),STRUCTURED_LABEL (NPY Layouts)
+dataset,E:\Trocr\data\external\dataset,1190,1169,0,134,0,Images: JPG (.jpg); Meta: Mac Dotfiles,VERIFIED_PARTIAL_GT (Writer ID & Gender Class Label)

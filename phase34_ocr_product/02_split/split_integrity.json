@@ -1,0 +1,13 @@
+{
+    "train_test_sum_match": true,
+    "train_size_match": true,
+    "test_size_match": true,
+    "overlap_empty": true,
+    "all_masters_present": true,
+    "single_group_assignment": true,
+    "protected_in_test": true,
+    "protected_not_in_train": true,
+    "no_source_modified": true,
+    "no_augmentation": true,
+    "no_training": true
+}

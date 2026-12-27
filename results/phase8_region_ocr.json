@@ -1,0 +1,1645 @@
+{
+    "prescription_01.jpg": {
+        "total_regions_detected": 19,
+        "regions_selected": 12,
+        "regions_processed": 12,
+        "non_empty": 12,
+        "repetitive_outputs": 0,
+        "suspicious": 0,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    209,
+                    0,
+                    547,
+                    54
+                ],
+                "raw_ocr": "Dr. Methyl\u2013",
+                "clean_ocr": "Dr. Methyl\u2013",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 1,
+                    "bbox": [
+                        209,
+                        0,
+                        547,
+                        54
+                    ],
+                    "width": 547,
+                    "height": 54,
+                    "area": 29538,
+                    "rank": 8,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    93,
+                    52,
+                    782,
+                    38
+                ],
+                "raw_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "clean_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 2,
+                    "bbox": [
+                        93,
+                        52,
+                        782,
+                        38
+                    ],
+                    "width": 782,
+                    "height": 38,
+                    "area": 29716,
+                    "rank": 7,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    322,
+                    84,
+                    324,
+                    28
+                ],
+                "raw_ocr": "tab uriguard from Derivatives",
+                "clean_ocr": "tab uriguard from Derivatives",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 3,
+                    "bbox": [
+                        322,
+                        84,
+                        324,
+                        28
+                    ],
+                    "width": 324,
+                    "height": 28,
+                    "area": 9072,
+                    "rank": 9,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    11,
+                    124,
+                    942,
+                    67
+                ],
+                "raw_ocr": "Neo mycin",
+                "clean_ocr": "Neo mycin",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 4,
+                    "bbox": [
+                        11,
+                        124,
+                        942,
+                        67
+                    ],
+                    "width": 942,
+                    "height": 67,
+                    "area": 63114,
+                    "rank": 1,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    82,
+                    226,
+                    834,
+                    61
+                ],
+                "raw_ocr": "co op atcomad Uadald",
+                "clean_ocr": "co op atcomad Uadald",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 5,
+                    "bbox": [
+                        82,
+                        226,
+                        834,
+                        61
+                    ],
+                    "width": 834,
+                    "height": 61,
+                    "area": 50874,
+                    "rank": 3,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 6,
+                "bbox": [
+                    125,
+                    547,
+                    188,
+                    62
+                ],
+                "raw_ocr": "tab teriguard",
+                "clean_ocr": "tab teriguard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 9,
+                    "bbox": [
+                        125,
+                        547,
+                        188,
+                        62
+                    ],
+                    "width": 188,
+                    "height": 62,
+                    "area": 11656,
+                    "rank": 12,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 7,
+                "bbox": [
+                    132,
+                    652,
+                    254,
+                    55
+                ],
+                "raw_ocr": "Griseoceo nard di-5",
+                "clean_ocr": "Griseoceo nard di-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 11,
+                    "bbox": [
+                        132,
+                        652,
+                        254,
+                        55
+                    ],
+                    "width": 254,
+                    "height": 55,
+                    "area": 13970,
+                    "rank": 10,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 8,
+                "bbox": [
+                    110,
+                    894,
+                    808,
+                    72
+                ],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 14,
+                    "bbox": [
+                        110,
+                        894,
+                        808,
+                        72
+                    ],
+                    "width": 808,
+                    "height": 72,
+                    "area": 58176,
+                    "rank": 2,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 9,
+                "bbox": [
+                    152,
+                    948,
+                    764,
+                    56
+                ],
+                "raw_ocr": "tab uriguardine",
+                "clean_ocr": "tab uriguardine",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 15,
+                    "bbox": [
+                        152,
+                        948,
+                        764,
+                        56
+                    ],
+                    "width": 764,
+                    "height": 56,
+                    "area": 42784,
+                    "rank": 4,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 10,
+                "bbox": [
+                    170,
+                    1076,
+                    774,
+                    46
+                ],
+                "raw_ocr": "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+                "clean_ocr": "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 17,
+                    "bbox": [
+                        170,
+                        1076,
+                        774,
+                        46
+                    ],
+                    "width": 774,
+                    "height": 46,
+                    "area": 35604,
+                    "rank": 5,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 11,
+                "bbox": [
+                    389,
+                    1122,
+                    198,
+                    28
+                ],
+                "raw_ocr": "Sunday holiday",
+                "clean_ocr": "Sunday holiday",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 18,
+                    "bbox": [
+                        389,
+                        1122,
+                        198,
+                        28
+                    ],
+                    "width": 198,
+                    "height": 28,
+                    "area": 5544,
+                    "rank": 11,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 12,
+                "bbox": [
+                    193,
+                    1143,
+                    577,
+                    58
+                ],
+                "raw_ocr": "tab atconate",
+                "clean_ocr": "tab atconate",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 19,
+                    "bbox": [
+                        193,
+                        1143,
+                        577,
+                        58
+                    ],
+                    "width": 577,
+                    "height": 58,
+                    "area": 33466,
+                    "rank": 6,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            }
+        ]
+    },
+    "prescription_02.jpg": {
+        "total_regions_detected": 13,
+        "regions_selected": 12,
+        "regions_processed": 12,
+        "non_empty": 12,
+        "repetitive_outputs": 0,
+        "suspicious": 0,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    70,
+                    0,
+                    755,
+                    103
+                ],
+                "raw_ocr": "Swarthi Health consultants",
+                "clean_ocr": "Swarthi Health consultants",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 1,
+                    "bbox": [
+                        70,
+                        0,
+                        755,
+                        103
+                    ],
+                    "width": 755,
+                    "height": 103,
+                    "area": 77765,
+                    "rank": 1,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    456,
+                    116,
+                    384,
+                    79
+                ],
+                "raw_ocr": "tab urigu",
+                "clean_ocr": "tab urigu",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 2,
+                    "bbox": [
+                        456,
+                        116,
+                        384,
+                        79
+                    ],
+                    "width": 384,
+                    "height": 79,
+                    "area": 30336,
+                    "rank": 8,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    454,
+                    179,
+                    269,
+                    44
+                ],
+                "raw_ocr": "Consulate physician",
+                "clean_ocr": "Consulate physician",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 3,
+                    "bbox": [
+                        454,
+                        179,
+                        269,
+                        44
+                    ],
+                    "width": 269,
+                    "height": 44,
+                    "area": 11836,
+                    "rank": 10,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    237,
+                    230,
+                    519,
+                    80
+                ],
+                "raw_ocr": "Mr. Seltium 70",
+                "clean_ocr": "Mr. Seltium 70",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 4,
+                    "bbox": [
+                        237,
+                        230,
+                        519,
+                        80
+                    ],
+                    "width": 519,
+                    "height": 80,
+                    "area": 41520,
+                    "rank": 7,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    731,
+                    307,
+                    162,
+                    52
+                ],
+                "raw_ocr": "27f12f23",
+                "clean_ocr": "27f12f23",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 5,
+                    "bbox": [
+                        731,
+                        307,
+                        162,
+                        52
+                    ],
+                    "width": 162,
+                    "height": 52,
+                    "area": 8424,
+                    "rank": 12,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 6,
+                "bbox": [
+                    665,
+                    349,
+                    192,
+                    68
+                ],
+                "raw_ocr": "tab distal",
+                "clean_ocr": "tab distal",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 6,
+                    "bbox": [
+                        665,
+                        349,
+                        192,
+                        68
+                    ],
+                    "width": 192,
+                    "height": 68,
+                    "area": 13056,
+                    "rank": 11,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 7,
+                "bbox": [
+                    31,
+                    653,
+                    590,
+                    97
+                ],
+                "raw_ocr": "tab propanone Dihydrocodeine",
+                "clean_ocr": "tab propanone Dihydrocodeine",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 7,
+                    "bbox": [
+                        31,
+                        653,
+                        590,
+                        97
+                    ],
+                    "width": 590,
+                    "height": 97,
+                    "area": 57230,
+                    "rank": 3,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 8,
+                "bbox": [
+                    176,
+                    765,
+                    591,
+                    74
+                ],
+                "raw_ocr": "Mkambrazo",
+                "clean_ocr": "Mkambrazo",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 8,
+                    "bbox": [
+                        176,
+                        765,
+                        591,
+                        74
+                    ],
+                    "width": 591,
+                    "height": 74,
+                    "area": 43734,
+                    "rank": 2,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 9,
+                "bbox": [
+                    153,
+                    846,
+                    289,
+                    52
+                ],
+                "raw_ocr": "labort 20",
+                "clean_ocr": "labort 20",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 9,
+                    "bbox": [
+                        153,
+                        846,
+                        289,
+                        52
+                    ],
+                    "width": 289,
+                    "height": 52,
+                    "area": 15028,
+                    "rank": 9,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 10,
+                "bbox": [
+                    142,
+                    1016,
+                    586,
+                    80
+                ],
+                "raw_ocr": "tab narcosyl D",
+                "clean_ocr": "tab narcosyl D",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 11,
+                    "bbox": [
+                        142,
+                        1016,
+                        586,
+                        80
+                    ],
+                    "width": 586,
+                    "height": 80,
+                    "area": 46880,
+                    "rank": 4,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 11,
+                "bbox": [
+                    213,
+                    1130,
+                    524,
+                    67
+                ],
+                "raw_ocr": "Forapointment distalgesic",
+                "clean_ocr": "Forapointment distalgesic",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 12,
+                    "bbox": [
+                        213,
+                        1130,
+                        524,
+                        67
+                    ],
+                    "width": 524,
+                    "height": 67,
+                    "area": 35108,
+                    "rank": 6,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 12,
+                "bbox": [
+                    157,
+                    1191,
+                    559,
+                    81
+                ],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 13,
+                    "bbox": [
+                        157,
+                        1191,
+                        559,
+                        81
+                    ],
+                    "width": 559,
+                    "height": 81,
+                    "area": 45279,
+                    "rank": 5,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            }
+        ]
+    },
+    "prescription_03.jpg": {
+        "total_regions_detected": 14,
+        "regions_selected": 12,
+        "regions_processed": 12,
+        "non_empty": 12,
+        "repetitive_outputs": 0,
+        "suspicious": 0,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    250,
+                    0,
+                    436,
+                    76
+                ],
+                "raw_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYA\nCL",
+                "clean_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL CLINICAL NOTESANDADVICE YENICAL NOTES AND ADVICE CLINVESTIGATIONS CLINEPOYA CL",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 1,
+                    "bbox": [
+                        250,
+                        0,
+                        436,
+                        76
+                    ],
+                    "width": 436,
+                    "height": 76,
+                    "area": 33136,
+                    "rank": 6,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    44,
+                    77,
+                    556,
+                    53
+                ],
+                "raw_ocr": "tab atconate",
+                "clean_ocr": "tab atconate",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 2,
+                    "bbox": [
+                        44,
+                        77,
+                        556,
+                        53
+                    ],
+                    "width": 556,
+                    "height": 53,
+                    "area": 29468,
+                    "rank": 4,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    37,
+                    127,
+                    136,
+                    35
+                ],
+                "raw_ocr": "Hb13485",
+                "clean_ocr": "Hb13485",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 3,
+                    "bbox": [
+                        37,
+                        127,
+                        136,
+                        35
+                    ],
+                    "width": 136,
+                    "height": 35,
+                    "area": 4760,
+                    "rank": 10,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    34,
+                    159,
+                    117,
+                    30
+                ],
+                "raw_ocr": "iso mycin-5",
+                "clean_ocr": "iso mycin-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 4,
+                    "bbox": [
+                        34,
+                        159,
+                        117,
+                        30
+                    ],
+                    "width": 117,
+                    "height": 30,
+                    "area": 3510,
+                    "rank": 11,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    35,
+                    187,
+                    168,
+                    27
+                ],
+                "raw_ocr": "tab atconatef",
+                "clean_ocr": "tab atconatef",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 5,
+                    "bbox": [
+                        35,
+                        187,
+                        168,
+                        27
+                    ],
+                    "width": 168,
+                    "height": 27,
+                    "area": 4536,
+                    "rank": 8,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 6,
+                "bbox": [
+                    29,
+                    208,
+                    833,
+                    60
+                ],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 6,
+                    "bbox": [
+                        29,
+                        208,
+                        833,
+                        60
+                    ],
+                    "width": 833,
+                    "height": 60,
+                    "area": 49980,
+                    "rank": 2,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 7,
+                "bbox": [
+                    28,
+                    248,
+                    824,
+                    69
+                ],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 7,
+                    "bbox": [
+                        28,
+                        248,
+                        824,
+                        69
+                    ],
+                    "width": 824,
+                    "height": 69,
+                    "area": 56856,
+                    "rank": 1,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 8,
+                "bbox": [
+                    25,
+                    306,
+                    416,
+                    34
+                ],
+                "raw_ocr": "Dipipanadihav Pediatric",
+                "clean_ocr": "Dipipanadihav Pediatric",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 8,
+                    "bbox": [
+                        25,
+                        306,
+                        416,
+                        34
+                    ],
+                    "width": 416,
+                    "height": 34,
+                    "area": 14144,
+                    "rank": 7,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 9,
+                "bbox": [
+                    210,
+                    544,
+                    614,
+                    103
+                ],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 11,
+                    "bbox": [
+                        210,
+                        544,
+                        614,
+                        103
+                    ],
+                    "width": 614,
+                    "height": 103,
+                    "area": 63242,
+                    "rank": 3,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 10,
+                "bbox": [
+                    308,
+                    636,
+                    138,
+                    48
+                ],
+                "raw_ocr": "minicope",
+                "clean_ocr": "minicope",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 12,
+                    "bbox": [
+                        308,
+                        636,
+                        138,
+                        48
+                    ],
+                    "width": 138,
+                    "height": 48,
+                    "area": 6624,
+                    "rank": 9,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 11,
+                "bbox": [
+                    162,
+                    682,
+                    566,
+                    51
+                ],
+                "raw_ocr": "tab redid",
+                "clean_ocr": "tab redid",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 13,
+                    "bbox": [
+                        162,
+                        682,
+                        566,
+                        51
+                    ],
+                    "width": 566,
+                    "height": 51,
+                    "area": 28866,
+                    "rank": 5,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 12,
+                "bbox": [
+                    336,
+                    780,
+                    103,
+                    45
+                ],
+                "raw_ocr": "nard",
+                "clean_ocr": "nard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 14,
+                    "bbox": [
+                        336,
+                        780,
+                        103,
+                        45
+                    ],
+                    "width": 103,
+                    "height": 45,
+                    "area": 4635,
+                    "rank": 12,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            }
+        ]
+    },
+    "prescription_04.jpg": {
+        "total_regions_detected": 11,
+        "regions_selected": 11,
+        "regions_processed": 11,
+        "non_empty": 11,
+        "repetitive_outputs": 0,
+        "suspicious": 0,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    277,
+                    63,
+                    256,
+                    35
+                ],
+                "raw_ocr": "Outpatient Datasheet",
+                "clean_ocr": "Outpatient Datasheet",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 1,
+                    "bbox": [
+                        277,
+                        63,
+                        256,
+                        35
+                    ],
+                    "width": 256,
+                    "height": 35,
+                    "area": 8960,
+                    "rank": 7,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    0,
+                    96,
+                    158,
+                    32
+                ],
+                "raw_ocr": "tab nims dioxide",
+                "clean_ocr": "tab nims dioxide",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 2,
+                    "bbox": [
+                        0,
+                        96,
+                        158,
+                        32
+                    ],
+                    "width": 158,
+                    "height": 32,
+                    "area": 5056,
+                    "rank": 9,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    0,
+                    124,
+                    118,
+                    37
+                ],
+                "raw_ocr": "HB1296",
+                "clean_ocr": "HB1296",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 3,
+                    "bbox": [
+                        0,
+                        124,
+                        118,
+                        37
+                    ],
+                    "width": 118,
+                    "height": 37,
+                    "area": 4366,
+                    "rank": 10,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    0,
+                    157,
+                    99,
+                    32
+                ],
+                "raw_ocr": "sozczczod",
+                "clean_ocr": "sozczczod",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 4,
+                    "bbox": [
+                        0,
+                        157,
+                        99,
+                        32
+                    ],
+                    "width": 99,
+                    "height": 32,
+                    "area": 3168,
+                    "rank": 11,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    0,
+                    184,
+                    797,
+                    71
+                ],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 5,
+                    "bbox": [
+                        0,
+                        184,
+                        797,
+                        71
+                    ],
+                    "width": 797,
+                    "height": 71,
+                    "area": 56587,
+                    "rank": 2,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 6,
+                "bbox": [
+                    0,
+                    240,
+                    778,
+                    48
+                ],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 6,
+                    "bbox": [
+                        0,
+                        240,
+                        778,
+                        48
+                    ],
+                    "width": 778,
+                    "height": 48,
+                    "area": 37344,
+                    "rank": 3,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 7,
+                "bbox": [
+                    0,
+                    275,
+                    635,
+                    28
+                ],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 7,
+                    "bbox": [
+                        0,
+                        275,
+                        635,
+                        28
+                    ],
+                    "width": 635,
+                    "height": 28,
+                    "area": 17780,
+                    "rank": 5,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 8,
+                "bbox": [
+                    0,
+                    298,
+                    376,
+                    30
+                ],
+                "raw_ocr": "Dmithin Madhav Pediatric",
+                "clean_ocr": "Dmithin Madhav Pediatric",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 8,
+                    "bbox": [
+                        0,
+                        298,
+                        376,
+                        30
+                    ],
+                    "width": 376,
+                    "height": 30,
+                    "area": 11280,
+                    "rank": 6,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 9,
+                "bbox": [
+                    0,
+                    317,
+                    864,
+                    74
+                ],
+                "raw_ocr": "Neo mycin-3",
+                "clean_ocr": "Neo mycin-3",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 9,
+                    "bbox": [
+                        0,
+                        317,
+                        864,
+                        74
+                    ],
+                    "width": 864,
+                    "height": 74,
+                    "area": 63936,
+                    "rank": 1,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 10,
+                "bbox": [
+                    306,
+                    564,
+                    504,
+                    50
+                ],
+                "raw_ocr": "Icycliclasto and it\u2019s Derivatives",
+                "clean_ocr": "Icycliclasto and it\u2019s Derivatives",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 10,
+                    "bbox": [
+                        306,
+                        564,
+                        504,
+                        50
+                    ],
+                    "width": 504,
+                    "height": 50,
+                    "area": 25200,
+                    "rank": 4,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 11,
+                "bbox": [
+                    577,
+                    628,
+                    170,
+                    48
+                ],
+                "raw_ocr": "nimsurgical",
+                "clean_ocr": "nimsurgical",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 11,
+                    "bbox": [
+                        577,
+                        628,
+                        170,
+                        48
+                    ],
+                    "width": 170,
+                    "height": 48,
+                    "area": 8160,
+                    "rank": 8,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            }
+        ]
+    },
+    "prescription_05.jpg": {
+        "total_regions_detected": 17,
+        "regions_selected": 12,
+        "regions_processed": 12,
+        "non_empty": 12,
+        "repetitive_outputs": 0,
+        "suspicious": 0,
+        "regions": [
+            {
+                "region_id": 1,
+                "bbox": [
+                    245,
+                    0,
+                    439,
+                    49
+                ],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 1,
+                    "bbox": [
+                        245,
+                        0,
+                        439,
+                        49
+                    ],
+                    "width": 439,
+                    "height": 49,
+                    "area": 21511,
+                    "rank": 6,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 2,
+                "bbox": [
+                    232,
+                    35,
+                    456,
+                    35
+                ],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 2,
+                    "bbox": [
+                        232,
+                        35,
+                        456,
+                        35
+                    ],
+                    "width": 456,
+                    "height": 35,
+                    "area": 15960,
+                    "rank": 8,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 3,
+                "bbox": [
+                    334,
+                    78,
+                    267,
+                    36
+                ],
+                "raw_ocr": "Outpatient Datasheet",
+                "clean_ocr": "Outpatient Datasheet",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 3,
+                    "bbox": [
+                        334,
+                        78,
+                        267,
+                        36
+                    ],
+                    "width": 267,
+                    "height": 36,
+                    "area": 9612,
+                    "rank": 11,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 4,
+                "bbox": [
+                    30,
+                    212,
+                    825,
+                    58
+                ],
+                "raw_ocr": "Neo mycin-5",
+                "clean_ocr": "Neo mycin-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 7,
+                    "bbox": [
+                        30,
+                        212,
+                        825,
+                        58
+                    ],
+                    "width": 825,
+                    "height": 58,
+                    "area": 47850,
+                    "rank": 1,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 5,
+                "bbox": [
+                    30,
+                    262,
+                    827,
+                    55
+                ],
+                "raw_ocr": "Neo mycin-5",
+                "clean_ocr": "Neo mycin-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 8,
+                    "bbox": [
+                        30,
+                        262,
+                        827,
+                        55
+                    ],
+                    "width": 827,
+                    "height": 55,
+                    "area": 45485,
+                    "rank": 2,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 6,
+                "bbox": [
+                    32,
+                    304,
+                    674,
+                    30
+                ],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 9,
+                    "bbox": [
+                        32,
+                        304,
+                        674,
+                        30
+                    ],
+                    "width": 674,
+                    "height": 30,
+                    "area": 20220,
+                    "rank": 7,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 7,
+                "bbox": [
+                    30,
+                    327,
+                    833,
+                    38
+                ],
+                "raw_ocr": "Carbutamide",
+                "clean_ocr": "Carbutamide",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 10,
+                    "bbox": [
+                        30,
+                        327,
+                        833,
+                        38
+                    ],
+                    "width": 833,
+                    "height": 38,
+                    "area": 31654,
+                    "rank": 4,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 8,
+                "bbox": [
+                    23,
+                    353,
+                    844,
+                    53
+                ],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 11,
+                    "bbox": [
+                        23,
+                        353,
+                        844,
+                        53
+                    ],
+                    "width": 844,
+                    "height": 53,
+                    "area": 44732,
+                    "rank": 3,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 9,
+                "bbox": [
+                    233,
+                    405,
+                    304,
+                    53
+                ],
+                "raw_ocr": "countryloxone-5",
+                "clean_ocr": "countryloxone-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 13,
+                    "bbox": [
+                        233,
+                        405,
+                        304,
+                        53
+                    ],
+                    "width": 304,
+                    "height": 53,
+                    "area": 16112,
+                    "rank": 10,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 10,
+                "bbox": [
+                    505,
+                    651,
+                    314,
+                    58
+                ],
+                "raw_ocr": "Zohnt BD X acet-5",
+                "clean_ocr": "Zohnt BD X acet-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 14,
+                    "bbox": [
+                        505,
+                        651,
+                        314,
+                        58
+                    ],
+                    "width": 314,
+                    "height": 58,
+                    "area": 18212,
+                    "rank": 9,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 11,
+                "bbox": [
+                    461,
+                    738,
+                    466,
+                    74
+                ],
+                "raw_ocr": "Oxityl prodine-5",
+                "clean_ocr": "Oxityl prodine-5",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 15,
+                    "bbox": [
+                        461,
+                        738,
+                        466,
+                        74
+                    ],
+                    "width": 466,
+                    "height": 74,
+                    "area": 34484,
+                    "rank": 5,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            },
+            {
+                "region_id": 12,
+                "bbox": [
+                    174,
+                    1006,
+                    208,
+                    74
+                ],
+                "raw_ocr": "Orljnice(2",
+                "clean_ocr": "Orljnice(2",
+                "status": "OK",
+                "metadata": {
+                    "region_id": 17,
+                    "bbox": [
+                        174,
+                        1006,
+                        208,
+                        74
+                    ],
+                    "width": 208,
+                    "height": 74,
+                    "area": 15392,
+                    "rank": 12,
+                    "selected_for_ocr": true,
+                    "reason": "selected (good score)"
+                }
+            }
+        ]
+    }
+}

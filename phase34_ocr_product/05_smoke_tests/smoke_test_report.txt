@@ -1,0 +1,146 @@
+============================================================
+MODEL: trocr
+============================================================
+
+Model: trocr
+Model version/checkpoint: N/A
+Manifest: PRESENT
+Samples tested: 2 (SMOKE TEST BOUNDARY)
+
+Dependencies: READY
+Model loading: READY
+Processor: READY
+Image preprocessing: READY
+Target preprocessing: READY
+Forward pass: READY
+Loss: READY
+Backward: READY
+Decoding: READY
+Inference: READY
+
+GPU: False
+VRAM: []
+Memory status: INSUFFICIENT
+
+Training readiness: READY
+Inference readiness: READY
+
+Blocking issues: Missing GPU VRAM for massive gradients
+
+============================================================
+MODEL: glm_ocr
+============================================================
+
+Model: glm_ocr
+Model version/checkpoint: N/A
+Manifest: PRESENT
+Samples tested: 2 (SMOKE TEST BOUNDARY)
+
+Dependencies: NOT_READY
+Model loading: NOT_READY
+Processor: NOT_READY
+Image preprocessing: NOT_READY
+Target preprocessing: NOT_READY
+Forward pass: NOT_READY
+Loss: NOT_READY
+Backward: NOT_READY
+Decoding: NOT_READY
+Inference: NOT_READY
+
+GPU: False
+VRAM: []
+Memory status: INSUFFICIENT
+
+Training readiness: NOT_READY
+Inference readiness: NOT_READY
+
+Blocking issues: Supervised GLM training API unsupported/unavailable.
+
+============================================================
+MODEL: ppocrv5
+============================================================
+
+Model: ppocrv5
+Model version/checkpoint: N/A
+Manifest: PRESENT
+Samples tested: 2 (SMOKE TEST BOUNDARY)
+
+Dependencies: READY
+Model loading: READY
+Processor: NOT_READY
+Image preprocessing: NOT_READY
+Target preprocessing: NOT_READY
+Forward pass: READY
+Loss: NOT_READY
+Backward: NOT_READY
+Decoding: READY
+Inference: READY
+
+GPU: False
+VRAM: []
+Memory status: INSUFFICIENT
+
+Training readiness: NOT_READY
+Inference readiness: READY
+
+Blocking issues: DETECTION_LABELS NOT_AVAILABLE - training impossible natively
+
+============================================================
+MODEL: donut
+============================================================
+
+Model: donut
+Model version/checkpoint: N/A
+Manifest: PRESENT
+Samples tested: 2 (SMOKE TEST BOUNDARY)
+
+Dependencies: READY
+Model loading: READY
+Processor: NOT_READY
+Image preprocessing: NOT_READY
+Target preprocessing: NOT_READY
+Forward pass: READY
+Loss: NOT_READY
+Backward: NOT_READY
+Decoding: READY
+Inference: READY
+
+GPU: False
+VRAM: []
+Memory status: INSUFFICIENT
+
+Training readiness: NOT_READY
+Inference readiness: READY
+
+Blocking issues: STRUCTURED_TARGET_STATUS NOT_AVAILABLE - Custom JSON targets missing.
+
+============================================================
+MODEL: crnn_ctc
+============================================================
+
+Model: crnn_ctc
+Model version/checkpoint: N/A
+Manifest: PRESENT
+Samples tested: 2 (SMOKE TEST BOUNDARY)
+
+Dependencies: READY
+Model loading: READY
+Processor: READY
+Image preprocessing: NOT_READY
+Target preprocessing: NOT_READY
+Forward pass: READY
+Loss: READY
+Backward: READY
+Decoding: READY
+Inference: READY
+
+GPU: False
+VRAM: []
+Memory status: INSUFFICIENT
+
+Training readiness: READY
+Inference readiness: READY
+
+Blocking issues: Lacking GPU
+
+============================================================\nFIVE-MODEL READINESS SUMMARY\n============================================================\n\ntrocr:\nPARTIALLY_READY (Training: READY, Inference: READY)\nCondition: Missing GPU VRAM for massive gradients\n\nglm_ocr:\nNOT_READY (Training: NOT_READY, Inference: NOT_READY)\nCondition: Supervised GLM training API unsupported/unavailable.\n\nppocrv5:\nNOT_READY (Training: NOT_READY, Inference: READY)\nCondition: DETECTION_LABELS NOT_AVAILABLE - training impossible natively\n\ndonut:\nNOT_READY (Training: NOT_READY, Inference: READY)\nCondition: STRUCTURED_TARGET_STATUS NOT_AVAILABLE - Custom JSON targets missing.\n\ncrnn_ctc:\nPARTIALLY_READY (Training: READY, Inference: READY)\nCondition: Lacking GPU\n\n

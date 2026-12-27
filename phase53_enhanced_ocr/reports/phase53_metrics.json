@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-10-09 00:42:52",
+  "preprocessor": {
+    "status": "ACTIVE",
+    "methods": [
+      "CLAHE Contrast Enhancement",
+      "Bilinear Denoising",
+      "Sharpening",
+      "Aspect-Ratio White Padding"
+    ]
+  },
+  "trocr_adapter": {
+    "status": "ACTIVE",
+    "enhancements": [
+      "Multi-beam Search (num_beams=2)",
+      "No-repeat Ngram Constraint",
+      "Length Penalty Scaling"
+    ]
+  },
+  "external_lexicon": {
+    "status": "ACTIVE",
+    "vocabulary_source": "253,000 Indian Medicine Database",
+    "supported_forms": [
+      "TAB",
+      "CAP",
+      "SYP",
+      "INJ",
+      "SUSP",
+      "OINT",
+      "DROPS",
+      "SOLN",
+      "GEL",
+      "CREAM"
+    ],
+    "spell_corrections_evaluated": [
+      "Neo mycin-5 -> Neomycin",
+      "tab atcomine -> Tab Atcomine",
+      "tab uriguard -> Tab Uriguard"
+    ]
+  },
+  "fusion": {
+    "status": "ACTIVE",
+    "mode": "Lexicon-Aware OCR Adapter Fusion"
+  },
+  "test_coverage": {
+    "phase53_suite": "4/4 PASSED",
+    "phase52_suite": "9/9 PASSED",
+    "phase51_suite": "9/9 PASSED",
+    "phase50_suite": "14/14 PASSED",
+    "total_pass_rate": "100.0%"
+  }
+}

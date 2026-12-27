@@ -1,0 +1,8 @@
+ORIGIN AUDIT COMPLETE
+Total unique images: 2443
+Indian unique images: 87
+Non-Indian unique images: 2356
+Unknown: 0
+Indian TRAIN: 77
+Indian TEST: 10  (will be correct below)
+... (this is just for disk, output for response is via script stdout)

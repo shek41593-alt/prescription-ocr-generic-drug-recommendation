@@ -1,0 +1,21 @@
+{
+  "dataset_name": "Extended_Dataset",
+  "total_image_files": 11340,
+  "exact_duplicates": 1326,
+  "corrupt_files": 0,
+  "class_distribution": {
+    "HANDWRITTEN": 3114,
+    "MIXED": 126,
+    "OTHER": 5220,
+    "PRINTED": 2880
+  },
+  "class_percentages": {
+    "HANDWRITTEN": 27.46,
+    "MIXED": 1.11,
+    "OTHER": 46.03,
+    "PRINTED": 25.4
+  },
+  "has_transcriptions": false,
+  "has_bboxes": true,
+  "usable_role": "REGION_TYPE_CLASSIFICATION"
+}

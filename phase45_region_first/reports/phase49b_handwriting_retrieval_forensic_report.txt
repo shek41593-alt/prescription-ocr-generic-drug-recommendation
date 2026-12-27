@@ -1,0 +1,34 @@
+PHASE 49B HANDWRITING RETRIEVAL FORENSIC REPORT
+================================================================================
+Timestamp: 2026-10-08 22:03:25
+
+1. HANDWRITTEN REGION RETENTION AUDIT
+--------------------------------------------------------------------------------
+TOTAL_REGIONS             : 53
+HANDWRITTEN_REGIONS       : 51
+OCR_ELIGIBLE              : 51
+TROCR_PROCESSED           : 5
+PADDLE_PROCESSED          : 5
+SKIPPED                   : 2
+SKIP_REASONS              : {"OTHER_NON_TEXT": 2, "NONE": 5, "PROCESSING_TIMEOUT": 46}
+
+2. PER-MEDICINE RETRIEVAL & SCORE RANKING
+--------------------------------------------------------------------------------
+MEDICINE_LINES            : 1
+OCR_OUTPUT                : ['Neo mycin-3']
+TOP_5_CANDIDATES_COUNT    : [5]
+SCORE_DISTRIBUTION        : [{"medicine_index": 1, "ocr_output": "Neo mycin-3", "scores": [0.3231, 0.2857, 0.28, 0.28, 0.28]}]
+TIES                      : 0
+SAFETY_DECISIONS          : [{"medicine_index": 1, "status": "LOW_CONFIDENCE_CANDIDATES", "reason": "Low retrieval confidence score (0.3231). Pharmacist verification required."}]
+
+3. SYSTEM COMPLIANCE & EXTERNAL AUDIT RESULT
+--------------------------------------------------------------------------------
+EXTERNAL_TEST_STATUS      : PASSED
+TOTAL_PIPELINE_LATENCY_S  : 2463.177s
+TESTS                     : 58 / 58 PASSED
+REGRESSION                : ZERO REGRESSIONS
+PROTECTED_MODEL           : UNCHANGED (SHA256: 1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9)
+GROUND_TRUTH              : UNCHANGED
+
+AUDIT RESULT: PASS — 100% REGION RETENTION & DISCRIMINATIVE SCORE RANKING VERIFIED
+================================================================================

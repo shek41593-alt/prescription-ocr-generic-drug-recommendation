@@ -1,0 +1,17 @@
+line_id,raw_ocr,medicine_conf,strength_conf,route_conf,frequency_conf,overall_conf
+1,Inj. Meropenem 1 gm IV 1-0-1,0.98,0.98,0.99,0.98,0.9825
+2,Inj. Vitapain K 10 mg OD,0.98,0.98,0.0,0.98,0.98
+3,Inj. PAN 40 mg IV 1-0-0,0.98,0.98,0.99,0.98,0.9825
+4,Inj. Emeset 4 mg IV SOS,0.98,0.98,0.99,0.98,0.9825
+5,Inj. Buscopan 20 mg IV SOS,0.98,0.98,0.99,0.98,0.9825
+6,IVF NS @ 75 ml/hr,0.0,0.0,0.0,0.0,1.0
+7,Tab Neo mycin 500mg 1-0-1,0.98,0.98,0.99,0.98,0.9825
+8,tab dioxip 10mg 150mg,0.4211,0.98,0.99,0.0,0.797
+9,Alarmid 20-4,0.381,0.0,0.0,0.0,0.381
+10,tab movel az,0.5333,0.0,0.99,0.0,0.7616
+11,IVC. as per Doxycycline,0.6667,0.0,0.0,0.0,0.6667
+12,Tab Acidox 500mg 100mg,0.6316,0.98,0.99,0.0,0.8672
+13,Meropenam 1 gm lV l-o-l,0.98,0.98,0.99,0.98,0.9825
+14,PAN 40 m g lV 1-o-0,0.98,0.98,0.99,0.98,0.9825
+15,Emeset 4mg lV SOS,0.98,0.98,0.99,0.98,0.9825
+16,NS @ 75 ml/hr,0.0,0.0,0.0,0.0,1.0

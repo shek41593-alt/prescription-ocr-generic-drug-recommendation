@@ -1,0 +1,53 @@
+line_id,raw_ocr,gt_medicine,pred_medicine,gt_generic,pred_generic,gt_strength,pred_strength,gt_route,pred_route,gt_frequency,pred_frequency,is_full_line_match,validation_status
+1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem,Meropenem,Meropenem,1 gm,1 gm,IV,IV,1-0-1,1-0-1,True,FULL_LINE_MATCH
+2,Inj. Vitapain K 10 mg OD,Vitapain K,Vitapain K,Phytonadione (Vitamin K),Phytonadione (Vitamin K),10 mg,10 mg,Not detected,IV,OD,OD,True,FULL_LINE_PARTIAL
+3,Inj. PAN 40 mg IV 1-0-0,PAN,PAN,Pantoprazole,Pantoprazole,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True,FULL_LINE_MATCH
+4,Inj. Emeset 4 mg IV SOS,Emeset,Emeset,Ondansetron,Ondansetron,4 mg,4 mg,IV,IV,SOS,SOS,True,FULL_LINE_MATCH
+5,Inj. Buscopan 20 mg IV SOS,Buscopan,Buscopan,Hyoscine butylbromide,Hyoscine butylbromide,20 mg,20 mg,IV,IV,SOS,SOS,True,FULL_LINE_MATCH
+6,IVF NS @ 75 ml/hr,Normal Saline,Not confidently identified,Normal Saline,,Not detected,Not detected,IV,IVF,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+7,Tab Neo mycin 500mg 1-0-1,Neomycin,Neomycin,Neomycin,Neomycin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True,FULL_LINE_MATCH
+8,tab dioxip 10mg 150mg,Not confidently identified,Not confidently identified,,,Not detected,10 mg,Not detected,Oral,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+9,Alarmid 20-4,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+10,tab movel az,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Oral,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+11,IVC. as per Doxycycline,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,False,FULL_LINE_MATCH
+12,Tab Acidox 500mg 100mg,Acidose,Not confidently identified,Sodium Bicarbonate,,500 mg,500 mg,Not detected,Oral,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+13,Meropenam 1 gm lV l-o-l,Meropenem,Meropenem,Meropenem,Meropenem,1 gm,1 gm,IV,IV,1-0-1,1-0-1,True,FULL_LINE_MATCH
+14,PAN 40 m g lV 1-o-0,PAN,PAN,Pantoprazole,Pantoprazole,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True,FULL_LINE_MATCH
+15,Emeset 4mg lV SOS,Emeset,Emeset,Ondansetron,Ondansetron,4 mg,4 mg,IV,IV,SOS,SOS,True,FULL_LINE_MATCH
+16,NS @ 75 ml/hr,Normal Saline,Not confidently identified,Normal Saline,,Not detected,Not detected,IV,IVF,Not detected,Not detected,False,NO_CONFIDENT_MATCH
+17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Paracetamol,Paracetamol,Paracetamol,Paracetamol,500 mg,500 mg,Oral,PO,1-0-1,1-0-1,False,FULL_LINE_PARTIAL
+18,Tab Amoxicillin 500 mg BD x 7 days,Amoxicillin,Amoxicillin,Amoxicillin,Amoxicillin,500 mg,500 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+19,Cap Omez 20 mg OD before food,Omeprazole,Not confidently identified,Omeprazole,,20 mg,20 mg,Oral,Oral,1-0-0,OD,False,NO_CONFIDENT_MATCH
+20,Tab Metformin 500 mg BD,Metformin,Metformin,Metformin,Metformin,500 mg,500 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+21,Tab Azithromycin 500 mg OD for 3 days,Azithromycin,Azithromycin,Azithromycin,Azithromycin,500 mg,500 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+22,Tab Pantocid 40 mg OD,Pantoprazole,Pantoprazole,Pantoprazole,Pantoprazole,40 mg,40 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+23,Tab Cetirizine 10 mg HS,Cetirizine,Cetirizine,Cetirizine,Cetirizine,10 mg,10 mg,Oral,Oral,At bedtime,HS,False,FULL_LINE_PARTIAL
+24,Tab Levocet 5 mg OD,Levocetirizine,Levocetirizine,Levocetirizine,Levocetirizine,5 mg,5 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+25,Tab Dolo 650 mg SOS,Paracetamol,Paracetamol,Paracetamol,Paracetamol,650 mg,650 mg,Oral,Oral,SOS,SOS,True,FULL_LINE_MATCH
+26,Tab Brufen 400 mg TDS,Ibuprofen,Ibuprofen,Ibuprofen,Ibuprofen,400 mg,400 mg,Oral,Oral,1-1-1,TDS,True,FULL_LINE_PARTIAL
+27,Tab Voveran 50 mg BD,Diclofenac,Diclofenac,Diclofenac,Diclofenac,50 mg,50 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+28,Tab Amlodipine 5 mg OD,Amlodipine,Amlodipine,Amlodipine,Amlodipine,5 mg,5 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+29,Tab Ciprofloxacin 500 mg BD x 5 days,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,500 mg,500 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+30,Tab Doxy 100 mg BD for 7 days,Doxycycline,Doxycycline,Doxycycline,Doxycycline,100 mg,100 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+31,Tab Montair 10 mg HS,Montelukast,Montelukast,Montelukast,Montelukast,10 mg,10 mg,Oral,Oral,At bedtime,HS,False,FULL_LINE_PARTIAL
+32,Tab Domstal 10 mg TDS,Domperidone,Domperidone,Domperidone,Domperidone,10 mg,10 mg,Oral,Oral,1-1-1,TDS,True,FULL_LINE_PARTIAL
+33,Tab Rabicip 20 mg OD,Rabeprazole,Rabeprazole,Rabeprazole,Rabeprazole,20 mg,20 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+34,Tab Dilnip 10 mg OD,Dilnip,Dilnip,Cilnidipine,Cilnidipine,10 mg,10 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+35,Tab Dytor 10 mg OD,Dytor,Dytor,Torsemide,Torsemide,10 mg,10 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+36,Tab Aldactone 25 mg OD,Aldactone,Aldactone,Spironolactone,Spironolactone,25 mg,25 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+37,Tab Moxon 0.2 mg OD,Moxon,Moxon,Moxonidine,Moxonidine,0.2 mg,0.2 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+38,Syp Ondem 5 ml SOS,Ondem,Ondem,Ondansetron,Ondansetron,5 ml,5 ml,Oral,Oral,SOS,SOS,True,FULL_LINE_MATCH
+39,Inj. Ondem 2 ml IV STAT,Ondem,Ondem,Ondansetron,Ondansetron,2 ml,2 ml,IV,IV,STAT,STAT,True,FULL_LINE_MATCH
+40,IVF RL @ 50 ml/hr,Ringer Lactate,Ringer Lactate,Ringer Lactate,Ringer Lactate,Not detected,Not detected,IV,IVF,Not detected,Not detected,False,FULL_LINE_PARTIAL
+41,Tab Telekast L 10 mg HS,Montelukast,Montelukast,Montelukast,Montelukast,10 mg,10 mg,Oral,Oral,At bedtime,HS,False,FULL_LINE_PARTIAL
+42,Tab Glycomet 500 mg BD,Metformin,Metformin,Metformin,Metformin,500 mg,500 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+43,Tab Amlong 5 mg OD,Amlodipine,Amlodipine,Amlodipine,Amlodipine,5 mg,5 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+44,Tab Ciplox 500 mg BD for 5 days,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,500 mg,500 mg,Oral,Oral,1-0-1,BD,True,FULL_LINE_PARTIAL
+45,Cap Omez D 20 mg OD,Omeprazole,Omeprazole,Omeprazole,Omeprazole,20 mg,20 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+46,Tab Crocin 650 mg SOS,Paracetamol,Paracetamol,Paracetamol,Paracetamol,650 mg,650 mg,Oral,Oral,SOS,SOS,True,FULL_LINE_MATCH
+47,Inj. Meropenem 500 mg IV BD,Meropenem,Meropenem,Meropenem,Meropenem,500 mg,500 mg,IV,IV,1-0-1,BD,True,FULL_LINE_PARTIAL
+48,Inj. Pantocid 40 mg IV OD,Pantoprazole,Pantoprazole,Pantoprazole,Pantoprazole,40 mg,40 mg,IV,IV,1-0-0,OD,True,FULL_LINE_PARTIAL
+49,Inj. Emeset 8 mg IV SOS,Emeset,Emeset,Ondansetron,Ondansetron,8 mg,8 mg,IV,IV,SOS,SOS,True,FULL_LINE_MATCH
+50,Tab Azithromycin 250 mg OD for 6 days,Azithromycin,Azithromycin,Azithromycin,Azithromycin,250 mg,250 mg,Oral,Oral,1-0-0,OD,True,FULL_LINE_PARTIAL
+51,TrOCR: Meropenem vs Paddle: Metformin,Meropenem,Meropenem,Meropenem,Meropenem,1 gm,500 mg,IV,Not detected,Not detected,BD,False,MULTI_FIELD_REVIEW
+52,Tab Formulation Ambiguity X 20mg,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Oral,Not detected,Not detected,False,NO_CONFIDENT_MATCH

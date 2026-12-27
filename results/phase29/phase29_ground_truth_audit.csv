@@ -1,0 +1,53 @@
+line_id,gt_medicine,gt_status
+1,Meropenem,GT_VALID
+2,Vitapain K,GT_VALID
+3,PAN,GT_VALID
+4,Emeset,GT_VALID
+5,Buscopan,GT_VALID
+6,Normal Saline,GT_VALID
+7,Neomycin,GT_VALID
+8,Not confidently identified,GT_VALID
+9,Not confidently identified,GT_VALID
+10,Not confidently identified,GT_VALID
+11,Not confidently identified,GT_VALID
+12,Acidose,GT_VALID
+13,Meropenem,GT_VALID
+14,PAN,GT_VALID
+15,Emeset,GT_VALID
+16,Normal Saline,GT_VALID
+17,Paracetamol,GT_VALID
+18,Amoxicillin,GT_VALID
+19,Omeprazole,GT_VALID
+20,Metformin,GT_VALID
+21,Azithromycin,GT_VALID
+22,Pantoprazole,GT_VALID
+23,Cetirizine,GT_VALID
+24,Levocetirizine,GT_VALID
+25,Paracetamol,GT_VALID
+26,Ibuprofen,GT_VALID
+27,Diclofenac,GT_VALID
+28,Amlodipine,GT_VALID
+29,Ciprofloxacin,GT_VALID
+30,Doxycycline,GT_VALID
+31,Montelukast,GT_VALID
+32,Domperidone,GT_VALID
+33,Rabeprazole,GT_VALID
+34,Dilnip,GT_VALID
+35,Dytor,GT_VALID
+36,Aldactone,GT_VALID
+37,Moxon,GT_VALID
+38,Ondem,GT_VALID
+39,Ondem,GT_VALID
+40,Ringer Lactate,GT_VALID
+41,Montelukast,GT_VALID
+42,Metformin,GT_VALID
+43,Amlodipine,GT_VALID
+44,Ciprofloxacin,GT_VALID
+45,Omeprazole,GT_VALID
+46,Paracetamol,GT_VALID
+47,Meropenem,GT_VALID
+48,Pantoprazole,GT_VALID
+49,Emeset,GT_VALID
+50,Azithromycin,GT_VALID
+51,Meropenem,GT_VALID
+52,Not confidently identified,GT_VALID

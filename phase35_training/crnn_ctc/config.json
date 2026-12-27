@@ -1,0 +1,30 @@
+{
+    "model": "CRNN+CTC",
+    "status": "BLOCKED_NO_GPU",
+    "planned_config": {
+        "image_height": 32,
+        "image_width": 384,
+        "channels": 1,
+        "cnn_architecture": "ResNet-like feature extractor",
+        "rnn_hidden_size": 256,
+        "rnn_layers": 2,
+        "bidirectional": true,
+        "blank_token": 0,
+        "batch_size": 16,
+        "gradient_accumulation": 4,
+        "learning_rate": 0.001,
+        "epochs": 30,
+        "optimizer": "Adam",
+        "scheduler": "ReduceLROnPlateau",
+        "gradient_clipping": 5.0,
+        "mixed_precision": "fp16",
+        "seed": 42
+    },
+    "train_manifest": "E:\\Trocr\\phase34_ocr_product\\04_models\\crnn_ctc\\train_manifest.csv",
+    "vocab": "E:\\Trocr\\phase34_ocr_product\\04_models\\crnn_ctc\\vocab.txt",
+    "test_manifest": "E:\\Trocr\\phase34_ocr_product\\02_split\\test.csv",
+    "epochs_completed": 0,
+    "best_checkpoint": null,
+    "training_loss": null,
+    "blocker": "PyTorch is CPU-only build. No CUDA GPU detected. Phase 35 GPU training CANNOT proceed."
+}

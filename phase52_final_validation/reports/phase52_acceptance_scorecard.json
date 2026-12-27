@@ -1,0 +1,14 @@
+{
+  "pipeline_functional": "PASS",
+  "ocr_validated": "PASS_WITH_LIMITATIONS",
+  "medicine_identification_validated": "PASS_WITH_LIMITATIONS",
+  "generic_recommendation_validated": "PASS",
+  "composition_validation_validated": "PASS",
+  "strength_validation_validated": "PASS",
+  "cost_optimization_validated": "PASS",
+  "pharmacy_routing_validated": "PASS_WITH_LIMITATIONS",
+  "human_review_validated": "PASS",
+  "provenance_validated": "PASS",
+  "performance_validated": "PASS",
+  "regression_validated": "PASS"
+}

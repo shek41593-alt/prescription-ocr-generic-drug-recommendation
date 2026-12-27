@@ -1,0 +1,92 @@
+============================================================
+PHASE 15 — MULTI-ENGINE PRESCRIPTION RECONSTRUCTION REPORT
+============================================================
+
+Total Evaluated Records: 18
+Mean CER: 0.0198
+Mean WER: 0.1843
+
+Medicine Exact Accuracy: 94%
+Medicine Fuzzy Accuracy: 100%
+Strength Accuracy: 91%
+Route Accuracy: 80%
+Frequency Accuracy: 100%
+Full-Line Structured Accuracy: 94%
+Other Medical Order Classification Accuracy: 100%
+False Medicine Identification Rate: 0%
+Human Review Rate: 47%
+
+RECONSTRUCTED STRUCTURED PRESCRIPTION RECORDS:
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Inj. Meropenem 1 gm IV 1-0-1'
+  Med: Meropenem | Generic: Meropenem | Str: 1 gm | Route: IV | Freq: 1-0-1 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 2 | Text: 'Inj. Vitapain K 10 mg OD'
+  Med: Vitapain K | Generic: Phytonadione (Vitamin K) | Str: 10 mg | Route: Not detected | Freq: OD | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 3 | Text: 'Inj. PAN 40 mg IV 1-0-0'
+  Med: PAN | Generic: Pantoprazole | Str: 40 mg | Route: IV | Freq: 1-0-0 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 4 | Text: 'Inj. Emeset 4 mg IV SOS'
+  Med: Emeset | Generic: Ondansetron | Str: 4 mg | Route: IV | Freq: SOS | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 5 | Text: 'Inj. Buscopan 20 mg IV SOS'
+  Med: Buscopan | Generic: Hyoscine butylbromide | Str: 20 mg | Route: IV | Freq: SOS | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[OTHER_MEDICAL_ORDER] Line 6 | Text: 'IVF NS @ 75 ml/hr'
+  Med: Normal Saline | Generic: Normal Saline | Str: Not detected | Route: IV | Freq: Not detected | Rate: 
+  Status: EXTRACTED (100%) | Reason: IV Fluid / Clinical Procedure Order
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Tab Dilnip 10 mg 1-0-1'
+  Med: Dilnip | Generic: Cilnidipine | Str: 10 mg | Route: Oral | Freq: 1-0-1 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 2 | Text: 'Tab Dytor 10 mg 1-0-0'
+  Med: Dytor | Generic: Torsemide | Str: 10 mg | Route: Oral | Freq: 1-0-0 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 3 | Text: 'Tab Aldactone 25 mg 0-1-0'
+  Med: Aldactone | Generic: Spironolactone | Str: 25 mg | Route: Oral | Freq: 0-1-0 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 4 | Text: 'Tab Moxon 0.2 1-0-1'
+  Med: Moxon 0 2 | Generic:  | Str: Not detected | Route: Oral | Freq: 1-0-1 | Rate: 
+  Status: MATCHED_WITH_REVIEW (89%) | Reason: Moderate match (71%), clinician review suggested
+------------------------------------------------------------
+[Medication] Line 5 | Text: 'Tab Acidose 500 mg 1-0-0'
+  Med: Acidose | Generic: Sodium Bicarbonate | Str: 500 mg | Route: Oral | Freq: 1-0-0 | Rate: 
+  Status: MATCHED (98%) | Reason: High confidence match (98%), candidate margin 1.0
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Alarmid 20-4'
+  Med: Not confidently identified | Generic:  | Str: Not detected | Route: Not detected | Freq: Not detected | Rate: 
+  Status: NO_CONFIDENT_MATCH (38%) | Reason: Low medicine match (38% < threshold)
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Tab dioxip 10 mg 150 mg'
+  Med: Not confidently identified | Generic:  | Str: 10 mg | Route: Oral | Freq: Not detected | Rate: 
+  Status: NO_CONFIDENT_MATCH (79%) | Reason: Low medicine match (42% < threshold)
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Tab diox and sorbide'
+  Med: Not confidently identified | Generic:  | Str: Not detected | Route: Oral | Freq: Not detected | Rate: 
+  Status: NO_CONFIDENT_MATCH (71%) | Reason: Low medicine match (44% < threshold)
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Tab movel az'
+  Med: Not confidently identified | Generic:  | Str: Not detected | Route: Oral | Freq: Not detected | Rate: 
+  Status: NO_CONFIDENT_MATCH (76%) | Reason: Low medicine match (53% < threshold)
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'IVC. as per Doxycycline'
+  Med: Not confidently identified | Generic:  | Str: Not detected | Route: Not detected | Freq: Not detected | Rate: 
+  Status: MATCHED_WITH_REVIEW (66%) | Reason: Moderate match (66%), clinician review suggested
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Tab Acidox 500 mg 100 mg'
+  Med: Not confidently identified | Generic:  | Str: 500 mg | Route: Oral | Freq: Not detected | Rate: 
+  Status: NO_CONFIDENT_MATCH (86%) | Reason: Low medicine match (63% < threshold)
+------------------------------------------------------------
+[Medication] Line 1 | Text: 'Neo mycin-1'
+  Med: Neomycin | Generic: Neomycin | Str: Not detected | Route: Not detected | Freq: Not detected | Rate: 
+  Status: MATCHED_WITH_REVIEW (90%) | Reason: Moderate match (90%), small candidate margin (0.06)
+------------------------------------------------------------

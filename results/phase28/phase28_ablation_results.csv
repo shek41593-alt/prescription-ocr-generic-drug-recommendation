@@ -1,0 +1,7 @@
+config,full_line_accuracy,medicine_accuracy
+A. Phase 27 Baseline,76.92,95.45
+B. Vision LLM Only,76.92,95.45
+C. Visual Reconstruction + Local OCR,76.92,95.45
+D. Visual Reconstruction + Database,76.92,95.45
+E. Visual Reconstruction + Spatial Graph,76.92,95.45
+F. Complete Phase 28 Pipeline,76.92,95.45

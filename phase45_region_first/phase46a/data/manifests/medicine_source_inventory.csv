@@ -1,0 +1,8 @@
+source_id,source_name,source_path,file_type,record_count,available_fields,brand_name_available,generic_name_available,composition_available,strength_available,dosage_form_available,manufacturer_available,price_available,source_metadata_available,status
+src_01,Medical_Info_Dataset,data/external_raw\handwritten_medicine\test.csv,csv,474,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_02,Medical_Info_Dataset,data/external_raw\handwritten_medicine\test2.csv,csv,474,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_03,Medical_Info_Dataset,data/external_raw\handwritten_medicine\train.csv,csv,1719,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_04,Medical_Info_Dataset,data/external_raw\handwritten_medicine\train2.csv,csv,1719,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_05,Medical_Info_Dataset,data/external_raw\handwritten_medicine\validate.csv,csv,307,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_06,Medical_Info_Dataset,data/external_raw\handwritten_medicine\validate2.csv,csv,307,"['FILENAME', 'IDENTITY']",True,False,False,False,False,False,False,True,VERIFIED
+src_07,Phase45G_Lexicon,phase45_region_first/phase45g/retrieval\retrieval_scoring.py,py,0,[],False,False,False,False,False,False,False,True,EMPTY

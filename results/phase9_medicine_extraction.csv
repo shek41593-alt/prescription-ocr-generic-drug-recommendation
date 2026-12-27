@@ -1,0 +1,70 @@
+source_image,region_id,raw_ocr,medicine_candidate,normalized_candidate,matched_medicine,generic_name,similarity_score,status
+prescription_01.jpg,1,Dr. Methyl–,Methyl–,methyl,,Not available,0.4615,NO_MEDICINE_MATCH
+prescription_01.jpg,2,Flora Xosco Building Berivatives and Its Derivatives-5,Flora Xosco Building Berivatives and Its Derivatives-5,flora xosco building berivatives and its derivatives5,,Not available,0.2188,NO_MEDICINE_MATCH
+prescription_01.jpg,3,tab uriguard from Derivatives,uriguard from Derivatives,uriguard from derivatives,,Not available,0.3889,NO_MEDICINE_MATCH
+prescription_01.jpg,4,Neo mycin,Neo mycin,neo mycin,Neomycin,Neomycin,1.0,MATCHED
+prescription_01.jpg,5,co op atcomad Uadald,co op atcomad Uadald,co op atcomad uadald,,Not available,0.3125,NO_MEDICINE_MATCH
+prescription_01.jpg,6,tab teriguard,teriguard,teriguard,,Not available,0.4,NO_MEDICINE_MATCH
+prescription_01.jpg,7,Griseoceo nard di-5,Griseoceo nard di-5,griseoceo nard di5,,Not available,0.32,NO_MEDICINE_MATCH
+prescription_01.jpg,8,tab uriguard,uriguard,uriguard,,Not available,0.3158,NO_MEDICINE_MATCH
+prescription_01.jpg,9,tab uriguardine,uriguardine,uriguardine,,Not available,0.4762,NO_MEDICINE_MATCH
+prescription_01.jpg,10,Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm,Carbuting Time and It’s,carbuting time and its,,Not available,0.3125,NO_MEDICINE_MATCH
+prescription_01.jpg,11,Sunday holiday,Sunday holiday,sunday holiday,,Not available,0.381,NO_MEDICINE_MATCH
+prescription_01.jpg,12,tab atconate,atconate,atconate,,Not available,0.5,NO_MEDICINE_MATCH
+prescription_02.jpg,1,Swarthi Health consultants,Swarthi Health consultants,swarthi health consultants,,Not available,0.2703,NO_MEDICINE_MATCH
+prescription_02.jpg,2,tab urigu,urigu,urigu,,Not available,0.3333,NO_MEDICINE_MATCH
+prescription_02.jpg,3,Consulate physician,Consulate physician,consulate physician,,Not available,0.4286,NO_MEDICINE_MATCH
+prescription_02.jpg,4,Mr. Seltium 70,Mr. Seltium 70,mr seltium 70,,Not available,0.3333,NO_MEDICINE_MATCH
+prescription_02.jpg,5,27f12f23,27f12f23,27f12f23,,Not available,0.1429,NO_MEDICINE_MATCH
+prescription_02.jpg,6,tab distal,distal,distal,Domperidone,Domperidone,0.7692,MATCHED_WITH_REVIEW
+prescription_02.jpg,7,tab propanone Dihydrocodeine,propanone Dihydrocodeine,propanone dihydrocodeine,,Not available,0.4242,NO_MEDICINE_MATCH
+prescription_02.jpg,8,Mkambrazo,Mkambrazo,mkambrazo,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_02.jpg,9,labort 20,labort 20,labort 20,,Not available,0.375,NO_MEDICINE_MATCH
+prescription_02.jpg,10,tab narcosyl D,narcosyl D,narcosyl d,,Not available,0.5,NO_MEDICINE_MATCH
+prescription_02.jpg,11,Forapointment distalgesic,Forapointment distalgesic,forapointment distalgesic,,Not available,0.375,NO_MEDICINE_MATCH
+prescription_02.jpg,12,tab uriguard,uriguard,uriguard,,Not available,0.3158,NO_MEDICINE_MATCH
+prescription_03.jpg,1,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL","YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL",yenepoya medical college hospital clinical notesandadvice yenical notes and advice clinvestigations clinepoya cl,,Not available,0.1746,NO_MEDICINE_MATCH
+prescription_03.jpg,2,tab atconate,atconate,atconate,,Not available,0.5,NO_MEDICINE_MATCH
+prescription_03.jpg,3,Hb13485,Hb13485,hb13485,,Not available,0.1538,NO_MEDICINE_MATCH
+prescription_03.jpg,4,iso mycin-5,iso mycin-5,iso mycin5,Neomycin,Neomycin,0.7368,MATCHED_WITH_REVIEW
+prescription_03.jpg,5,tab atconatef,atconatef,atconatef,,Not available,0.4762,NO_MEDICINE_MATCH
+prescription_03.jpg,6,tab atcomid,atcomid,atcomid,,Not available,0.6667,NO_MEDICINE_MATCH
+prescription_03.jpg,7,tab uriguard,uriguard,uriguard,,Not available,0.3158,NO_MEDICINE_MATCH
+prescription_03.jpg,8,Dipipanadihav Pediatric,Dipipanadihav Pediatric,dipipanadihav pediatric,,Not available,0.3636,NO_MEDICINE_MATCH
+prescription_03.jpg,9,tab atcomid,atcomid,atcomid,,Not available,0.6667,NO_MEDICINE_MATCH
+prescription_03.jpg,10,minicope,minicope,minicope,,Not available,0.4444,NO_MEDICINE_MATCH
+prescription_03.jpg,11,tab redid,redid,redid,,Not available,0.375,NO_MEDICINE_MATCH
+prescription_03.jpg,12,nard,nard,nard,,Not available,0.5455,NO_MEDICINE_MATCH
+prescription_04.jpg,1,Outpatient Datasheet,Outpatient Datasheet,outpatient datasheet,,Not available,0.4516,NO_MEDICINE_MATCH
+prescription_04.jpg,2,tab nims dioxide,nims dioxide,nims dioxide,,Not available,0.4545,NO_MEDICINE_MATCH
+prescription_04.jpg,3,HB1296,HB1296,hb1296,,Not available,0.1667,NO_MEDICINE_MATCH
+prescription_04.jpg,4,sozczczod,sozczczod,sozczczod,,Not available,0.3529,NO_MEDICINE_MATCH
+prescription_04.jpg,5,Dipipanone,Dipipanone,dipipanone,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_04.jpg,6,tab uriguard,uriguard,uriguard,,Not available,0.3158,NO_MEDICINE_MATCH
+prescription_04.jpg,7,Dipipanone,Dipipanone,dipipanone,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_04.jpg,8,Dmithin Madhav Pediatric,Dmithin Madhav Pediatric,dmithin madhav pediatric,,Not available,0.3429,NO_MEDICINE_MATCH
+prescription_04.jpg,9,Neo mycin-3,Neo mycin-3,neo mycin3,Neomycin,Neomycin,0.9474,MATCHED
+prescription_04.jpg,10,Icycliclasto and it’s Derivatives,Icycliclasto and it’s Derivatives,icycliclasto and its derivatives,,Not available,0.3256,NO_MEDICINE_MATCH
+prescription_04.jpg,11,nimsurgical,nimsurgical,nimsurgical,,Not available,0.4444,NO_MEDICINE_MATCH
+prescription_05.jpg,1,Dipipanone,Dipipanone,dipipanone,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_05.jpg,2,Dipipanone,Dipipanone,dipipanone,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_05.jpg,3,Outpatient Datasheet,Outpatient Datasheet,outpatient datasheet,,Not available,0.4516,NO_MEDICINE_MATCH
+prescription_05.jpg,4,Neo mycin-5,Neo mycin-5,neo mycin5,Neomycin,Neomycin,0.9474,MATCHED
+prescription_05.jpg,5,Neo mycin-5,Neo mycin-5,neo mycin5,Neomycin,Neomycin,0.9474,MATCHED
+prescription_05.jpg,6,Dipipanone,Dipipanone,dipipanone,,Not available,0.6,NO_MEDICINE_MATCH
+prescription_05.jpg,7,Carbutamide,Carbutamide,carbutamide,,Not available,0.4545,NO_MEDICINE_MATCH
+prescription_05.jpg,8,tab atcomid,atcomid,atcomid,,Not available,0.6667,NO_MEDICINE_MATCH
+prescription_05.jpg,9,countryloxone-5,countryloxone-5,countryloxone5,,Not available,0.48,NO_MEDICINE_MATCH
+prescription_05.jpg,10,Zohnt BD X acet-5,Zohnt BD X acet-5,zohnt bd x acet5,,Not available,0.4444,NO_MEDICINE_MATCH
+prescription_05.jpg,11,Oxityl prodine-5,Oxityl prodine-5,oxityl prodine5,,Not available,0.5385,NO_MEDICINE_MATCH
+prescription_05.jpg,12,Orljnice(2,Orljnice(2,orljnice2,,Not available,0.4286,NO_MEDICINE_MATCH

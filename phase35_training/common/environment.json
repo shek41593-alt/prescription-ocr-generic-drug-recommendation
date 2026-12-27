@@ -1,0 +1,17 @@
+{
+    "timestamp": "2026-09-29T09:04:33.750904",
+    "python_version": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "pytorch_version": "2.11.0+cpu",
+    "pytorch_build": "cpu",
+    "transformers_version": "5.6.0",
+    "cuda_available": false,
+    "cuda_version": "NONE",
+    "gpu_count": 0,
+    "gpu_names": [],
+    "gpu_vram_gb": [],
+    "system_ram_gb": 7.34,
+    "disk_free_gb": 113.46,
+    "gpu_status": "NOT_READY",
+    "training_feasible": false,
+    "blocker": "PyTorch is CPU-only build. No CUDA GPU detected. Phase 35 GPU training CANNOT proceed."
+}

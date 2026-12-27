@@ -1,0 +1,25 @@
+{
+    "total_samples": 2334,
+    "train_count": 1867,
+    "test_count": 467,
+    "train_percentage": 79.99,
+    "test_percentage": 20.01,
+    "protected_test_count": 32,
+    "new_test_count": 435,
+    "indian_train": 67,
+    "indian_test": 51,
+    "non_indian_train": 1800,
+    "non_indian_test": 416,
+    "source_distribution": {
+        "UNKNOWN": 2334
+    },
+    "original_split_distribution": {
+        "TRAIN": 2302,
+        "TEST": 32
+    },
+    "random_seed": 42,
+    "unique_train_groups": 1867,
+    "unique_test_groups": 467,
+    "cross_split_group_count": 0,
+    "duplicate_cross_split_count": 0
+}

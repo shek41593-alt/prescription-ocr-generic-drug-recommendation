@@ -1,0 +1,19 @@
+- GPU status: UNAVAILABLE
+- CUDA/PyTorch status: UNSUPPORTED
+- dataset validation status: VALIDATED
+- CRAFT status: BLOCKED_GPU_UNAVAILABLE
+- TrOCR status: BLOCKED_GPU_UNAVAILABLE
+- baseline status: BLOCKED_GPU_UNAVAILABLE
+- Experiment A status: BLOCKED_GPU_UNAVAILABLE
+- Experiment B status: BLOCKED_GPU_UNAVAILABLE
+- actual medicine accuracy: N/A
+- actual full-line accuracy: N/A
+- false medicine identification rate: N/A
+- whether CRAFT + TrOCR improved: N/A
+- major failure/success reason: GPU_UNAVAILABLE
+- end-to-end status: BLOCKED_GPU_UNAVAILABLE
+- regression-test status: BLOCKED_GPU_UNAVAILABLE
+- exact report path: E:\Trocr\phase43_gpu_execution\11_reports\phase43_report.txt
+- exact status path: E:\Trocr\phase43_gpu_execution\11_reports\PHASE43_STATUS.txt
+- confirmation that Phase 36/40/41 remained unchanged: Confirmed
+- confirmation that E:\Trocr\best remained unchanged: Confirmed

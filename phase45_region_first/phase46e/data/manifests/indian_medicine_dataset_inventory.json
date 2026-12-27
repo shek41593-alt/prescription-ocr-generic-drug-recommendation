@@ -1,0 +1,39 @@
+{
+  "file_count": 1,
+  "file_types": [
+    "csv"
+  ],
+  "raw_record_count": 253973,
+  "column_names": [
+    "id",
+    "name",
+    "price",
+    "Is_discontinued",
+    "manufacturer_name",
+    "type",
+    "pack_size_label",
+    "short_composition1",
+    "short_composition2",
+    "salt_composition",
+    "medicine_desc",
+    "side_effects",
+    "drug_interactions"
+  ],
+  "missing_values": {
+    "id": 0,
+    "name": 0,
+    "price": 0,
+    "Is_discontinued": 0,
+    "manufacturer_name": 0,
+    "type": 0,
+    "pack_size_label": 0,
+    "short_composition1": 0,
+    "short_composition2": 141802,
+    "salt_composition": 246485,
+    "medicine_desc": 246485,
+    "side_effects": 246485,
+    "drug_interactions": 246485
+  },
+  "duplicate_rows": 0,
+  "unique_product_names": 249398
+}

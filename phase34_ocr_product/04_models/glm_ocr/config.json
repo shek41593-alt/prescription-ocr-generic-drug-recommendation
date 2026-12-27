@@ -1,0 +1,9 @@
+{
+    "model_name": "GLM-OCR",
+    "image_preprocessing": "UNKNOWN",
+    "maximum_text_length": "UNKNOWN",
+    "train_manifest": "train_manifest.csv",
+    "test_manifest_reference": "../../02_split/test.csv",
+    "seed": 42,
+    "TRAINING_FORMAT_STATUS": "NOT_READY"
+}

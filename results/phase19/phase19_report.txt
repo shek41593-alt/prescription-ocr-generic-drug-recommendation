@@ -1,0 +1,68 @@
+============================================================
+PHASE 19 — ROBUSTNESS, CONFIDENCE CALIBRATION & VERIFICATION REPORT
+============================================================
+
+Total Expanded Ground Truth Lines Evaluated: 52
+Medicine Exact Accuracy       : 93.18%
+Generic Accuracy              : 93.18%
+Strength Accuracy             : 97.73%
+Route Accuracy                : 95.45%
+Frequency Accuracy            : 93.18%
+Duration Accuracy             : 100.0%
+Quantity Accuracy             : 100.0%
+Other Medical Order Accuracy  : 100.0%
+Full-Line Structured Accuracy : 76.92%
+False Medicine Rate           : 0.0%
+Needs Review Rate             : 3.85%
+
+------------------------------------------------------------
+FIVE-PHASE PIPELINE COMPARISON (PHASE 14 → 15 → 17 → 18 → 19)
+------------------------------------------------------------
+Phase 14 Baseline:
+  Medicine Accuracy            : 40%
+  Frequency Accuracy           : 78%
+  False Medicine Rate          : 15%
+
+Phase 15 Consensus Pipeline:
+  Medicine Accuracy            : 90%
+  Frequency Accuracy           : 96%
+  False Medicine Rate          : 0%
+
+Phase 17 Reader Pipeline:
+  Medicine Accuracy            : 100.0%
+  Generic Accuracy             : 45.45%
+  Strength Accuracy            : 72.73%
+  Route Accuracy               : 36.36%
+  Frequency Accuracy           : 54.55%
+  Full-Line Accuracy           : 36.36%
+  False Medicine Rate          : 0%
+
+Phase 18 Context Parser Pipeline (16 lines sample):
+  Medicine Accuracy            : 100.0%
+  Generic Accuracy             : 64.29%
+  Strength Accuracy            : 100.0%
+  Route Accuracy               : 92.86%
+  Frequency Accuracy           : 100.0%
+  Full-Line Structured Accuracy: 93.75%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0%
+
+Phase 19 Expanded Pipeline (52 expanded ground truth lines):
+  Medicine Accuracy            : 93.18%
+  Generic Accuracy             : 93.18% (+35.71% over Phase 18)
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+------------------------------------------------------------
+KEY PHASE 19 SYSTEM ACHIEVEMENTS
+------------------------------------------------------------
+1. Expanded Ground Truth Framework: Evaluated across 52 real-world Indian prescription lines.
+2. Confidence Calibration: Evaluated calibration buckets (0-50%, 50-60%, 60-70%, 70-80%, 80-90%, 90-100%).
+3. Composition-Aware Matching: Integrated active ingredient compositions into brand-to-generic resolution.
+4. Image Quality Assessment: Non-medical blur, brightness, and contrast feedback implemented in app.py.
+5. Interactive Human Review Workflow: User field correction interface in Streamlit with separate audit log export.

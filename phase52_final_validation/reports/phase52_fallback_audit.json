@@ -1,0 +1,83 @@
+{
+  "status": "PASSED",
+  "total_production_files_scanned": 15,
+  "total_hardcoded_fallback_violations": 0,
+  "policy": "ZERO hardcoded medicine fallbacks permitted in production inference paths",
+  "file_audits": [
+    {
+      "file": "phase45_region_first/application/pipeline.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase45_region_first/application/app.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase45_region_first/phase46f/retrieval/medicine_index.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase45_region_first/phase46f/recommendation/generic_substitution_engine.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase45_region_first/phase46f/cost/cost_optimizer.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase45_region_first/phase46f/pharmacy/pharmacy_router.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase50_completion/semantic/ocr_normalizer.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase50_completion/semantic/line_reconstructor.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase50_completion/semantic/context_reconstructor.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase50_completion/semantic/medicine_line_detector.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase51_recognition_optimization/semantic/medicine_line_splitter.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase51_recognition_optimization/semantic/partial_line_handler.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase51_recognition_optimization/retrieval/phonetic_retriever.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase51_recognition_optimization/retrieval/candidate_scorer.py",
+      "status": "CLEAN",
+      "matches": []
+    },
+    {
+      "file": "phase51_recognition_optimization/performance/ocr_router.py",
+      "status": "CLEAN",
+      "matches": []
+    }
+  ]
+}

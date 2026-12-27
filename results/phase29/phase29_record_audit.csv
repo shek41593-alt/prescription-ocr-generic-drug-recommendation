@@ -1,0 +1,53 @@
+record_id,ground_truth_medicine,predicted_medicine,medicine_match,ground_truth_strength,predicted_strength,strength_match,ground_truth_route,predicted_route,route_match,ground_truth_frequency,predicted_frequency,frequency_match,full_line_match,failure_category
+1,Meropenem,Meropenem,True,1 gm,1 gm,True,IV,IV,True,1-0-1,1-0-1,True,True,NONE
+2,Vitapain K,Vitapain K,True,10 mg,10 mg,True,Not detected,IV,True,OD,OD,True,True,NONE
+3,PAN,PAN,True,40 mg,40 mg,True,IV,IV,True,1-0-0,1-0-0,True,True,NONE
+4,Emeset,Emeset,True,4 mg,4 mg,True,IV,IV,True,SOS,SOS,True,True,NONE
+5,Buscopan,Buscopan,True,20 mg,20 mg,True,IV,IV,True,SOS,SOS,True,True,NONE
+6,Normal Saline,Not confidently identified,False,Not detected,Not detected,True,IV,IVF,False,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+7,Neomycin,Neomycin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,1-0-1,True,True,NONE
+8,Not confidently identified,Not confidently identified,True,Not detected,10 mg,True,Not detected,Oral,True,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+9,Not confidently identified,Not confidently identified,True,Not detected,Not detected,True,Not detected,Not detected,True,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+10,Not confidently identified,Not confidently identified,True,Not detected,Not detected,True,Not detected,Oral,True,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+11,Not confidently identified,Not confidently identified,True,Not detected,Not detected,True,Not detected,Not detected,True,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+12,Acidose,Not confidently identified,False,500 mg,500 mg,True,Not detected,Oral,True,Not detected,Not detected,True,False,MEDICINE_MATCHING_ERROR
+13,Meropenem,Meropenem,True,1 gm,1 gm,True,IV,IV,True,1-0-1,1-0-1,True,True,NONE
+14,PAN,PAN,True,40 mg,40 mg,True,IV,IV,True,1-0-0,1-0-0,True,True,NONE
+15,Emeset,Emeset,True,4 mg,4 mg,True,IV,IV,True,SOS,SOS,True,True,NONE
+16,Normal Saline,Not confidently identified,False,Not detected,Not detected,True,IV,IVF,False,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE
+17,Paracetamol,Paracetamol,True,500 mg,500 mg,True,Oral,PO,False,1-0-1,1-0-1,True,False,ROUTE_EXTRACTION_ERROR
+18,Amoxicillin,Amoxicillin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+19,Omeprazole,Not confidently identified,False,20 mg,20 mg,True,Oral,Oral,True,1-0-0,OD,False,False,MULTI_FIELD_FAILURE
+20,Metformin,Metformin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+21,Azithromycin,Azithromycin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+22,Pantoprazole,Pantoprazole,True,40 mg,40 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+23,Cetirizine,Cetirizine,True,10 mg,10 mg,True,Oral,Oral,True,At bedtime,HS,False,False,FREQUENCY_EXTRACTION_ERROR
+24,Levocetirizine,Levocetirizine,True,5 mg,5 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+25,Paracetamol,Paracetamol,True,650 mg,650 mg,True,Oral,Oral,True,SOS,SOS,True,True,NONE
+26,Ibuprofen,Ibuprofen,True,400 mg,400 mg,True,Oral,Oral,True,1-1-1,TDS,False,True,NONE
+27,Diclofenac,Diclofenac,True,50 mg,50 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+28,Amlodipine,Amlodipine,True,5 mg,5 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+29,Ciprofloxacin,Ciprofloxacin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+30,Doxycycline,Doxycycline,True,100 mg,100 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+31,Montelukast,Montelukast,True,10 mg,10 mg,True,Oral,Oral,True,At bedtime,HS,False,False,FREQUENCY_EXTRACTION_ERROR
+32,Domperidone,Domperidone,True,10 mg,10 mg,True,Oral,Oral,True,1-1-1,TDS,False,True,NONE
+33,Rabeprazole,Rabeprazole,True,20 mg,20 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+34,Dilnip,Dilnip,True,10 mg,10 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+35,Dytor,Dytor,True,10 mg,10 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+36,Aldactone,Aldactone,True,25 mg,25 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+37,Moxon,Moxon,True,0.2 mg,0.2 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+38,Ondem,Ondem,True,5 ml,5 ml,True,Oral,Oral,True,SOS,SOS,True,True,NONE
+39,Ondem,Ondem,True,2 ml,2 ml,True,IV,IV,True,STAT,STAT,True,True,NONE
+40,Ringer Lactate,Ringer Lactate,True,Not detected,Not detected,True,IV,IVF,False,Not detected,Not detected,True,False,ROUTE_EXTRACTION_ERROR
+41,Montelukast,Montelukast,True,10 mg,10 mg,True,Oral,Oral,True,At bedtime,HS,False,False,FREQUENCY_EXTRACTION_ERROR
+42,Metformin,Metformin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+43,Amlodipine,Amlodipine,True,5 mg,5 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+44,Ciprofloxacin,Ciprofloxacin,True,500 mg,500 mg,True,Oral,Oral,True,1-0-1,BD,False,True,NONE
+45,Omeprazole,Omeprazole,True,20 mg,20 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+46,Paracetamol,Paracetamol,True,650 mg,650 mg,True,Oral,Oral,True,SOS,SOS,True,True,NONE
+47,Meropenem,Meropenem,True,500 mg,500 mg,True,IV,IV,True,1-0-1,BD,False,True,NONE
+48,Pantoprazole,Pantoprazole,True,40 mg,40 mg,True,IV,IV,True,1-0-0,OD,False,True,NONE
+49,Emeset,Emeset,True,8 mg,8 mg,True,IV,IV,True,SOS,SOS,True,True,NONE
+50,Azithromycin,Azithromycin,True,250 mg,250 mg,True,Oral,Oral,True,1-0-0,OD,False,True,NONE
+51,Meropenem,Meropenem,True,1 gm,500 mg,False,IV,Not detected,False,Not detected,BD,True,False,ROUTE_EXTRACTION_ERROR
+52,Not confidently identified,Not confidently identified,True,Not detected,Not detected,True,Not detected,Oral,True,Not detected,Not detected,True,False,MULTI_FIELD_FAILURE

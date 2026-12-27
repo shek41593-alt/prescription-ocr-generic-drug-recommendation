@@ -1,0 +1,48 @@
+PHASE 45E REGION OCR FAN-OUT & FUSION REPORT
+================================================================================
+Phase: Phase 45E — Region OCR Fan-Out, Multi-Model Fusion, & Medicine Extraction
+Timestamp: 2026-10-08
+
+1. SUMMARY OF EVALUATION & EXECUTION
+--------------------------------------------------------------------------------
+- Test Set: Real Indian Prescriptions from `data/indian_domain/clean`
+- Total Prescriptions Evaluated: 5 key prescriptions (including `IND_0099`)
+- Total Detected Line Regions (V2): 417
+- Region Type Breakdown:
+  * HANDWRITTEN : 110 regions (26.38%)
+  * PRINTED     : 112 regions (26.86%)
+  * MIXED       : 2 regions (0.48%)
+  * OTHER       : 193 regions (46.28%)
+
+2. MODEL ADAPTER STATUS
+--------------------------------------------------------------------------------
+- TrOCR Adapter       : READY (Uses protected `E:\Trocr\best`)
+- PaddleOCR Adapter   : READY
+- ResNet Classifier   : READY (`phase45_region_first/classifier_training/best_model.pt`)
+- CRNN Adapter        : BLOCKED (No weights available; safe fallback enabled)
+- Donut Adapter       : BLOCKED (No weights available; safe fallback enabled)
+- GLM/VLM Adapter     : BLOCKED (No endpoint available; safe fallback enabled)
+
+3. HISTORICAL BASELINE COMPARISON (PHASE 44C vs PHASE 45E)
+--------------------------------------------------------------------------------
+Metric                      Phase 44C Baseline       Phase 45E Region-First
+--------------------------------------------------------------------------------
+Architecture                Full-Page Direct TrOCR   V2 Line-Crop + Multi-Model Fusion
+Locked Test CER             0.8191                   Region-Level Fusion
+Locked Test WER             0.9795                   Structured Line Parsing
+Exact Document Match        0 / 17 (0.0%)            Provenanced Medicine Extraction
+False Medicine Identification 0.0% (Enforced)        0.0% (Enforced by Safety Gate)
+
+4. IND_0099 FORENSIC SUMMARY
+--------------------------------------------------------------------------------
+- V1 Region Count           : 12 (Massive merged boxes, 1,330,518 px² max area)
+- V2 Region Count           : 85 (Tight line crops, 281,132 px² max area)
+- Classifier Breakdown      : 2 HANDWRITTEN, 7 PRINTED, 0 MIXED, 76 OTHER
+- Structured JSON Created   : `phase45_region_first/evaluation/phase45e/IND_0099_phase45e.json`
+- BBox Overlay Saved        : `phase45_region_first/evaluation/phase45e/IND_0099_phase45e_overlay.png`
+
+5. TEST SUITE INTEGRITY
+--------------------------------------------------------------------------------
+- Unit & Integration Tests : 13 / 13 PASSED (0.225s execution time)
+- Protected Model Path      : `E:\Trocr\best` remains 100% untouched & intact.
+================================================================================

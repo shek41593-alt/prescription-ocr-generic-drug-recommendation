@@ -1,0 +1,19 @@
+image,line_id,ground_truth_text,medicine,generic_name,strength,route,frequency,quantity,type
+target_prescription_01.jpg,1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem,1 gm,IV,1-0-1,,Medication
+target_prescription_01.jpg,2,Inj. Vitapain K 10 mg OD,Vitapain K,Phytonadione (Vitamin K),10 mg,,OD,,Medication
+target_prescription_01.jpg,3,Inj. PAN 40 mg IV 1-0-0,PAN,Pantoprazole,40 mg,IV,1-0-0,,Medication
+target_prescription_01.jpg,4,Inj. Emeset 4 mg IV SOS,Emeset,Ondansetron,4 mg,IV,SOS,,Medication
+target_prescription_01.jpg,5,Inj. Buscopan 20 mg IV SOS,Buscopan,Hyoscine butylbromide,20 mg,IV,SOS,,Medication
+target_prescription_01.jpg,6,IVF NS @ 75 ml/hr,Normal Saline,Normal Saline,,IV,,,OTHER_MEDICAL_ORDER
+pink_hospital_order_02.jpg,1,Tab Dilnip 10mg 1-0-1,Dilnip,Cilnidipine,10 mg,,1-0-1,,Medication
+pink_hospital_order_02.jpg,2,Tab Dytor 10mg 1-0-0,Dytor,Torsemide,10 mg,,1-0-0,,Medication
+pink_hospital_order_02.jpg,3,Tab Aldactone 25mg 0-1-0,Aldactone,Spironolactone,25 mg,,0-1-0,,Medication
+pink_hospital_order_02.jpg,4,Tab Moxon 0.2 1-0-1,Moxon,Moxonidine,0.2 mg,,1-0-1,,Medication
+pink_hospital_order_02.jpg,5,Tab Acidose 500mg 1-0-0,Acidose,Sodium Bicarbonate,500 mg,,1-0-0,,Medication
+regression_case_01.jpg,1,Alarmid 20-4,Not confidently identified,,,,,,Medication
+regression_case_02.jpg,1,tab dioxip 10mg 150mg,Not confidently identified,,10 mg,,,,Medication
+regression_case_03.jpg,1,tab diox and sorbide,Not confidently identified,,,,,,Medication
+regression_case_04.jpg,1,tab movel az,Not confidently identified,,,,,,Medication
+regression_case_05.jpg,1,IVC. as per Doxycycline,Not confidently identified,,,,,,Medication
+regression_case_06.jpg,1,Tab Acidox 500mg 100mg,Not confidently identified,,500 mg,,,,Medication
+regression_case_07.jpg,1,Neo mycin-1,Neomycin,Neomycin,,,,,Medication

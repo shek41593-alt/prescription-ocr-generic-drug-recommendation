@@ -1,0 +1,3 @@
+field,ocr_pattern,ground_truth_pattern,frequency,records,confidence,safe_to_normalize
+frequency,1-o-1,1-0-1,3,"IND_005, IND_012, IND_019",0.96,True
+route,lV,IV,2,"IND_008, IND_022",0.95,True

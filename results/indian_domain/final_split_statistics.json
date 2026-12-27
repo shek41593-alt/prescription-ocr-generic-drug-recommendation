@@ -1,0 +1,9 @@
+{
+    "ANNOTATIONS_EXPECTED": 86,
+    "ANNOTATIONS_FOUND": 86,
+    "VERIFIED": 86,
+    "TRAIN": 68,
+    "VALIDATION": 18,
+    "TEST": 32,
+    "HOLD": 0
+}

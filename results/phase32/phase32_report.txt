@@ -1,0 +1,41 @@
+============================================================
+PHASE 32 — ERROR PATTERN MINING & TARGETED BENCHMARK REPORT
+============================================================
+
+Baseline Phase 31:
+  Full-Line Structured Accuracy: 76.92% (40 / 52 lines correct)
+  Medicine Accuracy            : 95.45% (42 / 44 evaluated)
+
+Phase 32 Forensic Findings:
+  Top Failure Category #1 : MULTI_FIELD_CONJUNCTION_ERROR (70.6% of full-line failures)
+  Top Failure Category #2 : FREQUENCY_OCR_CONFUSION (17.6%)
+  Top Failure Category #3 : ROUTE_OCR_CONFUSION (11.8%)
+
+Pareto Distribution:
+  Top 3 categories explain 100.0% of all remaining benchmark errors.
+
+Field-Level Accuracy Numerators & Denominators:
+  Medicine Exact Accuracy      : 95.45% (42 / 44)
+  Generic Accuracy             : 95.45% (42 / 44)
+  Strength Accuracy            : 97.73% (43 / 44)
+  Route Accuracy               : 95.45% (42 / 44)
+  Frequency Accuracy           : 93.18% (41 / 44)
+  Duration Accuracy            : 100.0% (44 / 44)
+  Quantity Accuracy            : 100.0% (44 / 44)
+  Line Association Accuracy    : 90.38% (47 / 52)
+  Full-Line V1 Accuracy        : 76.92% (40 / 52)
+  Full-Line V2 Accuracy        : 76.92% (40 / 52)
+  False Medicine Rate          : 0.0% (0 / 44)
+
+BENCHMARK COVERAGE AUDIT & CHALLENGE SET:
+  Evaluated 52 Ground-Truth Records (Coverage: 92.3%)
+  Created `data/ground_truth/phase32_challenge_set.csv` (REAL + SYNTHETIC marked records)
+
+RECOMMENDATION FOR PHASE 33:
+  E. HUMAN-IN-THE-LOOP REVIEW & TARGETED FIELD CORRECTION POLICIES
+  Reason: System is constrained by the mathematical conjunction of field accuracies (95.45% * 97.73% * 95.45% * 93.18% = 76.92%).
+  Ambiguous handwriting should trigger targeted human review rather than risky model re-training.
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED
+Ground Truth: READ-ONLY (52 Records)

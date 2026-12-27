@@ -1,0 +1,57 @@
+line_id,raw_ocr,error_category
+1,Inj. Meropenem 1 gm IV 1-0-1,NO_ERROR
+2,Inj. Vitapain K 10 mg OD,NO_ERROR
+3,Inj. PAN 40 mg IV 1-0-0,NO_ERROR
+4,Inj. Emeset 4 mg IV SOS,NO_ERROR
+5,Inj. Buscopan 20 mg IV SOS,NO_ERROR
+6,IVF NS @ 75 ml/hr,NO_ERROR
+7,Tab Neo mycin 500mg 1-0-1,NO_ERROR
+8,tab dioxip 10mg 150mg,QUANTITY_EXTRACTION_ERROR
+9,Alarmid 20-4,QUANTITY_EXTRACTION_ERROR
+10,tab movel az,QUANTITY_EXTRACTION_ERROR
+11,IVC. as per Doxycycline,MEDICINE_MATCHING_ERROR
+11,IVC. as per Doxycycline,QUANTITY_EXTRACTION_ERROR
+11,IVC. as per Doxycycline,MULTI_FIELD_RECONSTRUCTION_ERROR
+12,Tab Acidox 500mg 100mg,MEDICINE_MATCHING_ERROR
+13,Meropenam 1 gm lV l-o-l,NO_ERROR
+14,PAN 40 m g lV 1-o-0,NO_ERROR
+15,Emeset 4mg lV SOS,NO_ERROR
+16,NS @ 75 ml/hr,NO_ERROR
+17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,ROUTE_EXTRACTION_ERROR
+18,Tab Amoxicillin 500 mg BD x 7 days,NO_ERROR
+19,Cap Omez 20 mg OD before food,MEDICINE_MATCHING_ERROR
+20,Tab Metformin 500 mg BD,NO_ERROR
+21,Tab Azithromycin 500 mg OD for 3 days,NO_ERROR
+22,Tab Pantocid 40 mg OD,NO_ERROR
+23,Tab Cetirizine 10 mg HS,FREQUENCY_EXTRACTION_ERROR
+24,Tab Levocet 5 mg OD,NO_ERROR
+25,Tab Dolo 650 mg SOS,NO_ERROR
+26,Tab Brufen 400 mg TDS,NO_ERROR
+27,Tab Voveran 50 mg BD,NO_ERROR
+28,Tab Amlodipine 5 mg OD,NO_ERROR
+29,Tab Ciprofloxacin 500 mg BD x 5 days,NO_ERROR
+30,Tab Doxy 100 mg BD for 7 days,NO_ERROR
+31,Tab Montair 10 mg HS,FREQUENCY_EXTRACTION_ERROR
+32,Tab Domstal 10 mg TDS,NO_ERROR
+33,Tab Rabicip 20 mg OD,NO_ERROR
+34,Tab Dilnip 10 mg OD,NO_ERROR
+35,Tab Dytor 10 mg OD,NO_ERROR
+36,Tab Aldactone 25 mg OD,NO_ERROR
+37,Tab Moxon 0.2 mg OD,NO_ERROR
+38,Syp Ondem 5 ml SOS,NO_ERROR
+39,Inj. Ondem 2 ml IV STAT,NO_ERROR
+40,IVF RL @ 50 ml/hr,NO_ERROR
+41,Tab Telekast L 10 mg HS,FREQUENCY_EXTRACTION_ERROR
+42,Tab Glycomet 500 mg BD,NO_ERROR
+43,Tab Amlong 5 mg OD,NO_ERROR
+44,Tab Ciplox 500 mg BD for 5 days,NO_ERROR
+45,Cap Omez D 20 mg OD,NO_ERROR
+46,Tab Crocin 650 mg SOS,NO_ERROR
+47,Inj. Meropenem 500 mg IV BD,NO_ERROR
+48,Inj. Pantocid 40 mg IV OD,NO_ERROR
+49,Inj. Emeset 8 mg IV SOS,NO_ERROR
+50,Tab Azithromycin 250 mg OD for 6 days,NO_ERROR
+51,TrOCR: Meropenem vs Paddle: Metformin,STRENGTH_EXTRACTION_ERROR
+51,TrOCR: Meropenem vs Paddle: Metformin,ROUTE_EXTRACTION_ERROR
+51,TrOCR: Meropenem vs Paddle: Metformin,MULTI_FIELD_RECONSTRUCTION_ERROR
+52,Tab Formulation Ambiguity X 20mg,QUANTITY_EXTRACTION_ERROR

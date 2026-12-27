@@ -1,0 +1,53 @@
+record_id,field,phase29_medicine,phase30_medicine,phase29_frequency,phase30_frequency,is_full_line_match
+1,all,Meropenem,Meropenem,1-0-1,1-0-1,True
+2,all,Vitapain K,Vitapain K,OD,OD,True
+3,all,PAN,PAN,1-0-0,1-0-0,True
+4,all,Emeset,Emeset,SOS,SOS,True
+5,all,Buscopan,Buscopan,SOS,SOS,True
+6,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+7,all,Neomycin,Neomycin,1-0-1,1-0-1,True
+8,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+9,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+10,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+11,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+12,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+13,all,Meropenem,Meropenem,1-0-1,1-0-1,True
+14,all,PAN,PAN,1-0-0,1-0-0,True
+15,all,Emeset,Emeset,SOS,SOS,True
+16,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False
+17,all,Paracetamol,Paracetamol,1-0-1,1-0-1,False
+18,all,Amoxicillin,Amoxicillin,BD,BD,True
+19,all,Not confidently identified,Not confidently identified,OD,OD,False
+20,all,Metformin,Metformin,BD,BD,True
+21,all,Azithromycin,Azithromycin,OD,OD,True
+22,all,Pantoprazole,Pantoprazole,OD,OD,True
+23,all,Cetirizine,Cetirizine,HS,HS,False
+24,all,Levocetirizine,Levocetirizine,OD,OD,True
+25,all,Paracetamol,Paracetamol,SOS,SOS,True
+26,all,Ibuprofen,Ibuprofen,TDS,TDS,True
+27,all,Diclofenac,Diclofenac,BD,BD,True
+28,all,Amlodipine,Amlodipine,OD,OD,True
+29,all,Ciprofloxacin,Ciprofloxacin,BD,BD,True
+30,all,Doxycycline,Doxycycline,BD,BD,True
+31,all,Montelukast,Montelukast,HS,HS,False
+32,all,Domperidone,Domperidone,TDS,TDS,True
+33,all,Rabeprazole,Rabeprazole,OD,OD,True
+34,all,Dilnip,Dilnip,OD,OD,True
+35,all,Dytor,Dytor,OD,OD,True
+36,all,Aldactone,Aldactone,OD,OD,True
+37,all,Moxon,Moxon,OD,OD,True
+38,all,Ondem,Ondem,SOS,SOS,True
+39,all,Ondem,Ondem,STAT,STAT,True
+40,all,Ringer Lactate,Ringer Lactate,Not detected,Not detected,False
+41,all,Montelukast,Montelukast,HS,HS,False
+42,all,Metformin,Metformin,BD,BD,True
+43,all,Amlodipine,Amlodipine,OD,OD,True
+44,all,Ciprofloxacin,Ciprofloxacin,BD,BD,True
+45,all,Omeprazole,Omeprazole,OD,OD,True
+46,all,Paracetamol,Paracetamol,SOS,SOS,True
+47,all,Meropenem,Meropenem,BD,BD,True
+48,all,Pantoprazole,Pantoprazole,OD,OD,True
+49,all,Emeset,Emeset,SOS,SOS,True
+50,all,Azithromycin,Azithromycin,OD,OD,True
+51,all,Meropenem,Meropenem,BD,BD,False
+52,all,Not confidently identified,Not confidently identified,Not detected,Not detected,False

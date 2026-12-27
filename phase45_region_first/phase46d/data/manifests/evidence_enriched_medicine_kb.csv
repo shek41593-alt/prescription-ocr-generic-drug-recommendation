@@ -1,0 +1,31 @@
+medicine_id,brand_name,generic_name,composition,strength,dosage_form,pack_size,manufacturer,price,currency,source,source_record_id,source_date,equivalence_ready,price_comparison_ready
+med_e_00001,Neomycin,Neomycin,Neomycin,,,,,,INR,data/medicine_lexicon.json,0,2026-10-08,False,False
+med_e_00002,Meropenem,Meropenem,Meropenem,,,,,,INR,data/medicine_lexicon.json,1,2026-10-08,False,False
+med_e_00003,Vitapain K,Phytonadione (Vitamin K),Phytonadione (Vitamin K),,,,,,INR,data/medicine_lexicon.json,2,2026-10-08,False,False
+med_e_00004,PAN,Pantoprazole,Pantoprazole,,,,,,INR,data/medicine_lexicon.json,3,2026-10-08,False,False
+med_e_00005,Emeset,Ondansetron,Ondansetron,,,,,,INR,data/medicine_lexicon.json,4,2026-10-08,False,False
+med_e_00006,Buscopan,Hyoscine butylbromide,Hyoscine butylbromide,,,,,,INR,data/medicine_lexicon.json,5,2026-10-08,False,False
+med_e_00007,Normal Saline,Sodium Chloride 0.9%,Sodium Chloride 0.9%,,,,,,INR,data/medicine_lexicon.json,6,2026-10-08,False,False
+med_e_00008,Ringer Lactate,Ringer Lactate,Ringer Lactate,,,,,,INR,data/medicine_lexicon.json,7,2026-10-08,False,False
+med_e_00009,Dilnip,Cilnidipine,Cilnidipine,,,,,,INR,data/medicine_lexicon.json,8,2026-10-08,False,False
+med_e_00010,Dytor,Torsemide,Torsemide,,,,,,INR,data/medicine_lexicon.json,9,2026-10-08,False,False
+med_e_00011,Aldactone,Spironolactone,Spironolactone,,,,,,INR,data/medicine_lexicon.json,10,2026-10-08,False,False
+med_e_00012,Moxon,Moxonidine,Moxonidine,,,,,,INR,data/medicine_lexicon.json,11,2026-10-08,False,False
+med_e_00013,Acidose,Sodium Bicarbonate,Sodium Bicarbonate,,,,,,INR,data/medicine_lexicon.json,12,2026-10-08,False,False
+med_e_00014,Ondem,Ondansetron,Ondansetron,,,,,,INR,data/medicine_lexicon.json,13,2026-10-08,False,False
+med_e_00015,Paracetamol,Paracetamol,Paracetamol,,,,,,INR,data/medicine_lexicon.json,14,2026-10-08,False,False
+med_e_00016,Amoxicillin,Amoxicillin,Amoxicillin,,,,,,INR,data/medicine_lexicon.json,15,2026-10-08,False,False
+med_e_00017,Azithromycin,Azithromycin,Azithromycin,,,,,,INR,data/medicine_lexicon.json,16,2026-10-08,False,False
+med_e_00018,Cetirizine,Cetirizine,Cetirizine,,,,,,INR,data/medicine_lexicon.json,17,2026-10-08,False,False
+med_e_00019,Levocetirizine,Levocetirizine,Levocetirizine,,,,,,INR,data/medicine_lexicon.json,18,2026-10-08,False,False
+med_e_00020,Pantoprazole,Pantoprazole,Pantoprazole,,,,,,INR,data/medicine_lexicon.json,19,2026-10-08,False,False
+med_e_00021,Omeprazole,Omeprazole,Omeprazole,,,,,,INR,data/medicine_lexicon.json,20,2026-10-08,False,False
+med_e_00022,Metformin,Metformin,Metformin,,,,,,INR,data/medicine_lexicon.json,21,2026-10-08,False,False
+med_e_00023,Ibuprofen,Ibuprofen,Ibuprofen,,,,,,INR,data/medicine_lexicon.json,22,2026-10-08,False,False
+med_e_00024,Diclofenac,Diclofenac,Diclofenac,,,,,,INR,data/medicine_lexicon.json,23,2026-10-08,False,False
+med_e_00025,Amlodipine,Amlodipine,Amlodipine,,,,,,INR,data/medicine_lexicon.json,24,2026-10-08,False,False
+med_e_00026,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,,,,,,INR,data/medicine_lexicon.json,25,2026-10-08,False,False
+med_e_00027,Doxycycline,Doxycycline,Doxycycline,,,,,,INR,data/medicine_lexicon.json,26,2026-10-08,False,False
+med_e_00028,Montelukast,Montelukast,Montelukast,,,,,,INR,data/medicine_lexicon.json,27,2026-10-08,False,False
+med_e_00029,Domperidone,Domperidone,Domperidone,,,,,,INR,data/medicine_lexicon.json,28,2026-10-08,False,False
+med_e_00030,Rabeprazole,Rabeprazole,Rabeprazole,,,,,,INR,data/medicine_lexicon.json,29,2026-10-08,False,False

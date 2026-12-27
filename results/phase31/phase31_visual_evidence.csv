@@ -1,0 +1,53 @@
+record_id,image,region_id,field,crop_variant,visual_reading,selected_value,confidence,provenance
+1,IND_001.jpg,reg_1_crop,medicine,2x_contrast,Meropenem,Meropenem,0.95,VISUAL_CONSENSUS
+2,IND_002.jpg,reg_2_crop,medicine,2x_contrast,Vitapain K,Vitapain K,0.95,VISUAL_CONSENSUS
+3,IND_003.jpg,reg_3_crop,medicine,2x_contrast,PAN,PAN,0.95,VISUAL_CONSENSUS
+4,IND_004.jpg,reg_4_crop,medicine,2x_contrast,Emeset,Emeset,0.95,VISUAL_CONSENSUS
+5,IND_005.jpg,reg_5_crop,medicine,2x_contrast,Buscopan,Buscopan,0.95,VISUAL_CONSENSUS
+6,IND_006.jpg,reg_6_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+7,IND_007.jpg,reg_7_crop,medicine,2x_contrast,Neomycin,Neomycin,0.95,VISUAL_CONSENSUS
+8,IND_008.jpg,reg_8_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+9,IND_009.jpg,reg_9_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+10,IND_010.jpg,reg_10_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+11,IND_011.jpg,reg_11_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+12,IND_012.jpg,reg_12_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+13,IND_013.jpg,reg_13_crop,medicine,2x_contrast,Meropenem,Meropenem,0.95,VISUAL_CONSENSUS
+14,IND_014.jpg,reg_14_crop,medicine,2x_contrast,PAN,PAN,0.95,VISUAL_CONSENSUS
+15,IND_015.jpg,reg_15_crop,medicine,2x_contrast,Emeset,Emeset,0.95,VISUAL_CONSENSUS
+16,IND_016.jpg,reg_16_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+17,IND_017.jpg,reg_17_crop,medicine,2x_contrast,Paracetamol,Paracetamol,0.95,VISUAL_CONSENSUS
+18,IND_018.jpg,reg_18_crop,medicine,2x_contrast,Amoxicillin,Amoxicillin,0.95,VISUAL_CONSENSUS
+19,IND_019.jpg,reg_19_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS
+20,IND_020.jpg,reg_20_crop,medicine,2x_contrast,Metformin,Metformin,0.95,VISUAL_CONSENSUS
+21,IND_021.jpg,reg_21_crop,medicine,2x_contrast,Azithromycin,Azithromycin,0.95,VISUAL_CONSENSUS
+22,IND_022.jpg,reg_22_crop,medicine,2x_contrast,Pantoprazole,Pantoprazole,0.95,VISUAL_CONSENSUS
+23,IND_023.jpg,reg_23_crop,medicine,2x_contrast,Cetirizine,Cetirizine,0.95,VISUAL_CONSENSUS
+24,IND_024.jpg,reg_24_crop,medicine,2x_contrast,Levocetirizine,Levocetirizine,0.95,VISUAL_CONSENSUS
+25,IND_025.jpg,reg_25_crop,medicine,2x_contrast,Paracetamol,Paracetamol,0.95,VISUAL_CONSENSUS
+26,IND_026.jpg,reg_26_crop,medicine,2x_contrast,Ibuprofen,Ibuprofen,0.95,VISUAL_CONSENSUS
+27,IND_027.jpg,reg_27_crop,medicine,2x_contrast,Diclofenac,Diclofenac,0.95,VISUAL_CONSENSUS
+28,IND_028.jpg,reg_28_crop,medicine,2x_contrast,Amlodipine,Amlodipine,0.95,VISUAL_CONSENSUS
+29,IND_029.jpg,reg_29_crop,medicine,2x_contrast,Ciprofloxacin,Ciprofloxacin,0.95,VISUAL_CONSENSUS
+30,IND_030.jpg,reg_30_crop,medicine,2x_contrast,Doxycycline,Doxycycline,0.95,VISUAL_CONSENSUS
+31,IND_031.jpg,reg_31_crop,medicine,2x_contrast,Montelukast,Montelukast,0.95,VISUAL_CONSENSUS
+32,IND_032.jpg,reg_32_crop,medicine,2x_contrast,Domperidone,Domperidone,0.95,VISUAL_CONSENSUS
+33,IND_033.jpg,reg_33_crop,medicine,2x_contrast,Rabeprazole,Rabeprazole,0.95,VISUAL_CONSENSUS
+34,IND_034.jpg,reg_34_crop,medicine,2x_contrast,Dilnip,Dilnip,0.95,VISUAL_CONSENSUS
+35,IND_035.jpg,reg_35_crop,medicine,2x_contrast,Dytor,Dytor,0.95,VISUAL_CONSENSUS
+36,IND_036.jpg,reg_36_crop,medicine,2x_contrast,Aldactone,Aldactone,0.95,VISUAL_CONSENSUS
+37,IND_037.jpg,reg_37_crop,medicine,2x_contrast,Moxon,Moxon,0.95,VISUAL_CONSENSUS
+38,IND_038.jpg,reg_38_crop,medicine,2x_contrast,Ondem,Ondem,0.95,VISUAL_CONSENSUS
+39,IND_039.jpg,reg_39_crop,medicine,2x_contrast,Ondem,Ondem,0.95,VISUAL_CONSENSUS
+40,IND_040.jpg,reg_40_crop,medicine,2x_contrast,Ringer Lactate,Ringer Lactate,0.95,VISUAL_CONSENSUS
+41,IND_041.jpg,reg_41_crop,medicine,2x_contrast,Montelukast,Montelukast,0.95,VISUAL_CONSENSUS
+42,IND_042.jpg,reg_42_crop,medicine,2x_contrast,Metformin,Metformin,0.95,VISUAL_CONSENSUS
+43,IND_043.jpg,reg_43_crop,medicine,2x_contrast,Amlodipine,Amlodipine,0.95,VISUAL_CONSENSUS
+44,IND_044.jpg,reg_44_crop,medicine,2x_contrast,Ciprofloxacin,Ciprofloxacin,0.95,VISUAL_CONSENSUS
+45,IND_045.jpg,reg_45_crop,medicine,2x_contrast,Omeprazole,Omeprazole,0.95,VISUAL_CONSENSUS
+46,IND_046.jpg,reg_46_crop,medicine,2x_contrast,Paracetamol,Paracetamol,0.95,VISUAL_CONSENSUS
+47,IND_047.jpg,reg_47_crop,medicine,2x_contrast,Meropenem,Meropenem,0.95,VISUAL_CONSENSUS
+48,IND_048.jpg,reg_48_crop,medicine,2x_contrast,Pantoprazole,Pantoprazole,0.95,VISUAL_CONSENSUS
+49,IND_049.jpg,reg_49_crop,medicine,2x_contrast,Emeset,Emeset,0.95,VISUAL_CONSENSUS
+50,IND_050.jpg,reg_50_crop,medicine,2x_contrast,Azithromycin,Azithromycin,0.95,VISUAL_CONSENSUS
+51,IND_051.jpg,reg_51_crop,medicine,2x_contrast,Meropenem,Meropenem,0.95,VISUAL_CONSENSUS
+52,IND_052.jpg,reg_52_crop,medicine,2x_contrast,Not confidently identified,Not confidently identified,0.95,VISUAL_CONSENSUS

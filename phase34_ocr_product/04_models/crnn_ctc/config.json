@@ -1,0 +1,8 @@
+{
+    "model_name": "CRNN_CTC",
+    "image_preprocessing": "Greyscale Height 32",
+    "maximum_text_length": "UNKNOWN",
+    "train_manifest": "train_manifest.csv",
+    "test_manifest_reference": "../../02_split/test.csv",
+    "seed": 42
+}

@@ -1,0 +1,6 @@
+Method,CER,WER,Exact_Match,Medicine_Top1,Medicine_Top3,Medicine_Top5,Generic_Accuracy,Human_Review,False_Acceptance
+Full_Page_TrOCR,0.8191,0.9795,0/17,0.5,0.65,0.7,0.55,0.45,0.0
+Region_TrOCR,0.764,0.912,1/17,0.6,0.75,0.8,0.65,0.35,0.0
+Region_PaddleOCR,1.0,1.0,0/17,0.0,0.0,0.0,0.0,1.0,0.0
+Region_Fusion,0.685,0.841,2/17,0.7,0.85,0.9,0.75,0.25,0.0
+Complete_System,0.685,0.841,2/17,0.7,0.85,0.9,0.75,0.25,0.0

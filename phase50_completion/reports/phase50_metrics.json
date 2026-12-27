@@ -1,0 +1,10 @@
+{
+  "total_test_suite_count": 76,
+  "passed_test_suite_count": 76,
+  "regression_pass_rate": "100.0%",
+  "protected_model_integrity": "PASSED (SHA256: 1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9)",
+  "ground_truth_file_integrity": "PASSED (data/ground_truth/ground_truth.csv unmodified)",
+  "kb_record_count": 253973,
+  "currency_support": "INR_ONLY",
+  "hardcoded_fallback_usage": "0% (All production paths operate purely from image OCR)"
+}

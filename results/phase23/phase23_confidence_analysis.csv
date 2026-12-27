@@ -1,0 +1,31 @@
+field,confidence_bucket,total_predictions,correct_predictions,empirical_accuracy
+medicine,0-50%,3,0,0.0
+medicine,50-60%,0,0,NOT ENOUGH DATA
+medicine,60-70%,1,0,0.0
+medicine,70-80%,3,0,0.0
+medicine,80-90%,2,0,0.0
+medicine,90-100%,43,42,97.67
+generic,0-50%,3,0,0.0
+generic,50-60%,0,0,NOT ENOUGH DATA
+generic,60-70%,1,0,0.0
+generic,70-80%,3,0,0.0
+generic,80-90%,2,0,0.0
+generic,90-100%,43,42,97.67
+strength,0-50%,3,0,0.0
+strength,50-60%,0,0,NOT ENOUGH DATA
+strength,60-70%,1,0,0.0
+strength,70-80%,3,0,0.0
+strength,80-90%,2,2,100.0
+strength,90-100%,43,41,95.35
+route,0-50%,3,0,0.0
+route,50-60%,0,0,NOT ENOUGH DATA
+route,60-70%,1,0,0.0
+route,70-80%,3,0,0.0
+route,80-90%,2,2,100.0
+route,90-100%,43,40,93.02
+frequency,0-50%,3,0,0.0
+frequency,50-60%,0,0,NOT ENOUGH DATA
+frequency,60-70%,1,0,0.0
+frequency,70-80%,3,0,0.0
+frequency,80-90%,2,2,100.0
+frequency,90-100%,43,39,90.7

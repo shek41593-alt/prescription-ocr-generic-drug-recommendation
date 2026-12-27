@@ -1,0 +1,30 @@
+{
+  "dataset_evaluated": {
+    "ground_truth_file": "data/ground_truth/ground_truth.csv",
+    "total_lines": 52,
+    "medication_lines": 47,
+    "locked_test_pages": 467,
+    "manifest_file": "phase44a_training_package/manifests/test_manifest_locked.csv"
+  },
+  "ocr_metrics": {
+    "phase51_cer_pct": 4.23,
+    "phase53_cer_pct": 14.97,
+    "phase51_wer_pct": 4.23,
+    "phase53_wer_pct": 14.97,
+    "exact_accuracy_p51_pct": 90.4,
+    "exact_accuracy_p53_pct": 9.6,
+    "handwritten_cer_pct": 9.43,
+    "printed_cer_pct": 23.16
+  },
+  "retrieval_metrics": {
+    "database_only_top1_pct": 0.0,
+    "ocr_to_medicine_top1_pct": 25.5,
+    "total_queries_evaluated": 47
+  },
+  "safety_metrics": {
+    "incorrect_autonomous_acceptances": 0,
+    "false_medicine_acceptance_rate_pct": 0.0,
+    "human_review_trigger_count": 2,
+    "human_review_trigger_rate_pct": 3.8
+  }
+}

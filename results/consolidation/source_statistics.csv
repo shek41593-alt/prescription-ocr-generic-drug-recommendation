@@ -1,0 +1,2 @@
+source_dataset,discovered_images,valid_images,invalid_images,labeled_samples,unlabeled_samples,word_transcriptions,line_transcriptions,document_transcriptions,structured_labels,medicine_list_labels,unknown_labels,verified_writers,unknown_writers,verified_documents,unknown_documents,data_role,license_status,provenance_status
+recognition_corpus,2463,2463,0,2463,0,2463,0,0,0,0,0,0,2463,0,2463,MEDICAL_TRAINING,REVIEW_REQUIRED,REVIEW_REQUIRED

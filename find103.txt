@@ -1,0 +1,56 @@
+
+--- E:\Trocr\data\processed\consolidated\consolidated_manifest.csv ---
+Records: 2592
+Target Row Data:
+  sample_id: REC_0000
+  source_dataset: handwritten_medicine
+  source_sample_id: REC_0000
+  image_path: E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-1.png
+  raw_transcription: Hydroxizine-1
+  normalized_transcription: Hydroxizine-1
+  label_type: WORD_TRANSCRIPTION
+  data_role: MEDICAL_TRAINING
+  country_domain: UNKNOWN
+  writer_id: UNKNOWN
+  document_id: UNKNOWN
+  split: UNASSIGNED
+  original_split: TRAIN
+  license_status: REVIEW_REQUIRED
+  provenance_status: REVIEW_REQUIRED
+  quality_status: VALID
+
+--- E:\Trocr\data\processed\consolidated\image_inventory.csv ---
+Records: 2592
+Target Row Data:
+  sample_id: REC_0000
+  source_dataset: handwritten_medicine
+  image_path: E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-1.png
+  width: 256
+  height: 256
+  format: PNG
+  mode: RGBA
+  readable: True
+
+--- E:\Trocr\data\processed\recognition\recognition_manifest.csv ---
+Records: 2463
+Target Row Data:
+  sample_id: REC_0000
+  source_dataset: handwritten_medicine
+  original_filename: Hydroxizine-1.png
+  image_path: E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-1.png
+  raw_transcription: Hydroxizine-1
+  normalized_transcription: Hydroxizine-1
+  writer_id: 
+  document_id: 
+  split: TRAIN
+  quality_status: VALID
+
+--- E:\Trocr\data\processed\trocr\combined_train.csv ---
+Records: 2038
+Target Row Data:
+  sample_id: REC_0000
+  image_path: E:/Trocr/data/processed/recognition/images/HM_Hydroxizine-1.png
+  text: 
+  source: 
+  domain: 
+  split: TRAIN

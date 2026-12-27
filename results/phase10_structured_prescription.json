@@ -1,0 +1,2957 @@
+[
+    {
+        "image": "prescription_01.jpg",
+        "prescription_items": [
+            {
+                "region_id": 2,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 2,
+                "associated_regions": [],
+                "raw_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "clean_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 3,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 3,
+                "associated_regions": [],
+                "raw_ocr": "tab uriguard from Derivatives",
+                "clean_ocr": "tab uriguard from Derivatives",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 4,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.931,
+                "medicine_status": "MATCHED",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 4,
+                "associated_regions": [],
+                "raw_ocr": "Neo mycin",
+                "clean_ocr": "Neo mycin",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 5,
+                "medicine": "Ciprofloxacin",
+                "medicine_confidence": 0.3522,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 5,
+                "associated_regions": [],
+                "raw_ocr": "co op atcomad Uadald",
+                "clean_ocr": "co op atcomad Uadald",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Ciprofloxacin",
+                    "manufacturer": "Not available",
+                    "composition": "Ciprofloxacin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "ciprofloxacin",
+                        "cipro",
+                        "ciplox"
+                    ]
+                }
+            },
+            {
+                "region_id": 6,
+                "medicine": "Montelukast",
+                "medicine_confidence": 0.4343,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 6,
+                "associated_regions": [],
+                "raw_ocr": "tab teriguard",
+                "clean_ocr": "tab teriguard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Montelukast",
+                    "manufacturer": "Not available",
+                    "composition": "Montelukast",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "montelukast",
+                        "telekast",
+                        "montair"
+                    ]
+                }
+            },
+            {
+                "region_id": 7,
+                "medicine": "Levocetirizine",
+                "medicine_confidence": 0.3336,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 7,
+                "associated_regions": [],
+                "raw_ocr": "Griseoceo nard di-5",
+                "clean_ocr": "Griseoceo nard di-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Levocetirizine",
+                    "manufacturer": "Not available",
+                    "composition": "Levocetirizine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "levocet",
+                        "levocetirizine"
+                    ]
+                }
+            },
+            {
+                "region_id": 8,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.3536,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 8,
+                "associated_regions": [],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            },
+            {
+                "region_id": 9,
+                "medicine": "Cetirizine",
+                "medicine_confidence": 0.5082,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": 200,
+                    "unit": "mg",
+                    "text": "200mg"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 9,
+                "associated_regions": [
+                    10
+                ],
+                "raw_ocr": "tab uriguardine",
+                "clean_ocr": "tab uriguardine",
+                "strength_status": "DETECTED",
+                "strength_source": "200mg",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Cetirizine",
+                    "manufacturer": "Not available",
+                    "composition": "Cetirizine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "cetirizine"
+                    ]
+                }
+            },
+            {
+                "region_id": 12,
+                "medicine": "Pantoprazole",
+                "medicine_confidence": 0.5167,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 12,
+                "associated_regions": [],
+                "raw_ocr": "tab atconate",
+                "clean_ocr": "tab atconate",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Pantoprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Pantoprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "panto",
+                        "pantoprazole",
+                        "pantocid"
+                    ]
+                }
+            }
+        ],
+        "context_regions": [
+            {
+                "region_id": 1,
+                "raw_ocr": "Dr. Methyl–",
+                "clean_ocr": "Dr. Methyl–",
+                "classification": "NON_MEDICINE"
+            },
+            {
+                "region_id": 11,
+                "raw_ocr": "Sunday holiday",
+                "clean_ocr": "Sunday holiday",
+                "classification": "NON_MEDICINE"
+            }
+        ]
+    },
+    {
+        "image": "prescription_02.jpg",
+        "prescription_items": [
+            {
+                "region_id": 1,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 1,
+                "associated_regions": [],
+                "raw_ocr": "Swarthi Health consultants",
+                "clean_ocr": "Swarthi Health consultants",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 2,
+                "medicine": "Ibuprofen",
+                "medicine_confidence": 0.3109,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 2,
+                "associated_regions": [],
+                "raw_ocr": "tab urigu",
+                "clean_ocr": "tab urigu",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Ibuprofen",
+                    "manufacturer": "Not available",
+                    "composition": "Ibuprofen",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "ibuprofen",
+                        "brufen"
+                    ]
+                }
+            },
+            {
+                "region_id": 4,
+                "medicine": "Montelukast",
+                "medicine_confidence": 0.3823,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 4,
+                "associated_regions": [],
+                "raw_ocr": "Mr. Seltium 70",
+                "clean_ocr": "Mr. Seltium 70",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Montelukast",
+                    "manufacturer": "Not available",
+                    "composition": "Montelukast",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "montelukast",
+                        "telekast",
+                        "montair"
+                    ]
+                }
+            },
+            {
+                "region_id": 5,
+                "medicine": "Metformin",
+                "medicine_confidence": 0.2014,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 5,
+                "associated_regions": [],
+                "raw_ocr": "27f12f23",
+                "clean_ocr": "27f12f23",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Metformin",
+                    "manufacturer": "Not available",
+                    "composition": "Metformin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "metformin",
+                        "glycomet"
+                    ]
+                }
+            },
+            {
+                "region_id": 6,
+                "medicine": "Diclofenac",
+                "medicine_confidence": 0.4037,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 6,
+                "associated_regions": [],
+                "raw_ocr": "tab distal",
+                "clean_ocr": "tab distal",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Diclofenac",
+                    "manufacturer": "Not available",
+                    "composition": "Diclofenac",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "diclofenac",
+                        "voveran"
+                    ]
+                }
+            },
+            {
+                "region_id": 7,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 7,
+                "associated_regions": [],
+                "raw_ocr": "tab propanone Dihydrocodeine",
+                "clean_ocr": "tab propanone Dihydrocodeine",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 8,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.6043,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 8,
+                "associated_regions": [],
+                "raw_ocr": "Mkambrazo",
+                "clean_ocr": "Mkambrazo",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            },
+            {
+                "region_id": 9,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.3405,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 9,
+                "associated_regions": [],
+                "raw_ocr": "labort 20",
+                "clean_ocr": "labort 20",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            },
+            {
+                "region_id": 10,
+                "medicine": "Paracetamol",
+                "medicine_confidence": 0.4891,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 10,
+                "associated_regions": [],
+                "raw_ocr": "tab narcosyl D",
+                "clean_ocr": "tab narcosyl D",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Paracetamol",
+                    "manufacturer": "Not available",
+                    "composition": "Paracetamol",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "paracetmol",
+                        "paracetamol"
+                    ]
+                }
+            },
+            {
+                "region_id": 12,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.3536,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 12,
+                "associated_regions": [],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            }
+        ],
+        "context_regions": [
+            {
+                "region_id": 3,
+                "raw_ocr": "Consulate physician",
+                "clean_ocr": "Consulate physician",
+                "classification": "NON_MEDICINE"
+            },
+            {
+                "region_id": 11,
+                "raw_ocr": "Forapointment distalgesic",
+                "clean_ocr": "Forapointment distalgesic",
+                "classification": "NON_MEDICINE"
+            }
+        ]
+    },
+    {
+        "image": "prescription_03.jpg",
+        "prescription_items": [
+            {
+                "region_id": 2,
+                "medicine": "Pantoprazole",
+                "medicine_confidence": 0.5167,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 2,
+                "associated_regions": [],
+                "raw_ocr": "tab atconate",
+                "clean_ocr": "tab atconate",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Pantoprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Pantoprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "panto",
+                        "pantoprazole",
+                        "pantocid"
+                    ]
+                }
+            },
+            {
+                "region_id": 4,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.6333,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 4,
+                "associated_regions": [],
+                "raw_ocr": "iso mycin-5",
+                "clean_ocr": "iso mycin-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 5,
+                "medicine": "Pantoprazole",
+                "medicine_confidence": 0.5048,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 5,
+                "associated_regions": [],
+                "raw_ocr": "tab atconatef",
+                "clean_ocr": "tab atconatef",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Pantoprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Pantoprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "panto",
+                        "pantoprazole",
+                        "pantocid"
+                    ]
+                }
+            },
+            {
+                "region_id": 6,
+                "medicine": "Metformin",
+                "medicine_confidence": 0.5153,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 6,
+                "associated_regions": [],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Metformin",
+                    "manufacturer": "Not available",
+                    "composition": "Metformin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "metformin",
+                        "glycomet"
+                    ]
+                }
+            },
+            {
+                "region_id": 7,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.3536,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 7,
+                "associated_regions": [],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            },
+            {
+                "region_id": 8,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 8,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanadihav Pediatric",
+                "clean_ocr": "Dipipanadihav Pediatric",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 9,
+                "medicine": "Metformin",
+                "medicine_confidence": 0.5153,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 9,
+                "associated_regions": [],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Metformin",
+                    "manufacturer": "Not available",
+                    "composition": "Metformin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "metformin",
+                        "glycomet"
+                    ]
+                }
+            },
+            {
+                "region_id": 10,
+                "medicine": "Diclofenac",
+                "medicine_confidence": 0.4703,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 10,
+                "associated_regions": [],
+                "raw_ocr": "minicope",
+                "clean_ocr": "minicope",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Diclofenac",
+                    "manufacturer": "Not available",
+                    "composition": "Diclofenac",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "diclofenac",
+                        "voveran"
+                    ]
+                }
+            },
+            {
+                "region_id": 11,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.3365,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 11,
+                "associated_regions": [],
+                "raw_ocr": "tab redid",
+                "clean_ocr": "tab redid",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 12,
+                "medicine": "Ondem",
+                "medicine_confidence": 0.4828,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 12,
+                "associated_regions": [],
+                "raw_ocr": "nard",
+                "clean_ocr": "nard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Ondansetron",
+                    "manufacturer": "Not available",
+                    "composition": "Ondansetron",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "ondem",
+                        "ondansetron"
+                    ]
+                }
+            }
+        ],
+        "context_regions": [
+            {
+                "region_id": 1,
+                "raw_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYA\nCL",
+                "clean_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL CLINICAL NOTESANDADVICE YENICAL NOTES AND ADVICE CLINVESTIGATIONS CLINEPOYA CL",
+                "classification": "NON_MEDICINE"
+            },
+            {
+                "region_id": 3,
+                "raw_ocr": "Hb13485",
+                "clean_ocr": "Hb13485",
+                "classification": "NON_MEDICINE"
+            }
+        ]
+    },
+    {
+        "image": "prescription_04.jpg",
+        "prescription_items": [
+            {
+                "region_id": 2,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.4763,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 2,
+                "associated_regions": [],
+                "raw_ocr": "tab nims dioxide",
+                "clean_ocr": "tab nims dioxide",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 4,
+                "medicine": "Omeprazole",
+                "medicine_confidence": 0.3709,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 4,
+                "associated_regions": [],
+                "raw_ocr": "sozczczod",
+                "clean_ocr": "sozczczod",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Omeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Omeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "omeprazole",
+                        "omez"
+                    ]
+                }
+            },
+            {
+                "region_id": 5,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.61,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 5,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 6,
+                "medicine": "Rabeprazole",
+                "medicine_confidence": 0.3536,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 6,
+                "associated_regions": [],
+                "raw_ocr": "tab uriguard",
+                "clean_ocr": "tab uriguard",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Rabeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Rabeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "rabeprazole",
+                        "rabicip"
+                    ]
+                }
+            },
+            {
+                "region_id": 7,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.61,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 7,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 8,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 8,
+                "associated_regions": [],
+                "raw_ocr": "Dmithin Madhav Pediatric",
+                "clean_ocr": "Dmithin Madhav Pediatric",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 9,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.8396,
+                "medicine_status": "MATCHED_WITH_REVIEW",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 9,
+                "associated_regions": [],
+                "raw_ocr": "Neo mycin-3",
+                "clean_ocr": "Neo mycin-3",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 10,
+                "medicine": "nan",
+                "medicine_confidence": 0.0,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 10,
+                "associated_regions": [],
+                "raw_ocr": "Icycliclasto and it’s Derivatives",
+                "clean_ocr": "Icycliclasto and it’s Derivatives",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 0,
+                "dataset_sources": "[]",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {}
+            },
+            {
+                "region_id": 11,
+                "medicine": "Omeprazole",
+                "medicine_confidence": 0.4272,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 11,
+                "associated_regions": [],
+                "raw_ocr": "nimsurgical",
+                "clean_ocr": "nimsurgical",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Omeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Omeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "omeprazole",
+                        "omez"
+                    ]
+                }
+            }
+        ],
+        "context_regions": [
+            {
+                "region_id": 1,
+                "raw_ocr": "Outpatient Datasheet",
+                "clean_ocr": "Outpatient Datasheet",
+                "classification": "NON_MEDICINE"
+            },
+            {
+                "region_id": 3,
+                "raw_ocr": "HB1296",
+                "clean_ocr": "HB1296",
+                "classification": "NON_MEDICINE"
+            }
+        ]
+    },
+    {
+        "image": "prescription_05.jpg",
+        "prescription_items": [
+            {
+                "region_id": 1,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.61,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 1,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 2,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.61,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 2,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 4,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.8396,
+                "medicine_status": "MATCHED_WITH_REVIEW",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 4,
+                "associated_regions": [],
+                "raw_ocr": "Neo mycin-5",
+                "clean_ocr": "Neo mycin-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 5,
+                "medicine": "Neomycin",
+                "medicine_confidence": 0.8396,
+                "medicine_status": "MATCHED_WITH_REVIEW",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 5,
+                "associated_regions": [],
+                "raw_ocr": "Neo mycin-5",
+                "clean_ocr": "Neo mycin-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Neomycin",
+                    "manufacturer": "Not available",
+                    "composition": "Neomycin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "neomycin",
+                        "neo mycin",
+                        "neomycn"
+                    ]
+                }
+            },
+            {
+                "region_id": 6,
+                "medicine": "Amlodipine",
+                "medicine_confidence": 0.61,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 6,
+                "associated_regions": [],
+                "raw_ocr": "Dipipanone",
+                "clean_ocr": "Dipipanone",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Amlodipine",
+                    "manufacturer": "Not available",
+                    "composition": "Amlodipine",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "amlodipine",
+                        "amlo",
+                        "amlong"
+                    ]
+                }
+            },
+            {
+                "region_id": 7,
+                "medicine": "Paracetamol",
+                "medicine_confidence": 0.5114,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 7,
+                "associated_regions": [],
+                "raw_ocr": "Carbutamide",
+                "clean_ocr": "Carbutamide",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Paracetamol",
+                    "manufacturer": "Not available",
+                    "composition": "Paracetamol",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "paracetmol",
+                        "paracetamol"
+                    ]
+                }
+            },
+            {
+                "region_id": 8,
+                "medicine": "Metformin",
+                "medicine_confidence": 0.5153,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 8,
+                "associated_regions": [],
+                "raw_ocr": "tab atcomid",
+                "clean_ocr": "tab atcomid",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Metformin",
+                    "manufacturer": "Not available",
+                    "composition": "Metformin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "metformin",
+                        "glycomet"
+                    ]
+                }
+            },
+            {
+                "region_id": 9,
+                "medicine": "Ciprofloxacin",
+                "medicine_confidence": 0.4463,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "BD",
+                    "normalized": "twice_daily"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 9,
+                "associated_regions": [
+                    10
+                ],
+                "raw_ocr": "countryloxone-5",
+                "clean_ocr": "countryloxone-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "DETECTED",
+                "frequency_source": "BD",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Ciprofloxacin",
+                    "manufacturer": "Not available",
+                    "composition": "Ciprofloxacin",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "ciprofloxacin",
+                        "cipro",
+                        "ciplox"
+                    ]
+                }
+            },
+            {
+                "region_id": 11,
+                "medicine": "Doxycycline",
+                "medicine_confidence": 0.523,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 11,
+                "associated_regions": [],
+                "raw_ocr": "Oxityl prodine-5",
+                "clean_ocr": "Oxityl prodine-5",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Doxycycline",
+                    "manufacturer": "Not available",
+                    "composition": "Doxycycline",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "doxycycline",
+                        "doxy"
+                    ]
+                }
+            },
+            {
+                "region_id": 12,
+                "medicine": "Omeprazole",
+                "medicine_confidence": 0.4604,
+                "medicine_status": "NO_CONFIDENT_MATCH",
+                "strength": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "dosage": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "frequency": {
+                    "raw": "Not detected",
+                    "normalized": "Not detected"
+                },
+                "duration": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "quantity": {
+                    "value": null,
+                    "unit": null,
+                    "text": "Not detected"
+                },
+                "source_region": 12,
+                "associated_regions": [],
+                "raw_ocr": "Orljnice(2",
+                "clean_ocr": "Orljnice(2",
+                "strength_status": "NOT_DETECTED",
+                "strength_source": "",
+                "dose_status": "NOT_DETECTED",
+                "dose_source": "",
+                "frequency_status": "NOT_DETECTED",
+                "frequency_source": "",
+                "duration_status": "NOT_DETECTED",
+                "duration_source": "",
+                "quantity_status": "NOT_DETECTED",
+                "quantity_source": "",
+                "dataset_agreement_count": 1,
+                "dataset_sources": "['LOCAL_LEXICON']",
+                "matched_name_type": "UNKNOWN",
+                "composition_evidence": "Not available",
+                "enrichment": {
+                    "generic_name": "Omeprazole",
+                    "manufacturer": "Not available",
+                    "composition": "Omeprazole",
+                    "medicine_type": "Not available",
+                    "therapeutic_class": "Not available",
+                    "action_class": "Not available",
+                    "prescription_required": "Not available",
+                    "aliases": [
+                        "omeprazole",
+                        "omez"
+                    ]
+                }
+            }
+        ],
+        "context_regions": [
+            {
+                "region_id": 3,
+                "raw_ocr": "Outpatient Datasheet",
+                "clean_ocr": "Outpatient Datasheet",
+                "classification": "NON_MEDICINE"
+            }
+        ]
+    }
+]

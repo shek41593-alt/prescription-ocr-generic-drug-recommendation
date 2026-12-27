@@ -1,0 +1,16 @@
+- CRAFT integration status: IMPLEMENTED_BUT_BLOCKED_FOR_TRAINING
+- TrOCR integration status: BLOCKED_GPU_UNAVAILABLE
+- GPU status: UNAVAILABLE
+- Experiment A status: BLOCKED
+- Experiment B status: BLOCKED
+- baseline status: BLOCKED
+- test set size: 10
+- actual measured medicine accuracy: N/A
+- actual measured full-line accuracy: N/A
+- false medicine identification rate: N/A
+- whether CRAFT + TrOCR improved over baseline: N/A
+- major failure reason: GPU_UNAVAILABLE
+- exact report path: E:\Trocr\phase42_craft_trocr\09_reports\phase42_report.txt
+- exact status path: E:\Trocr\phase42_craft_trocr\10_status\PHASE42_STATUS.txt
+- confirmation that protected Phase 36/40/41 data was unchanged: Confirmed
+- confirmation that E:\Trocr\best was not overwritten: Confirmed

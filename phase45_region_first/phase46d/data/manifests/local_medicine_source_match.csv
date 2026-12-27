@@ -1,0 +1,31 @@
+medicine_id,brand_name,generic_name,explicit_strength_found,explicit_dosage_form_found,explicit_price_found,evidence_source,status
+med_e_00001,Neomycin,Neomycin,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00002,Meropenem,Meropenem,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00003,Vitapain K,Phytonadione (Vitamin K),False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00004,PAN,Pantoprazole,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00005,Emeset,Ondansetron,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00006,Buscopan,Hyoscine butylbromide,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00007,Normal Saline,Sodium Chloride 0.9%,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00008,Ringer Lactate,Ringer Lactate,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00009,Dilnip,Cilnidipine,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00010,Dytor,Torsemide,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00011,Aldactone,Spironolactone,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00012,Moxon,Moxonidine,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00013,Acidose,Sodium Bicarbonate,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00014,Ondem,Ondansetron,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00015,Paracetamol,Paracetamol,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00016,Amoxicillin,Amoxicillin,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00017,Azithromycin,Azithromycin,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00018,Cetirizine,Cetirizine,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00019,Levocetirizine,Levocetirizine,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00020,Pantoprazole,Pantoprazole,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00021,Omeprazole,Omeprazole,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00022,Metformin,Metformin,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00023,Ibuprofen,Ibuprofen,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00024,Diclofenac,Diclofenac,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00025,Amlodipine,Amlodipine,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00026,Ciprofloxacin,Ciprofloxacin,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00027,Doxycycline,Doxycycline,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00028,Montelukast,Montelukast,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00029,Domperidone,Domperidone,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE
+med_e_00030,Rabeprazole,Rabeprazole,False,False,False,data/medicine_lexicon.json,NO_LOCAL_EXPLICIT_EVIDENCE

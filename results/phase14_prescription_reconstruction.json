@@ -1,0 +1,2201 @@
+{
+  "failure_test_cases": [
+    {
+      "original_ocr": "tab dioxip 10mg 150mg",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.4037,
+      "strength": "10mg",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (40%)",
+      "candidates": [
+        {
+          "name": "Diclofenac",
+          "score": 0.4037
+        },
+        {
+          "name": "Amlodipine",
+          "score": 0.3912
+        },
+        {
+          "name": "Novobiocin",
+          "score": 0.3912
+        }
+      ]
+    },
+    {
+      "original_ocr": "tab diox and sorbide",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.4838,
+      "strength": "Not detected",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (48%)",
+      "candidates": [
+        {
+          "name": "Domperidone",
+          "score": 0.4838
+        },
+        {
+          "name": "Doxycycline",
+          "score": 0.431
+        },
+        {
+          "name": "Ciprofloxacin",
+          "score": 0.3971
+        }
+      ]
+    },
+    {
+      "original_ocr": "tab movel az",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.5178,
+      "strength": "Not detected",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (51%)",
+      "candidates": [
+        {
+          "name": "Montelukast",
+          "score": 0.5178
+        },
+        {
+          "name": "Omeprazole",
+          "score": 0.4716
+        },
+        {
+          "name": "Amlodipine",
+          "score": 0.3787
+        }
+      ]
+    },
+    {
+      "original_ocr": "Alarmid 20-4",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.3893,
+      "strength": "Not detected",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (38%)",
+      "candidates": [
+        {
+          "name": "Paracetamol",
+          "score": 0.3893
+        },
+        {
+          "name": "Domperidone",
+          "score": 0.3643
+        },
+        {
+          "name": "Azithromycin",
+          "score": 0.3623
+        }
+      ]
+    },
+    {
+      "original_ocr": "IVC. as per Doxycycline",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.3613,
+      "strength": "Not detected",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (36%)",
+      "candidates": [
+        {
+          "name": "Cyclopenthiazide",
+          "score": 0.3613
+        }
+      ]
+    },
+    {
+      "original_ocr": "Neo mycin-1",
+      "medicine": "Neomycin",
+      "status": "MATCHED_WITH_REVIEW",
+      "confidence": 0.8396,
+      "strength": "Not detected",
+      "frequency": "Not detected",
+      "reason": "Moderate confidence match (83%), review suggested",
+      "candidates": [
+        {
+          "name": "Neomycin",
+          "score": 0.8396
+        },
+        {
+          "name": "Metformin",
+          "score": 0.5145
+        },
+        {
+          "name": "Novobiocin",
+          "score": 0.5038
+        }
+      ]
+    },
+    {
+      "original_ocr": "Tab Acidox 500mg 100mg",
+      "medicine": "Not confidently identified",
+      "status": "NO_CONFIDENT_MATCH",
+      "confidence": 0.3179,
+      "strength": "500mg",
+      "frequency": "Not detected",
+      "reason": "Low-confidence database match (31%)",
+      "candidates": [
+        {
+          "name": "Neomycin",
+          "score": 0.3179
+        },
+        {
+          "name": "Ibuprofen",
+          "score": 0.3058
+        },
+        {
+          "name": "Cetirizine",
+          "score": 0.2975
+        }
+      ]
+    }
+  ],
+  "image_prescriptions": [
+    {
+      "source_image": "E:\\Trocr\\test_images\\prescription_01.jpg",
+      "region_count": 20,
+      "processed_count": 12,
+      "medications": [
+        {
+          "region_id": 2,
+          "box": [
+            367,
+            26,
+            233,
+            28
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5114,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Carbutamide",
+          "clean_ocr": "Carbutamide",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Paracetamol",
+              "score": 0.5114
+            },
+            {
+              "name": "Rabeprazole",
+              "score": 0.4341
+            },
+            {
+              "name": "Cetirizine",
+              "score": 0.4272
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 3,
+          "box": [
+            93,
+            52,
+            782,
+            38
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+          "clean_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 4,
+          "box": [
+            322,
+            84,
+            324,
+            28
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab uriguard from Derivatives",
+          "clean_ocr": "tab uriguard from Derivatives",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 5,
+          "box": [
+            11,
+            124,
+            942,
+            67
+          ],
+          "medicine": "Neomycin",
+          "confidence": 0.931,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "MATCHED",
+          "original_ocr": "Neo mycin",
+          "clean_ocr": "Neo mycin",
+          "reason": "High confidence database match (93%)",
+          "possible_candidates": [
+            {
+              "name": "Neomycin",
+              "score": 0.931
+            },
+            {
+              "name": "Metformin",
+              "score": 0.548
+            },
+            {
+              "name": "Novobiocin",
+              "score": 0.5382
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 6,
+          "box": [
+            82,
+            216,
+            834,
+            71
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4617,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atwood Ucalid",
+          "clean_ocr": "tab atwood Ucalid",
+          "reason": "Low-confidence match (46% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Pantoprazole",
+              "score": 0.4617
+            },
+            {
+              "name": "Amoxicillin",
+              "score": 0.4597
+            },
+            {
+              "name": "Azithromycin",
+              "score": 0.4533
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 11,
+          "box": [
+            132,
+            652,
+            254,
+            55
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3336,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Griseoceo nard di-5",
+          "clean_ocr": "Griseoceo nard di-5",
+          "reason": "Low-confidence match (33% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Levocetirizine",
+              "score": 0.3336
+            },
+            {
+              "name": "Ciprofloxacin",
+              "score": 0.249
+            },
+            {
+              "name": "Azithromycin",
+              "score": 0.2485
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 14,
+          "box": [
+            110,
+            894,
+            808,
+            72
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3536,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab uriguard",
+          "clean_ocr": "tab uriguard",
+          "reason": "Low-confidence match (35% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Rabeprazole",
+              "score": 0.3536
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.3411
+            },
+            {
+              "name": "Ibuprofen",
+              "score": 0.3014
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 15,
+          "box": [
+            152,
+            948,
+            764,
+            56
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5082,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab uriguardine",
+          "clean_ocr": "tab uriguardine",
+          "reason": "Low-confidence match (50% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cetirizine",
+              "score": 0.5082
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.4864
+            },
+            {
+              "name": "Rabeprazole",
+              "score": 0.4216
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 18,
+          "box": [
+            170,
+            1076,
+            774,
+            46
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.2834,
+          "strength": "200mg",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+          "clean_ocr": "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+          "reason": "Low-confidence match (28% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cyclopenthiazide",
+              "score": 0.2834
+            }
+          ],
+          "dataset_sources": "['DRUG_BANK_MOCK']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 20,
+          "box": [
+            193,
+            1143,
+            577,
+            58
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5167,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atconate",
+          "clean_ocr": "tab atconate",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Pantoprazole",
+              "score": 0.5167
+            },
+            {
+              "name": "Amlodipine",
+              "score": 0.4828
+            },
+            {
+              "name": "Diclofenac",
+              "score": 0.4703
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        }
+      ],
+      "other_medical_orders": [],
+      "context_regions": [
+        {
+          "region_id": 1,
+          "box": [
+            209,
+            0,
+            547,
+            37
+          ],
+          "original_ocr": "Dr. Itichandra and It\u2019s Derivative"
+        },
+        {
+          "region_id": 19,
+          "box": [
+            389,
+            1122,
+            198,
+            28
+          ],
+          "original_ocr": "Sunday holiday"
+        }
+      ],
+      "raw_ocr": [
+        "Dr. Itichandra and It\u2019s Derivative",
+        "Carbutamide",
+        "Flora Xosco Building Berivatives and Its Derivatives-5",
+        "tab uriguard from Derivatives",
+        "Neo mycin",
+        "tab atwood Ucalid",
+        "Griseoceo nard di-5",
+        "tab uriguard",
+        "tab uriguardine",
+        "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+        "Sunday holiday",
+        "tab atconate"
+      ],
+      "warnings_present": true,
+      "ai_status": "Unavailable",
+      "processing_time": 180.21
+    },
+    {
+      "source_image": "E:\\Trocr\\test_images\\prescription_02.jpg",
+      "region_count": 16,
+      "processed_count": 12,
+      "medications": [
+        {
+          "region_id": 1,
+          "box": [
+            70,
+            0,
+            755,
+            64
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Swasthi Health Consultants",
+          "clean_ocr": "Swasthi Health Consultants",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 2,
+          "box": [
+            199,
+            48,
+            523,
+            52
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "At Road Kasaragod Methyloxide",
+          "clean_ocr": "At Road Kasaragod Methyloxide",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 3,
+          "box": [
+            456,
+            116,
+            384,
+            79
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3109,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab urigu",
+          "clean_ocr": "tab urigu",
+          "reason": "Low-confidence match (31% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Ibuprofen",
+              "score": 0.3109
+            },
+            {
+              "name": "Metformin",
+              "score": 0.2984
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.1933
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 4,
+          "box": [
+            454,
+            179,
+            269,
+            44
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4401,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Consulate physician",
+          "clean_ocr": "Consulate physician",
+          "reason": "Low-confidence match (44% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cyclopenthiazide",
+              "score": 0.4401
+            },
+            {
+              "name": "Levocetirizine",
+              "score": 0.259
+            }
+          ],
+          "dataset_sources": "['DRUG_BANK_MOCK']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 5,
+          "box": [
+            237,
+            230,
+            519,
+            80
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3823,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Mr. Seltium 70",
+          "clean_ocr": "Mr. Seltium 70",
+          "reason": "Low-confidence match (38% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Montelukast",
+              "score": 0.3823
+            },
+            {
+              "name": "Metformin",
+              "score": 0.3456
+            },
+            {
+              "name": "Omeprazole",
+              "score": 0.3369
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 8,
+          "box": [
+            31,
+            653,
+            590,
+            95
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4362,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab provas dihyd",
+          "clean_ocr": "tab provas dihyd",
+          "reason": "Low-confidence match (43% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Ciprofloxacin",
+              "score": 0.4362
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.3544
+            },
+            {
+              "name": "Novobiocin",
+              "score": 0.3408
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 9,
+          "box": [
+            176,
+            765,
+            591,
+            74
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.6043,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Mkambrazo",
+          "clean_ocr": "Mkambrazo",
+          "reason": "Low-confidence match (60% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Rabeprazole",
+              "score": 0.6043
+            },
+            {
+              "name": "Omeprazole",
+              "score": 0.5499
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.4923
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 10,
+          "box": [
+            153,
+            846,
+            289,
+            52
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3405,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "labort 20",
+          "clean_ocr": "labort 20",
+          "reason": "Low-confidence match (34% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Rabeprazole",
+              "score": 0.3405
+            },
+            {
+              "name": "Montelukast",
+              "score": 0.328
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.3192
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 12,
+          "box": [
+            278,
+            1016,
+            271,
+            47
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4891,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Narcodol-5",
+          "clean_ocr": "Narcodol-5",
+          "reason": "Low-confidence match (48% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Paracetamol",
+              "score": 0.4891
+            },
+            {
+              "name": "Rabeprazole",
+              "score": 0.4002
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.379
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 14,
+          "box": [
+            213,
+            1130,
+            524,
+            67
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Forapointment distalgesic",
+          "clean_ocr": "Forapointment distalgesic",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 15,
+          "box": [
+            157,
+            1191,
+            559,
+            45
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5325,
+          "strength": "950mg",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Trings 950mg 100mg 30mg 500mg 500mg",
+          "clean_ocr": "Trings 950mg 100mg 30mg 500mg 500mg",
+          "reason": "Low-confidence match (53% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Metformin",
+              "score": 0.5325
+            },
+            {
+              "name": "Cetirizine",
+              "score": 0.51
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.3304
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        }
+      ],
+      "other_medical_orders": [],
+      "context_regions": [
+        {
+          "region_id": 16,
+          "box": [
+            210,
+            1224,
+            451,
+            48
+          ],
+          "original_ocr": "Thursday Heroon Sunday Holiday"
+        }
+      ],
+      "raw_ocr": [
+        "Swasthi Health Consultants",
+        "At Road Kasaragod Methyloxide",
+        "tab urigu",
+        "Consulate physician",
+        "Mr. Seltium 70",
+        "tab provas dihyd",
+        "Mkambrazo",
+        "labort 20",
+        "Narcodol-5",
+        "Forapointment distalgesic",
+        "Trings 950mg 100mg 30mg 500mg 500mg",
+        "Thursday Heroon Sunday Holiday"
+      ],
+      "warnings_present": true,
+      "ai_status": "Unavailable",
+      "processing_time": 143.1
+    },
+    {
+      "source_image": "E:\\Trocr\\test_images\\prescription_03.jpg",
+      "region_count": 13,
+      "processed_count": 12,
+      "medications": [
+        {
+          "region_id": 2,
+          "box": [
+            44,
+            77,
+            556,
+            53
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5167,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atconate",
+          "clean_ocr": "tab atconate",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Pantoprazole",
+              "score": 0.5167
+            },
+            {
+              "name": "Amlodipine",
+              "score": 0.4828
+            },
+            {
+              "name": "Diclofenac",
+              "score": 0.4703
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 3,
+          "box": [
+            39,
+            130,
+            134,
+            32
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.2484,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Hb13485",
+          "clean_ocr": "Hb13485",
+          "reason": "Low-confidence match (24% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Rabeprazole",
+              "score": 0.2484
+            },
+            {
+              "name": "Montelukast",
+              "score": 0.2192
+            },
+            {
+              "name": "Ibuprofen",
+              "score": 0.1965
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 4,
+          "box": [
+            34,
+            159,
+            117,
+            30
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.6333,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "iso mycin-5",
+          "clean_ocr": "iso mycin-5",
+          "reason": "Low-confidence match (63% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Neomycin",
+              "score": 0.6333
+            },
+            {
+              "name": "Azithromycin",
+              "score": 0.5795
+            },
+            {
+              "name": "Novobiocin",
+              "score": 0.4913
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 5,
+          "box": [
+            35,
+            187,
+            168,
+            27
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5048,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atconatef",
+          "clean_ocr": "tab atconatef",
+          "reason": "Low-confidence match (50% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Pantoprazole",
+              "score": 0.5048
+            },
+            {
+              "name": "Amlodipine",
+              "score": 0.4729
+            },
+            {
+              "name": "Diclofenac",
+              "score": 0.4604
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 6,
+          "box": [
+            25,
+            208,
+            837,
+            132
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.61,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Dipipanone",
+          "clean_ocr": "Dipipanone",
+          "reason": "Low-confidence match (61% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Amlodipine",
+              "score": 0.61
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.5207
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.4822
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 9,
+          "box": [
+            687,
+            389,
+            235,
+            55
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5772,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "fampiget",
+          "clean_ocr": "fampiget",
+          "reason": "Low-confidence match (57% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Amlodipine",
+              "score": 0.5772
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.4556
+            },
+            {
+              "name": "Metformin",
+              "score": 0.4014
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 10,
+          "box": [
+            210,
+            544,
+            614,
+            103
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5153,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atcomid",
+          "clean_ocr": "tab atcomid",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Metformin",
+              "score": 0.5153
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.4539
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.44
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 11,
+          "box": [
+            308,
+            636,
+            138,
+            48
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4703,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "minicope",
+          "clean_ocr": "minicope",
+          "reason": "Low-confidence match (47% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Diclofenac",
+              "score": 0.4703
+            },
+            {
+              "name": "Amlodipine",
+              "score": 0.4703
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.4313
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 12,
+          "box": [
+            162,
+            682,
+            566,
+            51
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3365,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab redid",
+          "clean_ocr": "tab redid",
+          "reason": "Low-confidence match (33% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Neomycin",
+              "score": 0.3365
+            },
+            {
+              "name": "Metformin",
+              "score": 0.3109
+            },
+            {
+              "name": "Ibuprofen",
+              "score": 0.3109
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 13,
+          "box": [
+            336,
+            780,
+            103,
+            45
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4828,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "nard",
+          "clean_ocr": "nard",
+          "reason": "Low-confidence match (48% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Ondem",
+              "score": 0.4828
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.2042
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        }
+      ],
+      "other_medical_orders": [],
+      "context_regions": [
+        {
+          "region_id": 1,
+          "box": [
+            250,
+            0,
+            436,
+            76
+          ],
+          "original_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYRESSANDADMINICAL NOTES\nCLINJ\nCLINESANDVICE\n"
+        },
+        {
+          "region_id": 7,
+          "box": [
+            21,
+            342,
+            101,
+            24
+          ],
+          "original_ocr": "feternal Doctor-5"
+        }
+      ],
+      "raw_ocr": [
+        "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYRESSANDADMINICAL NOTES\nCLINJ\nCLINESANDVICE\n",
+        "tab atconate",
+        "Hb13485",
+        "iso mycin-5",
+        "tab atconatef",
+        "Dipipanone",
+        "feternal Doctor-5",
+        "fampiget",
+        "tab atcomid",
+        "minicope",
+        "tab redid",
+        "nard"
+      ],
+      "warnings_present": true,
+      "ai_status": "Unavailable",
+      "processing_time": 476.79
+    },
+    {
+      "source_image": "E:\\Trocr\\test_images\\prescription_04.jpg",
+      "region_count": 12,
+      "processed_count": 12,
+      "medications": [
+        {
+          "region_id": 1,
+          "box": [
+            277,
+            63,
+            256,
+            35
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4017,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Outpatient Datasheet",
+          "clean_ocr": "Outpatient Datasheet",
+          "reason": "Low-confidence match (40% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cyclopenthiazide",
+              "score": 0.4017
+            }
+          ],
+          "dataset_sources": "['DRUG_BANK_MOCK']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 2,
+          "box": [
+            0,
+            96,
+            158,
+            32
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4763,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab nims dioxide",
+          "clean_ocr": "tab nims dioxide",
+          "reason": "Low-confidence match (47% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Amlodipine",
+              "score": 0.4763
+            },
+            {
+              "name": "Doxycycline",
+              "score": 0.4639
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.414
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 3,
+          "box": [
+            0,
+            124,
+            118,
+            37
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.1925,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "HB1296",
+          "clean_ocr": "HB1296",
+          "reason": "Low-confidence match (19% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Ibuprofen",
+              "score": 0.1925
+            },
+            {
+              "name": "Novobiocin",
+              "score": 0.1663
+            },
+            {
+              "name": "Omeprazole",
+              "score": 0.1475
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 4,
+          "box": [
+            0,
+            157,
+            99,
+            32
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3709,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "sozczczod",
+          "clean_ocr": "sozczczod",
+          "reason": "Low-confidence match (37% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Omeprazole",
+              "score": 0.3709
+            },
+            {
+              "name": "Doxycycline",
+              "score": 0.3493
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.3179
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 5,
+          "box": [
+            0,
+            184,
+            797,
+            84
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.3536,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab uriguard",
+          "clean_ocr": "tab uriguard",
+          "reason": "Low-confidence match (35% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Rabeprazole",
+              "score": 0.3536
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.3411
+            },
+            {
+              "name": "Ibuprofen",
+              "score": 0.3014
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 6,
+          "box": [
+            0,
+            256,
+            778,
+            47
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.61,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Dipipanone",
+          "clean_ocr": "Dipipanone",
+          "reason": "Low-confidence match (61% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Amlodipine",
+              "score": 0.61
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.5207
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.4822
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 7,
+          "box": [
+            0,
+            298,
+            376,
+            30
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Dmithin Madhav Pediatric",
+          "clean_ocr": "Dmithin Madhav Pediatric",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 9,
+          "box": [
+            0,
+            356,
+            46,
+            25
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4448,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "menis",
+          "clean_ocr": "menis",
+          "reason": "Low-confidence match (44% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Metformin",
+              "score": 0.4448
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.3365
+            },
+            {
+              "name": "Ibuprofen",
+              "score": 0.3109
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 10,
+          "box": [
+            306,
+            564,
+            504,
+            50
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.0,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Icycliclasto and it\u2019s Derivatives",
+          "clean_ocr": "Icycliclasto and it\u2019s Derivatives",
+          "reason": "Low-confidence match (0% < threshold)",
+          "possible_candidates": [],
+          "dataset_sources": "[]",
+          "dataset_agreement": "0/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 11,
+          "box": [
+            577,
+            628,
+            170,
+            48
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4272,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "nimsurgical",
+          "clean_ocr": "nimsurgical",
+          "reason": "Low-confidence match (42% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Omeprazole",
+              "score": 0.4272
+            },
+            {
+              "name": "Amoxicillin",
+              "score": 0.4216
+            },
+            {
+              "name": "Pantoprazole",
+              "score": 0.3998
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 12,
+          "box": [
+            270,
+            866,
+            141,
+            72
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4174,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "nizetz",
+          "clean_ocr": "nizetz",
+          "reason": "Low-confidence match (41% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Ondem",
+              "score": 0.4174
+            },
+            {
+              "name": "Cetirizine",
+              "score": 0.3912
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.3429
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        }
+      ],
+      "other_medical_orders": [],
+      "context_regions": [
+        {
+          "region_id": 8,
+          "box": [
+            0,
+            331,
+            70,
+            25
+          ],
+          "original_ocr": "mal Doctor"
+        }
+      ],
+      "raw_ocr": [
+        "Outpatient Datasheet",
+        "tab nims dioxide",
+        "HB1296",
+        "sozczczod",
+        "tab uriguard",
+        "Dipipanone",
+        "Dmithin Madhav Pediatric",
+        "mal Doctor",
+        "menis",
+        "Icycliclasto and it\u2019s Derivatives",
+        "nimsurgical",
+        "nizetz"
+      ],
+      "warnings_present": true,
+      "ai_status": "Unavailable",
+      "processing_time": 105.71
+    },
+    {
+      "source_image": "E:\\Trocr\\test_images\\prescription_05.jpg",
+      "region_count": 15,
+      "processed_count": 12,
+      "medications": [
+        {
+          "region_id": 2,
+          "box": [
+            232,
+            18,
+            456,
+            52
+          ],
+          "medicine": "Neomycin",
+          "confidence": 0.8396,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "MATCHED_WITH_REVIEW",
+          "original_ocr": "Neo mycin-5",
+          "clean_ocr": "Neo mycin-5",
+          "reason": "Moderate confidence match (83%), review suggested",
+          "possible_candidates": [
+            {
+              "name": "Neomycin",
+              "score": 0.8396
+            },
+            {
+              "name": "Metformin",
+              "score": 0.5145
+            },
+            {
+              "name": "Novobiocin",
+              "score": 0.5038
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 3,
+          "box": [
+            334,
+            78,
+            267,
+            36
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4017,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Outpatient Datasheet",
+          "clean_ocr": "Outpatient Datasheet",
+          "reason": "Low-confidence match (40% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cyclopenthiazide",
+              "score": 0.4017
+            }
+          ],
+          "dataset_sources": "['DRUG_BANK_MOCK']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 9,
+          "box": [
+            30,
+            327,
+            833,
+            38
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5114,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Carbutamide",
+          "clean_ocr": "Carbutamide",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Paracetamol",
+              "score": 0.5114
+            },
+            {
+              "name": "Rabeprazole",
+              "score": 0.4341
+            },
+            {
+              "name": "Cetirizine",
+              "score": 0.4272
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 10,
+          "box": [
+            23,
+            353,
+            844,
+            53
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.5153,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab atcomid",
+          "clean_ocr": "tab atcomid",
+          "reason": "Low-confidence match (51% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Metformin",
+              "score": 0.5153
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.4539
+            },
+            {
+              "name": "Neomycin",
+              "score": 0.44
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 11,
+          "box": [
+            22,
+            396,
+            515,
+            62
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4397,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "tab covityframe",
+          "clean_ocr": "tab covityframe",
+          "reason": "Low-confidence match (43% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Cetirizine",
+              "score": 0.4397
+            },
+            {
+              "name": "Omeprazole",
+              "score": 0.4272
+            },
+            {
+              "name": "Diclofenac",
+              "score": 0.4272
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 12,
+          "box": [
+            505,
+            651,
+            314,
+            58
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4027,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "BD",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Zohnt BD X acet-5",
+          "clean_ocr": "Zohnt BD X acet-5",
+          "reason": "Low-confidence match (40% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Montelukast",
+              "score": 0.4027
+            },
+            {
+              "name": "Cyclopenthiazide",
+              "score": 0.328
+            },
+            {
+              "name": "Diclofenac",
+              "score": 0.3265
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 13,
+          "box": [
+            461,
+            738,
+            466,
+            74
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.523,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Oxityl prodine-5",
+          "clean_ocr": "Oxityl prodine-5",
+          "reason": "Low-confidence match (52% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Doxycycline",
+              "score": 0.523
+            },
+            {
+              "name": "Amoxicillin",
+              "score": 0.4691
+            },
+            {
+              "name": "Amlodipine",
+              "score": 0.4643
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        },
+        {
+          "region_id": 15,
+          "box": [
+            173,
+            1004,
+            210,
+            79
+          ],
+          "medicine": "Not confidently identified",
+          "confidence": 0.4604,
+          "strength": "Not detected",
+          "dosage": "Not detected",
+          "frequency": "Not detected",
+          "duration": "Not detected",
+          "quantity": "Not detected",
+          "status": "NO_CONFIDENT_MATCH",
+          "original_ocr": "Orljnice(2",
+          "clean_ocr": "Orljnice(2",
+          "reason": "Low-confidence match (46% < threshold)",
+          "possible_candidates": [
+            {
+              "name": "Omeprazole",
+              "score": 0.4604
+            },
+            {
+              "name": "Doxycycline",
+              "score": 0.4343
+            },
+            {
+              "name": "Domperidone",
+              "score": 0.4343
+            }
+          ],
+          "dataset_sources": "['LOCAL_LEXICON']",
+          "dataset_agreement": "1/3",
+          "ai_called": false,
+          "ai_candidate": "",
+          "ai_confidence": 0.0
+        }
+      ],
+      "other_medical_orders": [],
+      "context_regions": [
+        {
+          "region_id": 1,
+          "box": [
+            245,
+            0,
+            439,
+            26
+          ],
+          "original_ocr": "Ndiana Hospital and Herbin-1"
+        },
+        {
+          "region_id": 4,
+          "box": [
+            30,
+            118,
+            177,
+            27
+          ],
+          "original_ocr": "Registration Number 8 Date-5"
+        }
+      ],
+      "raw_ocr": [
+        "Ndiana Hospital and Herbin-1",
+        "Neo mycin-5",
+        "Outpatient Datasheet",
+        "Registration Number 8 Date-5",
+        "Neo mycin-5",
+        "Neo mycin-5",
+        "Carbutamide",
+        "tab atcomid",
+        "tab covityframe",
+        "Zohnt BD X acet-5",
+        "Oxityl prodine-5",
+        "Orljnice(2"
+      ],
+      "warnings_present": true,
+      "ai_status": "Unavailable",
+      "processing_time": 880.47
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+line_id,raw_ocr,candidate,score
+1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,0.98
+2,Inj. Vitapain K 10 mg OD,Vitapain K,0.98
+3,Inj. PAN 40 mg IV 1-0-0,PAN,0.98
+4,Inj. Emeset 4 mg IV SOS,Emeset,0.98
+5,Inj. Buscopan 20 mg IV SOS,Buscopan,0.98
+7,Tab Neo mycin 500mg 1-0-1,Neomycin,0.98
+8,tab dioxip 10mg 150mg,Dilnip,0.4211
+8,tab dioxip 10mg 150mg,Doxycycline,0.3529
+9,Alarmid 20-4,Dytor,0.381
+9,Alarmid 20-4,Vitapain K,0.3636
+10,tab movel az,Diclofenac,0.5333
+10,tab movel az,Montelukast,0.5263
+10,tab movel az,Omeprazole,0.5
+11,IVC. as per Doxycycline,Doxycycline,0.6667
+11,IVC. as per Doxycycline,Amoxicillin,0.4848
+11,IVC. as per Doxycycline,Ciprofloxacin,0.4571
+12,Tab Acidox 500mg 100mg,Acidose,0.6316
+12,Tab Acidox 500mg 100mg,Acidose,0.5
+12,Tab Acidox 500mg 100mg,Ciprofloxacin,0.4211

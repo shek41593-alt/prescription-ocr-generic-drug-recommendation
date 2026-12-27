@@ -1,0 +1,13 @@
+line_id,raw_ocr,error_category,error_description
+12,Tab Acidox 500mg 100mg,MEDICINE_MATCH_FAILURE,"Expected 'Acidose', predicted 'Not confidently identified'"
+12,Tab Acidox 500mg 100mg,GENERIC_MAPPING_FAILURE,"Expected generic 'Sodium Bicarbonate', predicted ''"
+17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,FIELD_EXTRACTION_FAILURE,"Route mismatch: expected 'Oral', got 'PO'"
+19,Cap Omez 20 mg OD before food,MEDICINE_MATCH_FAILURE,"Expected 'Omeprazole', predicted 'Not confidently identified'"
+19,Cap Omez 20 mg OD before food,GENERIC_MAPPING_FAILURE,"Expected generic 'Omeprazole', predicted ''"
+23,Tab Cetirizine 10 mg HS,FIELD_EXTRACTION_FAILURE,"Frequency mismatch: expected 'At bedtime', got 'HS'"
+31,Tab Montair 10 mg HS,FIELD_EXTRACTION_FAILURE,"Frequency mismatch: expected 'At bedtime', got 'HS'"
+41,Tab Telekast L 10 mg HS,FIELD_EXTRACTION_FAILURE,"Frequency mismatch: expected 'At bedtime', got 'HS'"
+51,TrOCR: Meropenem vs Paddle: Metformin,MEDICINE_MATCH_FAILURE,"Expected 'Meropenem', predicted 'Metformin'"
+51,TrOCR: Meropenem vs Paddle: Metformin,GENERIC_MAPPING_FAILURE,"Expected generic 'Meropenem', predicted 'Metformin'"
+51,TrOCR: Meropenem vs Paddle: Metformin,FIELD_EXTRACTION_FAILURE,"Strength mismatch: expected '1 gm', got '500 mg'"
+51,TrOCR: Meropenem vs Paddle: Metformin,FIELD_EXTRACTION_FAILURE,"Route mismatch: expected 'IV', got 'Not detected'"

@@ -1,0 +1,6 @@
+{
+  "evaluation_type": "Exploratory Pharmacy Catalogue Lexical Retrieval (Omitted per constraint)",
+  "disclaimer": "Prescription database catalogue retrieval was strictly omitted per benchmark constraints (zero read or write operations against the prescription database).",
+  "similarity_threshold": 80.0,
+  "models": {}
+}

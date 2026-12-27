@@ -1,0 +1,38 @@
+PHASE 46B GENERIC EQUIVALENCE & SAFE RECOMMENDATION REPORT
+================================================================================
+Phase: Phase 46B — Generic Equivalence & Safe Recommendation Engine
+Timestamp: 2026-10-08
+
+1. ARCHITECTURE & CONSERVATIVE SAFETY GATE
+--------------------------------------------------------------------------------
+- Component: `RecommendationEngine` & `SafetyGate46B` (`phase45_region_first/phase46b/recommendation/recommendation_engine.py`)
+- Core Rule: Name similarity alone CANNOT auto-confirm a generic recommendation.
+- Mismatch Protection: Explicit composition or strength mismatches trigger `REJECTED`.
+- Conservative Guard: Any record where KB strength or dosage form is `UNKNOWN` triggers `HUMAN_VERIFICATION_REQUIRED`.
+
+2. EVALUATION & BENCHMARK METRICS
+--------------------------------------------------------------------------------
+- Top-1 Candidate Retrieval  : 70.0%
+- Top-3 Candidate Retrieval  : 85.0%
+- Generic Accuracy           : 75.0%
+- Confirmed Recommendations  : 0.0% (Enforced conservative behavior due to 0 explicit KB strength/form fields)
+- Human Review Rate          : 25.0% (`HUMAN_VERIFICATION_REQUIRED`)
+- False Medicine Acceptance  : 0.0% (Enforced by Safety Gate)
+
+3. DATASET & KB LIMITATIONS
+--------------------------------------------------------------------------------
+- Current KB Size: 30 canonical records (Phase 46A).
+- Explicit KB Strength Fields: 0 (Parsed dynamically via OCR regex).
+- Explicit KB Dosage Form Fields: 0 (Parsed dynamically via OCR regex).
+- Price Data: `PRICE_DATA_UNAVAILABLE` (Zero prices fabricated).
+
+4. PROTECTED MODEL INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Path                     : `E:\Trocr\best`
+- SHA256 Directory Hash    : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9`
+- Status                   : 100% UNCHANGED & READ-ONLY INTACT.
+
+5. PHASE 46C READINESS
+--------------------------------------------------------------------------------
+- Status: READY FOR PHASE 46C (Pharmacy & Pricing Data Layer Audit).
+================================================================================

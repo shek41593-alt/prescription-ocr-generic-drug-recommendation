@@ -1,0 +1,7 @@
+{
+    "price_weight": null,
+    "distance_weight": null,
+    "availability_weight": null,
+    "calibration_status": "NOT_CALIBRATED",
+    "notes": "Weights are explicitly uncalibrated pending live dataset integration in future phases."
+}

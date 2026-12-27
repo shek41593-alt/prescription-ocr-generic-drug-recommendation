@@ -1,0 +1,37 @@
+============================================================
+PHASE 22 — ADAPTIVE HANDWRITING & CLINICAL CONTEXT REPORT
+============================================================
+
+Baseline Phase 21:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 93.18%
+
+Phase 22 Benchmark Results (52 Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+PROVENANCE ACCURACY SUB-METRICS:
+  Explicit Field Accuracy      : 93.18%
+  Inferred Field Accuracy      : 2.27%
+
+------------------------------------------------------------
+KEY PHASE 22 SYSTEM ACHIEVEMENTS
+------------------------------------------------------------
+1. Adaptive Preprocessing: Multi-variant contrast/binarization for difficult handwriting.
+2. Medical Context Engine: Contextual route resolution with explicit vs inferred provenance.
+3. Structured Field Provenance: EXPLICIT_OCR, DOSAGE_FORM_CONTEXT, OCR_CONSENSUS, DATABASE.
+4. Indian Brand Robust Matching: Phonetic and character n-gram similarity.
+5. Android & Streamlit Compatibility: Extended contract without breaking legacy clients.
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED

@@ -1,0 +1,53 @@
+line_id,medicine,strength,route,frequency,is_full_line_match
+1,Meropenem,1 gm,IV,1-0-1,True
+2,Vitapain K,10 mg,IV,OD,False
+3,PAN,40 mg,IV,1-0-0,True
+4,Emeset,4 mg,IV,SOS,True
+5,Buscopan,20 mg,IV,SOS,True
+6,Normal Saline,Not detected,IV,Not detected,True
+7,Neomycin,500 mg,Oral,1-0-1,True
+8,Not confidently identified,Not detected,Oral,Not detected,False
+9,Not confidently identified,Not detected,Not detected,Not detected,True
+10,Not confidently identified,Not detected,Oral,Not detected,False
+11,Not confidently identified,Not detected,Not detected,Not detected,True
+12,Acidose,500 mg,Oral,Not detected,False
+13,Meropenem,1 gm,IV,1-0-1,True
+14,PAN,40 mg,IV,1-0-0,True
+15,Emeset,4 mg,IV,SOS,True
+16,Normal Saline,Not detected,IV,Not detected,True
+17,Paracetamol,500 mg,ORAL,1-0-1,True
+18,Amoxicillin,500 mg,Oral,1-0-1,True
+19,Omeprazole,20 mg,Oral,1-0-0,True
+20,Metformin,500 mg,Oral,1-0-1,True
+21,Azithromycin,500 mg,Oral,1-0-0,True
+22,Pantoprazole,40 mg,Oral,1-0-0,True
+23,Cetirizine,10 mg,Oral,HS,False
+24,Levocetirizine,5 mg,Oral,1-0-0,True
+25,Paracetamol,650 mg,Oral,SOS,True
+26,Ibuprofen,400 mg,Oral,1-1-1,True
+27,Diclofenac,50 mg,Oral,1-0-1,True
+28,Amlodipine,5 mg,Oral,1-0-0,True
+29,Ciprofloxacin,500 mg,Oral,1-0-1,True
+30,Doxycycline,100 mg,Oral,1-0-1,True
+31,Montelukast,10 mg,Oral,HS,False
+32,Domperidone,10 mg,Oral,1-1-1,True
+33,Rabeprazole,20 mg,Oral,1-0-0,True
+34,Dilnip,10 mg,Oral,1-0-0,True
+35,Dytor,10 mg,Oral,1-0-0,True
+36,Aldactone,25 mg,Oral,1-0-0,True
+37,Moxon,0.2 mg,Oral,1-0-0,True
+38,Ondem,5 ml,Oral,SOS,True
+39,Ondem,2 ml,IV,STAT,True
+40,Ringer Lactate,Not detected,IV,Not detected,True
+41,Montelukast,10 mg,Oral,HS,False
+42,Metformin,500 mg,Oral,1-0-1,True
+43,Amlodipine,5 mg,Oral,1-0-0,True
+44,Ciprofloxacin,500 mg,Oral,1-0-1,True
+45,Omeprazole,20 mg,Oral,1-0-0,True
+46,Paracetamol,650 mg,Oral,SOS,True
+47,Meropenem,500 mg,IV,1-0-1,True
+48,Pantoprazole,40 mg,IV,1-0-0,True
+49,Emeset,8 mg,IV,SOS,True
+50,Azithromycin,250 mg,Oral,1-0-0,True
+51,Meropenem,1 gm,IV,BD,False
+52,Not confidently identified,Not detected,Oral,Not detected,False

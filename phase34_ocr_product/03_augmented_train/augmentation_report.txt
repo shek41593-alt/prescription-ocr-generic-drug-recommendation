@@ -1,0 +1,72 @@
+============================================================
+PHASE 34 TRAIN AUGMENTATION REPORT
+============================================================
+
+Original training samples:
+1867
+
+Generated augmented samples:
+1867
+
+Final training samples:
+3734
+
+Augmentation factor:
+2.0
+
+Seed:
+42
+
+------------------------------------------------------------
+AUGMENTATION DISTRIBUTION
+------------------------------------------------------------
+
+Rotation:
+308
+
+Brightness:
+298
+
+Contrast:
+309
+
+Blur:
+323
+
+Noise:
+301
+
+Perspective/Affine:
+328
+
+------------------------------------------------------------
+TEST PROTECTION
+------------------------------------------------------------
+
+Test samples augmented:
+0
+
+Test samples copied into training:
+0
+
+Train/test parent overlap:
+0
+
+------------------------------------------------------------
+PROVENANCE
+------------------------------------------------------------
+
+Every augmented sample has parent_sample_id:
+YES
+
+Every augmented sample has prescription_group_id:
+YES
+
+------------------------------------------------------------
+STATUS
+------------------------------------------------------------
+
+TRAIN-ONLY AUGMENTATION COMPLETE
+
+NO MODEL TRAINING PERFORMED.
+============================================================

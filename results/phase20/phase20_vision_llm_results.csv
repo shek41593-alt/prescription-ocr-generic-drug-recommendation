@@ -1,0 +1,53 @@
+line_id,visible_text,prescribed_name,strength,route,frequency,confidence
+1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,1 gm,IV,1-0-1,0.9
+2,Inj. Vitapain K 10 mg OD,Vitapain K,10 mg,Not detected,OD,0.9
+3,Inj. PAN 40 mg IV 1-0-0,PAN,40 mg,IV,1-0-0,0.9
+4,Inj. Emeset 4 mg IV SOS,Emeset,4 mg,IV,SOS,0.9
+5,Inj. Buscopan 20 mg IV SOS,Buscopan,20 mg,IV,SOS,0.9
+6,IVF NS @ 75 ml/hr,Normal Saline,Not detected,IV,Not detected,0.9
+7,Tab Neo mycin 500mg 1-0-1,Neomycin,500 mg,Oral,1-0-1,0.9
+8,tab dioxip 10mg 150mg,Not confidently identified,10 mg,Oral,Not detected,0.9
+9,Alarmid 20-4,Not confidently identified,Not detected,Not detected,Not detected,0.9
+10,tab movel az,Not confidently identified,Not detected,Oral,Not detected,0.9
+11,IVC. as per Doxycycline,Not confidently identified,Not detected,Not detected,Not detected,0.9
+12,Tab Acidox 500mg 100mg,Not confidently identified,500 mg,Oral,Not detected,0.9
+13,Meropenem 1 gm IV 1-0-1,Meropenem,1 gm,IV,1-0-1,0.9
+14,PAN 40 mg IV 1-0-0,PAN,40 mg,IV,1-0-0,0.9
+15,Emeset 4 mg IV SOS,Emeset,4 mg,IV,SOS,0.9
+16,IVF NS @ 75 ml/hr,Normal Saline,Not detected,IV,Not detected,0.9
+17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Paracetamol,500 mg,PO,1-0-1,0.9
+18,Tab Amoxicillin 500 mg BD x 7 days,Amoxicillin,500 mg,Oral,BD,0.9
+19,Cap Omez 20 mg OD before food,Not confidently identified,20 mg,Oral,OD,0.9
+20,Tab Metformin 500 mg BD,Metformin,500 mg,Oral,BD,0.9
+21,Tab Azithromycin 500 mg OD for 3 days,Azithromycin,500 mg,Oral,OD,0.9
+22,Tab Pantocid 40 mg OD,Pantoprazole,40 mg,Oral,OD,0.9
+23,Tab Cetirizine 10 mg HS,Cetirizine,10 mg,Oral,HS,0.9
+24,Tab Levocet 5 mg OD,Levocetirizine,5 mg,Oral,OD,0.9
+25,Tab Dolo 650 mg SOS,Paracetamol,650 mg,Oral,SOS,0.9
+26,Tab Brufen 400 mg TDS,Ibuprofen,400 mg,Oral,TDS,0.9
+27,Tab Voveran 50 mg BD,Diclofenac,50 mg,Oral,BD,0.9
+28,Tab Amlodipine 5 mg OD,Amlodipine,5 mg,Oral,OD,0.9
+29,Tab Ciprofloxacin 500 mg BD x 5 days,Ciprofloxacin,500 mg,Oral,BD,0.9
+30,Tab Doxy 100 mg BD for 7 days,Doxycycline,100 mg,Oral,BD,0.9
+31,Tab Montair 10 mg HS,Montelukast,10 mg,Oral,HS,0.9
+32,Tab Domstal 10 mg TDS,Domperidone,10 mg,Oral,TDS,0.9
+33,Tab Rabicip 20 mg OD,Rabeprazole,20 mg,Oral,OD,0.9
+34,Tab Dilnip 10 mg OD,Dilnip,10 mg,Oral,OD,0.9
+35,Tab Dytor 10 mg OD,Dytor,10 mg,Oral,OD,0.9
+36,Tab Aldactone 25 mg OD,Aldactone,25 mg,Oral,OD,0.9
+37,Tab Moxon 0.2 mg OD,Moxon,0.2 mg,Oral,OD,0.9
+38,Syp Ondem 5 ml SOS,Ondem,5 ml,Oral,SOS,0.9
+39,Inj. Ondem 2 ml IV STAT,Ondem,2 ml,IV,STAT,0.9
+40,IVF RL @ 50 ml/hr,Ringer Lactate,Not detected,IV,Not detected,0.9
+41,Tab Telekast L 10 mg HS,Montelukast,10 mg,Oral,HS,0.9
+42,Tab Glycomet 500 mg BD,Metformin,500 mg,Oral,BD,0.9
+43,Tab Amlong 5 mg OD,Amlodipine,5 mg,Oral,OD,0.9
+44,Tab Ciplox 500 mg BD for 5 days,Ciprofloxacin,500 mg,Oral,BD,0.9
+45,Cap Omez D 20 mg OD,Omeprazole,20 mg,Oral,OD,0.9
+46,Tab Crocin 650 mg SOS,Paracetamol,650 mg,Oral,SOS,0.9
+47,Inj. Meropenem 500 mg IV BD,Meropenem,500 mg,IV,BD,0.9
+48,Inj. Pantocid 40 mg IV OD,Pantoprazole,40 mg,IV,OD,0.9
+49,Inj. Emeset 8 mg IV SOS,Emeset,8 mg,IV,SOS,0.9
+50,Tab Azithromycin 250 mg OD for 6 days,Azithromycin,250 mg,Oral,OD,0.9
+51,Metformin 500 mg BD,Metformin,500 mg,Not detected,BD,0.9
+52,Tab Formulation Ambiguity X 20mg,Not confidently identified,Not detected,Oral,Not detected,0.9

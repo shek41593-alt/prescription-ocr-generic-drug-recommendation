@@ -1,0 +1,11 @@
+{
+  "safety_policy": "STRICT_EVIDENCE_BASED_CONFIRMATION",
+  "rules_enforced": [
+    "String similarity alone NEVER confirms a medicine.",
+    "Composition + strength + dosage form + route must be validated.",
+    "Low-confidence matches (<0.65 score) trigger HUMAN_VERIFICATION_REQUIRED.",
+    "Model disagreement triggers HUMAN_VERIFICATION_REQUIRED.",
+    "Non-medicine section text (Doctor names, Addresses, Comments) is filtered out before retrieval."
+  ],
+  "human_in_the_loop_workbench": "ACTIVE in Streamlit UI"
+}

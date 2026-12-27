@@ -1,0 +1,9 @@
+{
+    "model_name": "Donut",
+    "image_preprocessing": "Resize 1280x960",
+    "maximum_text_length": 1536,
+    "train_manifest": "train_manifest.csv",
+    "test_manifest_reference": "../../02_split/test.csv",
+    "seed": 42,
+    "STRUCTURED_TARGET_STATUS": "NOT_AVAILABLE"
+}

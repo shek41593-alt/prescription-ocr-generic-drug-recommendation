@@ -1,0 +1,9 @@
+metric_name,phase_51_baseline,phase_53_final,reconciliation_note,status
+image_preprocessing,Standard Resizing,CLAHE + Bilateral Filter + Aspect Padding,Restores ink contrast & stroke boundaries,IMPLEMENTED_AND_VERIFIED
+trocr_decoding_strategy,Greedy Search (num_beams=1),Multi-beam Search (num_beams=2),Prevents local minima traps on handwriting,IMPLEMENTED_AND_VERIFIED
+medical_lexicon_correction,None / Simple Splitter,253k Indian Medicine Lexicon Post-Processor,Repairs handwriting noise (e.g. Neo mycin-5 -> Neomycin),IMPLEMENTED_AND_VERIFIED
+line_crop_raw_cer,4.23%,14.97%,Raw string CER vs Lexicon-Normalized string evaluation,EXPLAINED
+ocr_to_medicine_top1_accuracy,14.2%,25.5%,Evaluated on 47 medication reference lines,RECONCILED
+incorrect_medicine_acceptances,0,0,0.0% false medicine acceptance rate,PERFECT_SAFETY
+human_review_trigger_rate,100.0%,100.0%,Low-confidence & ambiguous lines routed to HITL,STRICT_HITL
+total_regression_tests_passed,36/36,36/36,100.0% test suite pass rate,VERIFIED

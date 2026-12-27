@@ -1,0 +1,14 @@
+{
+  "best_epoch": 4,
+  "best_validation_loss": 0.5682272257040495,
+  "model": "microsoft/trocr-base-handwritten",
+  "gpu": "Tesla T4",
+  "image_size": 384,
+  "preprocessing": "aspect_padding",
+  "learning_rate": 2e-05,
+  "batch_size": 1,
+  "gradient_accumulation": 8,
+  "max_length": 512,
+  "amp": true,
+  "test_used": false
+}

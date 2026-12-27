@@ -1,0 +1,57 @@
+============================================================
+PHASE 35B KAGGLE DATASET REPORT
+============================================================
+
+Training records:
+3734
+
+Test records:
+467
+
+Protected test:
+32
+
+Unique training images:
+3734
+
+Unique test images:
+467
+
+Total unique images:
+4201
+
+Missing images:
+4201
+
+Corrupt images:
+0
+
+Unreadable images:
+0
+
+Train/test sample overlap:
+0
+
+Train/test prescription-group overlap:
+0
+
+Train/test physical-image overlap:
+0
+
+------------------------------------------------------------
+IMAGE INTEGRITY
+------------------------------------------------------------
+
+Valid:
+0
+
+Invalid:
+4201
+
+------------------------------------------------------------
+DATASET STATUS
+------------------------------------------------------------
+
+BLOCKED
+
+============================================================

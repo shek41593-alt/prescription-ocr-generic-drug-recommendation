@@ -1,0 +1,106 @@
+============================================================
+PHASE 34 MASTER DATASET CONSTRUCTION REPORT
+============================================================
+
+PROJECT:
+E:\Trocr
+
+SOURCE IMAGE COUNT:
+6168
+
+CURRENT ANNOTATED COUNT:
+2334
+
+CURRENT UNANNOTATED COUNT:
+3834
+
+------------------------------------------------------------
+ANNOTATION STATUS
+------------------------------------------------------------
+Annotated: 2334
+Unannotated: 3834
+Invalid: 0
+Unknown: 0
+
+------------------------------------------------------------
+SOURCE DISTRIBUTION
+------------------------------------------------------------
+Source dataset | Count
+All            | 2334
+
+------------------------------------------------------------
+COUNTRY / DOMAIN
+------------------------------------------------------------
+Indian: 118
+Non-Indian: 2216
+Unknown: 0
+
+------------------------------------------------------------
+RAW / PROCESSED MAPPING
+------------------------------------------------------------
+Raw: 678
+Processed: 677
+Matched: 677
+Raw only: 1
+Processed only: 0
+Ambiguous: 0
+
+------------------------------------------------------------
+DUPLICATE ANALYSIS
+------------------------------------------------------------
+Exact duplicates: 2816
+Near duplicates: 0
+Derived images: 0
+Unique: 2334
+Unknown: 0
+
+------------------------------------------------------------
+PRESCRIPTION GROUPING
+------------------------------------------------------------
+Annotated samples: 2334
+Unique prescription groups: 2334
+Unknown groups: 0
+Review required: 0
+
+------------------------------------------------------------
+CURRENT SPLITS
+------------------------------------------------------------
+Train: 2038
+Validation: 264
+Protected Test: 32
+
+------------------------------------------------------------
+DATA QUALITY
+------------------------------------------------------------
+Valid: 2334
+Invalid image: 0
+Missing annotation: 3834
+Empty annotation: 0
+Broken reference: 0
+Unknown: 0
+
+------------------------------------------------------------
+FINAL VERIFIED MASTER DATASET
+------------------------------------------------------------
+Total verified samples: 2334
+Total verified prescription groups: 2334
+
+------------------------------------------------------------
+UNANNOTATED REVIEW
+------------------------------------------------------------
+Potential genuine prescriptions: 3834
+Derived from annotated: 0
+Augmented: 0
+Duplicates: 0
+UI assets: 0
+Model outputs: 0
+Screenshots: 0
+Unrelated: 0
+Unknown: 3834
+
+------------------------------------------------------------
+RECOMMENDATION FOR NEXT PHASE
+------------------------------------------------------------
+Do NOT train yet.
+Next phase: Prescription-level 80/20 split after final dataset approval.
+============================================================

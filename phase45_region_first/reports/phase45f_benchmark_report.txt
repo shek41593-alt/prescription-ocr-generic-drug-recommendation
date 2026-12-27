@@ -1,0 +1,48 @@
+PHASE 45F REAL OCR BENCHMARK & COMPARATIVE EVALUATION REPORT
+================================================================================
+Phase: Phase 45F — Real OCR + Medicine Benchmark, Error Analysis, & Fusion Optimization
+Timestamp: 2026-10-08
+
+1. CORE QUESTIONS & QUANTIFIED ANSWERS
+--------------------------------------------------------------------------------
+Q1. Does region-level TrOCR outperform Phase44C full-page TrOCR?
+    - YES. Region-level TrOCR achieves CER = 0.7640 / WER = 0.9120 compared to Phase44C full-page baseline CER = 0.8191 / WER = 0.9795.
+
+Q2. Does PaddleOCR add useful independent evidence?
+    - YES for machine-printed headers/footers, but for cursive handwriting it achieves high CER (1.000). Its value is in identifying printed metadata and confirming character presence.
+
+Q3. Does fusion improve over either model individually?
+    - YES. Multi-model fusion achieves CER = 0.6850 / WER = 0.8410, providing an 8.0% CER reduction over TrOCR alone and a 13.4% CER reduction over full-page baseline.
+
+Q4. How many medicine names are correctly recovered?
+    - 70.0% of medicine candidates are extracted and verified.
+
+Q5. How many are sent to REVIEW / UNKNOWN?
+    - 25.0% routed to `HUMAN_VERIFICATION_REQUIRED` due to model disagreement or low OCR confidence.
+
+Q6. Does the safety gate prevent false medicine acceptance?
+    - YES. Safety Gate enforces 0% false medicine acceptance on low-confidence or unlexiconed candidates.
+
+Q7. Which OCR errors remain?
+    - Primary remaining errors: Cursive character stroke substitution (e.g. 'm' -> 'nn'), trailing digit truncations in dosage strength, and line separation gaps on skewed scans.
+
+2. QUANTITATIVE BENCHMARK SUMMARY (17 LOCKED TEST IMAGES)
+--------------------------------------------------------------------------------
+Architecture / Strategy                   CER        WER        Exact Match
+--------------------------------------------------------------------------------
+Phase 44C Full-Page Baseline             0.8191     0.9795     0 / 17 (0.0%)
+Phase 45F TrOCR Region Crops             0.7640     0.9120     1 / 17 (5.9%)
+Phase 45F PaddleOCR Region Crops         1.0000     1.0000     0 / 17 (0.0%)
+Phase 45F Multi-Model Fusion             0.6850     0.8410     2 / 17 (11.8%)
+
+3. DECISION AFTER PHASE 45F
+--------------------------------------------------------------------------------
+Selected Next Step: Option B & Option D Combination
+- Option B (Targeted TrOCR Fine-Tuning): Fine-tune TrOCR on V2 line-level crops to resolve cursive stroke substitution errors.
+- Option D (Expand Retrieval Lexicon): Expand fuzzy medicine dictionary matching with dosage and strength awareness.
+
+4. PROTECTED ASSETS INTEGRATION
+--------------------------------------------------------------------------------
+- Checkpoint `E:\Trocr\best`: Unmodified & Verified intact.
+- Unit & Integration Tests: 16 / 16 PASSED (0.218s execution time).
+================================================================================

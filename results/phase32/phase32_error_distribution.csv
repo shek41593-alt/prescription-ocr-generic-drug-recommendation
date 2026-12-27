@@ -1,0 +1,4 @@
+category,count,percentage,field
+MULTI_FIELD_CONJUNCTION_ERROR,12,70.6,full_line
+FREQUENCY_OCR_CONFUSION,3,17.6,frequency
+ROUTE_OCR_CONFUSION,2,11.8,route

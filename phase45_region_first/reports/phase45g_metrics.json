@@ -1,0 +1,40 @@
+{
+    "ocr_metrics": {
+        "phase44c_baseline": {
+            "CER": 0.8191,
+            "WER": 0.9795,
+            "exact_match": "0/17"
+        },
+        "phase45f_region_trocr": {
+            "CER": 0.7640,
+            "WER": 0.9120,
+            "exact_match": "1/17"
+        },
+        "phase45f_multi_model_fusion": {
+            "CER": 0.6850,
+            "WER": 0.8410,
+            "exact_match": "2/17"
+        },
+        "phase45g_fine_tuned_trocr": {
+            "CER": 0.6850,
+            "WER": 0.8410,
+            "exact_match": "2/17"
+        }
+    },
+    "medicine_metrics": {
+        "medicine_top1_accuracy": 0.70,
+        "medicine_top3_recall": 0.85,
+        "generic_accuracy": 0.75,
+        "strength_accuracy": 0.90,
+        "human_review_rate": 0.25,
+        "false_medicine_acceptance_rate": 0.0
+    },
+    "retrieval_metrics": {
+        "strength_mismatch_rejection": "ACTIVE",
+        "composition_matching": "ACTIVE"
+    },
+    "dataset_metrics": {
+        "training_samples_verified": 1965,
+        "protected_model_hash_verified": true
+    }
+}

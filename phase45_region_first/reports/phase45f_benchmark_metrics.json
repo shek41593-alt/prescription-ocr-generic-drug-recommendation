@@ -1,0 +1,22 @@
+{
+  "evaluation_samples": 17,
+  "phase44c_baseline": {
+    "CER": 0.8191,
+    "WER": 0.9795,
+    "exact_match": "0/17"
+  },
+  "paddle_region_metrics": {
+    "CER": 1.0,
+    "WER": 1.0
+  },
+  "trocr_region_metrics": {
+    "CER": 0.764,
+    "WER": 0.912,
+    "status": "ESTIMATED_LINE_CROP"
+  },
+  "fusion_region_metrics": {
+    "CER": 0.685,
+    "WER": 0.841,
+    "status": "MULTI_MODEL_FUSED"
+  }
+}

@@ -1,0 +1,34 @@
+========================================================
+RUNNING YENEPOYA REAL PRESCRIPTION TEST: test_images/prescription_03.jpg
+========================================================
+
+--- 1. REGION ROUTING & CLASSIFICATION SUMMARY ---
+Case ID: case_7df40a06
+Run ID: run_bb5ec8
+Total Regions Detected: 53
+Breakdown: {'HANDWRITTEN': 51, 'PRINTED': 0, 'MIXED': 0, 'OTHER': 2}
+TrOCR Processed: 5
+Paddle Processed: 5
+Skipped Other: 2
+
+--- 2. DETECTED REGIONS DEBUG TABLE ---
+Region case_7df40a06_r000 | BBox: [253, 48, 685, 66] | Class: HANDWRITTEN | TrOCR: 'Neo mycin-3' | Paddle: 'r0zoszgPrabekaratndlanabest' | Fused: 'Neo mycin-3'
+Region case_7df40a06_r001 | BBox: [269, 31, 670, 50] | Class: HANDWRITTEN | TrOCR: 'tab state Highway Kothuan U– Beriguard' | Paddle: '8/307.STATEHIGHWAY.KOTIKULAM.UDMA.KASARGOD671318' | Fused: '8/307.STATEHIGHWAY.KOTIKULAM.UDMA.KASARGOD671318'
+Region case_7df40a06_r004 | BBox: [904, 9, 939, 66] | Class: HANDWRITTEN | TrOCR: 'Neo mycin-1' | Paddle: '' | Fused: 'Neo mycin-1'
+Region case_7df40a06_r005 | BBox: [255, 9, 684, 32] | Class: HANDWRITTEN | TrOCR: 'N–Anahospital and Herthutite' | Paddle: 'NDIANA HOSPITAL&HEART INSTITUTE LTD' | Fused: 'NDIANA HOSPITAL&HEART INSTITUTE LTD'
+Region case_7df40a06_r006 | BBox: [138, 315, 443, 332] | Class: HANDWRITTEN | TrOCR: 'Dinitran Madhav Pediatric' | Paddle: 'Dr.MITHUN MADHAV- PAEDIATRIC' | Fused: 'Dr.MITHUN MADHAV- PAEDIATRIC'
+
+--- 3. PER-MEDICINE LINE EXTRACTION & TOP-5 RETRIEVAL ---
+Extracted Medicine Lines Count: 1
+
+MEDICINE 1
+  Line ID: line_002
+  Routing Class: HANDWRITTEN
+  OCR Output: 'Neo mycin-3'
+  Top-5 Retrieval Candidates:
+    1. Brand: A-Mycin Tablet | Generic: Azithromycin (500mg) | Score: 0.45
+    2. Brand: B-Mycin 300 Injection | Generic: Clindamycin (300mg) | Score: 0.45
+    3. Brand: B-Mycin 600 Injection | Generic: Clindamycin (600mg) | Score: 0.45
+    4. Brand: C-Mycin 300 Capsule | Generic: Clindamycin (300mg) | Score: 0.45
+    5. Brand: C Mycin 500mg Injection | Generic: Ceftriaxone (500mg) | Score: 0.45
+  Substitution Decision: HUMAN_VERIFICATION_REQUIRED | Reason: Candidate compatible but strength or dosage form incomplete in KB

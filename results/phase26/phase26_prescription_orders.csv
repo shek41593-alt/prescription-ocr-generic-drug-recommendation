@@ -1,0 +1,53 @@
+order_id,medicine,prescribed_name,generic_name,dosage_form,strength,route,frequency,schedule,duration,quantity,confidence,status,type,spatial_evidence,field_provenance
+1,Meropenem,Meropenem,Meropenem,,1 gm,IV,1-0-1,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+2,Vitapain K,Vitapain K,Phytonadione (Vitamin K),,10 mg,IV/IM,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+3,PAN,PAN,Pantoprazole,,40 mg,IV,1-0-0,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+4,Emeset,Emeset,Ondansetron,,4 mg,IV,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+5,Buscopan,Buscopan,Hyoscine butylbromide,,20 mg,IV,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+6,Not confidently identified,,,,Not detected,IVF,Not detected,,Not detected,Not detected,0.0,NO_CONFIDENT_MATCH,OTHER_MEDICAL_ORDER,[],{}
+7,Neomycin,Neo mycin,Neomycin,,500 mg,Oral,1-0-1,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+8,Not confidently identified,dioxip 150 mg,,,10 mg,Oral,Not detected,,Not detected,Not detected,0.797,NO_CONFIDENT_MATCH,Medication,[],{}
+9,Not confidently identified,Alarmid 20 4,,,Not detected,Not detected,Not detected,,Not detected,Not detected,0.381,NO_CONFIDENT_MATCH,Medication,[],{}
+10,Not confidently identified,movel az,,,Not detected,Oral,Not detected,,Not detected,Not detected,0.7616,NO_CONFIDENT_MATCH,Medication,[],{}
+11,Not confidently identified,IVC as per Doxycycline,,,Not detected,Not detected,Not detected,,Not detected,Not detected,0.6667,MATCHED_WITH_REVIEW,Medication,[],{}
+12,Not confidently identified,Acidox 100 mg,,,500 mg,Oral,Not detected,,Not detected,Not detected,0.8672,NO_CONFIDENT_MATCH,Medication,[],{}
+13,Meropenem,Meropenem,Meropenem,,1 gm,IV,1-0-1,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+14,PAN,PAN,Pantoprazole,,40 mg,IV,1-0-0,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+15,Emeset,Emeset,Ondansetron,,4 mg,IV,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+16,Not confidently identified,,,,Not detected,IVF,Not detected,,Not detected,Not detected,0.0,NO_CONFIDENT_MATCH,OTHER_MEDICAL_ORDER,[],{}
+17,Paracetamol,Paracetamol,Paracetamol,,500 mg,PO,1-0-1,,5 days,Not detected,0.998,MATCHED,Medication,[],{}
+18,Amoxicillin,Amoxicillin,Amoxicillin,,500 mg,Oral,BD,,7 days,Not detected,0.998,MATCHED,Medication,[],{}
+19,Not confidently identified,Omez before food,,,20 mg,Oral,OD,,Not detected,Not detected,0.8375,NO_CONFIDENT_MATCH,Medication,[],{}
+20,Metformin,Metformin,Metformin,,500 mg,Oral,BD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+21,Azithromycin,Azithromycin,Azithromycin,,500 mg,Oral,OD,,3 days,Not detected,0.998,MATCHED,Medication,[],{}
+22,Pantoprazole,Pantocid,Pantoprazole,,40 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+23,Cetirizine,Cetirizine,Cetirizine,,10 mg,Oral,HS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+24,Levocetirizine,Levocet,Levocetirizine,,5 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+25,Paracetamol,Dolo,Paracetamol,,650 mg,Oral,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+26,Ibuprofen,Brufen,Ibuprofen,,400 mg,Oral,TDS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+27,Diclofenac,Voveran,Diclofenac,,50 mg,Oral,BD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+28,Amlodipine,Amlodipine,Amlodipine,,5 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+29,Ciprofloxacin,Ciprofloxacin,Ciprofloxacin,,500 mg,Oral,BD,,5 days,Not detected,0.998,MATCHED,Medication,[],{}
+30,Doxycycline,Doxy,Doxycycline,,100 mg,Oral,BD,,7 days,Not detected,0.998,MATCHED,Medication,[],{}
+31,Montelukast,Montair,Montelukast,,10 mg,Oral,HS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+32,Domperidone,Domstal,Domperidone,,10 mg,Oral,TDS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+33,Rabeprazole,Rabicip,Rabeprazole,,20 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+34,Dilnip,Dilnip,Cilnidipine,,10 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+35,Dytor,Dytor,Torsemide,,10 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+36,Aldactone,Aldactone,Spironolactone,,25 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+37,Moxon,Moxon,Moxonidine,,0.2 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+38,Ondem,Ondem,Ondansetron,,5 ml,Oral,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+39,Ondem,Ondem,Ondansetron,,2 ml,IV,STAT,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+40,Ringer Lactate,RL,Ringer Lactate,,Not detected,IVF,Not detected,,Not detected,Not detected,1.0,MATCHED,OTHER_MEDICAL_ORDER,[],{}
+41,Montelukast,Telekast L,Montelukast,,10 mg,Oral,HS,,Not detected,Not detected,0.9797,MATCHED,Medication,[],{}
+42,Metformin,Glycomet,Metformin,,500 mg,Oral,BD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+43,Amlodipine,Amlong,Amlodipine,,5 mg,Oral,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+44,Ciprofloxacin,Ciplox,Ciprofloxacin,,500 mg,Oral,BD,,5 days,Not detected,0.998,MATCHED,Medication,[],{}
+45,Omeprazole,Omez D,Omeprazole,,20 mg,Oral,OD,,Not detected,Not detected,0.9575,MATCHED_WITH_REVIEW,Medication,[],{}
+46,Paracetamol,Crocin,Paracetamol,,650 mg,Oral,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+47,Meropenem,Meropenem,Meropenem,,500 mg,IV,BD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+48,Pantoprazole,Pantocid,Pantoprazole,,40 mg,IV,OD,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+49,Emeset,Emeset,Ondansetron,,8 mg,IV,SOS,,Not detected,Not detected,1.0,MATCHED,Medication,[],{}
+50,Azithromycin,Azithromycin,Azithromycin,,250 mg,Oral,OD,,6 days,Not detected,0.998,MATCHED,Medication,[],{}
+51,Meropenem,Metformin,Meropenem,,500 mg,Not detected,BD,,Not detected,Not detected,0.98,MATCHED_WITH_REVIEW,Medication,[],{}
+52,Not confidently identified,Formulation Ambiguity mg,,,Not detected,Oral,Not detected,,Not detected,20,0.7728,NO_CONFIDENT_MATCH,Medication,[],{}

@@ -1,0 +1,21 @@
+{
+    "model": "microsoft/trocr-base-handwritten",
+    "train_originals": 56,
+    "train_rows": 1964,
+    "train_augmentations": 1908,
+    "validation_originals": 12,
+    "test_originals": 17,
+    "validation_cer": null,
+    "validation_wer": null,
+    "validation_exact_match": null,
+    "test_cer": null,
+    "test_wer": null,
+    "test_exact_match": null,
+    "medicine_accuracy": null,
+    "full_line_autonomous_accuracy": null,
+    "false_medicine_rate": null,
+    "historical_comparison": "COMPARISON_STATUS = NOT_COMPARABLE",
+    "target_80_percent": "NOT_EVALUATED",
+    "gpu_status": "GPU_BLOCKED",
+    "status": "GPU_BLOCKED_PENDING_COLAB_GPU_RUN"
+}

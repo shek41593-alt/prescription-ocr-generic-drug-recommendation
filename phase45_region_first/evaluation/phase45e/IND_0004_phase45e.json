@@ -1,0 +1,874 @@
+{
+  "document_id": "IND_0004",
+  "original_image": "data/indian_domain/clean\\IND_0004.jpg",
+  "total_regions": 47,
+  "lines": [
+    {
+      "line_id": "line_001",
+      "bbox": [
+        0,
+        40,
+        606,
+        86
+      ],
+      "line_text": "Medical MEDICAL COLLEGE HOSP",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0004_r006",
+          "bbox": [
+            0,
+            46,
+            88,
+            86
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "Medical"
+        },
+        {
+          "region_id": "IND_0004_r007",
+          "bbox": [
+            77,
+            40,
+            552,
+            85
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "MEDICAL COLLEGE HOSP"
+        },
+        {
+          "region_id": "IND_0004_r005",
+          "bbox": [
+            560,
+            59,
+            606,
+            69
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_002",
+      "bbox": [
+        132,
+        67,
+        606,
+        121
+      ],
+      "line_text": "University Road,Deralakatte,Mangal 575018 byNAC wKAC",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0004_r004",
+          "bbox": [
+            132,
+            67,
+            499,
+            95
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r001",
+          "bbox": [
+            162,
+            92,
+            469,
+            121
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "University Road,Deralakatte,Mangal 575018"
+        },
+        {
+          "region_id": "IND_0004_r002",
+          "bbox": [
+            233,
+            85,
+            402,
+            103
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "byNAC wKAC"
+        },
+        {
+          "region_id": "IND_0004_r003",
+          "bbox": [
+            574,
+            73,
+            606,
+            119
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_003",
+      "bbox": [
+        195,
+        111,
+        437,
+        136
+      ],
+      "line_text": "h.0624-2204668/2204669/2204570",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0004_r000",
+          "bbox": [
+            195,
+            111,
+            437,
+            136
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "h.0624-2204668/2204669/2204570"
+        }
+      ]
+    },
+    {
+      "line_id": "line_004",
+      "bbox": [
+        26,
+        154,
+        606,
+        199
+      ],
+      "line_text": "/M237 KHADAF 5593675/M237",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0004_r011",
+          "bbox": [
+            26,
+            154,
+            423,
+            188
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r010",
+          "bbox": [
+            467,
+            154,
+            606,
+            199
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "/M237 KHADAF"
+        },
+        {
+          "region_id": "IND_0004_r009",
+          "bbox": [
+            494,
+            154,
+            606,
+            169
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "5593675/M237"
+        }
+      ]
+    },
+    {
+      "line_id": "line_005",
+      "bbox": [
+        0,
+        187,
+        606,
+        281
+      ],
+      "line_text": "E/TIME 3-08-20262:56PM CLINICAL NOTES AND ADVICE CslB-Cardiolngy INVESTIGATION seand",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0004_r013",
+          "bbox": [
+            0,
+            202,
+            606,
+            281
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "E/TIME 3-08-20262:56PM CLINICAL NOTES AND ADVICE CslB-Cardiolngy INVESTIGATION seand"
+        },
+        {
+          "region_id": "IND_0004_r008",
+          "bbox": [
+            487,
+            187,
+            598,
+            199
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_006",
+      "bbox": [
+        518,
+        236,
+        606,
+        247
+      ],
+      "line_text": "INVESTGATO",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0004_r012",
+          "bbox": [
+            518,
+            236,
+            606,
+            247
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "INVESTGATO"
+        }
+      ]
+    },
+    {
+      "line_id": "line_007",
+      "bbox": [
+        28,
+        298,
+        606,
+        328
+      ],
+      "line_text": "Aovice: CBCRT",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0004_r015",
+          "bbox": [
+            28,
+            298,
+            122,
+            328
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Aovice:"
+        },
+        {
+          "region_id": "IND_0004_r014",
+          "bbox": [
+            478,
+            298,
+            606,
+            328
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "CBCRT"
+        }
+      ]
+    },
+    {
+      "line_id": "line_008",
+      "bbox": [
+        27,
+        345,
+        606,
+        380
+      ],
+      "line_text": "Tob.Ecospirin+5 Seaology.",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0004_r019",
+          "bbox": [
+            27,
+            345,
+            45,
+            380
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r017",
+          "bbox": [
+            79,
+            347,
+            287,
+            380
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Tob.Ecospirin+5"
+        },
+        {
+          "region_id": "IND_0004_r016",
+          "bbox": [
+            287,
+            356,
+            392,
+            373
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r018",
+          "bbox": [
+            477,
+            345,
+            606,
+            380
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Seaology."
+        }
+      ]
+    },
+    {
+      "line_id": "line_009",
+      "bbox": [
+        25,
+        385,
+        606,
+        420
+      ],
+      "line_text": "Tob licallog0",
+      "region_count": 5,
+      "regions": [
+        {
+          "region_id": "IND_0004_r024",
+          "bbox": [
+            25,
+            385,
+            43,
+            420
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r021",
+          "bbox": [
+            73,
+            396,
+            138,
+            418
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Tob"
+        },
+        {
+          "region_id": "IND_0004_r022",
+          "bbox": [
+            134,
+            395,
+            261,
+            420
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "licallog0"
+        },
+        {
+          "region_id": "IND_0004_r020",
+          "bbox": [
+            283,
+            400,
+            384,
+            420
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r023",
+          "bbox": [
+            477,
+            385,
+            606,
+            420
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_010",
+      "bbox": [
+        24,
+        427,
+        551,
+        468
+      ],
+      "line_text": "TabStrovasyo See",
+      "region_count": 6,
+      "regions": [
+        {
+          "region_id": "IND_0004_r030",
+          "bbox": [
+            24,
+            446,
+            42,
+            468
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r026",
+          "bbox": [
+            25,
+            427,
+            42,
+            445
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r029",
+          "bbox": [
+            74,
+            446,
+            269,
+            468
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "TabStrovasyo"
+        },
+        {
+          "region_id": "IND_0004_r027",
+          "bbox": [
+            283,
+            448,
+            383,
+            468
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r025",
+          "bbox": [
+            477,
+            427,
+            551,
+            445
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "See"
+        },
+        {
+          "region_id": "IND_0004_r028",
+          "bbox": [
+            478,
+            446,
+            495,
+            468
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_011",
+      "bbox": [
+        23,
+        490,
+        606,
+        524
+      ],
+      "line_text": "Inj.Fondaylo.5s seog",
+      "region_count": 4,
+      "regions": [
+        {
+          "region_id": "IND_0004_r034",
+          "bbox": [
+            23,
+            490,
+            40,
+            524
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r033",
+          "bbox": [
+            72,
+            490,
+            316,
+            524
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Inj.Fondaylo.5s"
+        },
+        {
+          "region_id": "IND_0004_r031",
+          "bbox": [
+            317,
+            493,
+            412,
+            512
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r032",
+          "bbox": [
+            465,
+            490,
+            606,
+            524
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "seog"
+        }
+      ]
+    },
+    {
+      "line_id": "line_012",
+      "bbox": [
+        22,
+        543,
+        495,
+        569
+      ],
+      "line_text": "hNitrocontind6",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0004_r037",
+          "bbox": [
+            22,
+            543,
+            39,
+            569
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r036",
+          "bbox": [
+            69,
+            543,
+            411,
+            569
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "hNitrocontind6"
+        },
+        {
+          "region_id": "IND_0004_r035",
+          "bbox": [
+            478,
+            543,
+            495,
+            569
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_013",
+      "bbox": [
+        20,
+        603,
+        495,
+        627
+      ],
+      "line_text": "PlancAy",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0004_r039",
+          "bbox": [
+            20,
+            603,
+            159,
+            627
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "PlancAy"
+        },
+        {
+          "region_id": "IND_0004_r038",
+          "bbox": [
+            478,
+            603,
+            495,
+            627
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_014",
+      "bbox": [
+        19,
+        629,
+        495,
+        640
+      ],
+      "line_text": "",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0004_r041",
+          "bbox": [
+            19,
+            629,
+            173,
+            640
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r040",
+          "bbox": [
+            478,
+            629,
+            495,
+            640
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_015",
+      "bbox": [
+        0,
+        848,
+        606,
+        887
+      ],
+      "line_text": "llcable):At admission relating to Care Plan/Care Plan Changes/Betore & After S Me",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0004_r042",
+          "bbox": [
+            0,
+            855,
+            606,
+            887
+          ],
+          "region_type": "PRINTED",
+          "candidate_text": "llcable):At admission relating to Care Plan/Care Plan Changes/Betore & After S Me"
+        },
+        {
+          "region_id": "IND_0004_r043",
+          "bbox": [
+            2,
+            848,
+            606,
+            857
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_016",
+      "bbox": [
+        0,
+        930,
+        606,
+        959
+      ],
+      "line_text": "Signature of Doctor Name & Signature of Patient/Patient Party Interpreter Name & Sign",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0004_r046",
+          "bbox": [
+            0,
+            930,
+            606,
+            959
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Signature of Doctor Name & Signature of Patient/Patient Party Interpreter Name & Sign"
+        },
+        {
+          "region_id": "IND_0004_r045",
+          "bbox": [
+            0,
+            936,
+            122,
+            948
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0004_r044",
+          "bbox": [
+            475,
+            940,
+            606,
+            952
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    }
+  ],
+  "medicines": [
+    {
+      "ocr_text": "h.0624-2204668/2204669/2204570",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9422473907470703
+    },
+    {
+      "ocr_text": "University Road,Deralakatte,Mangal 575018",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.949305534362793
+    },
+    {
+      "ocr_text": "byNAC wKAC",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5286308526992798
+    },
+    {
+      "ocr_text": "Medical",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9921160936355591
+    },
+    {
+      "ocr_text": "MEDICAL COLLEGE HOSP",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9435132741928101
+    },
+    {
+      "ocr_text": "5593675/M237",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9848781228065491
+    },
+    {
+      "ocr_text": "/M237 KHADAF",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8683834075927734
+    },
+    {
+      "ocr_text": "INVESTGATO",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8628695607185364
+    },
+    {
+      "ocr_text": "E/TIME 3-08-20262:56PM CLINICAL NOTES AND ADVICE CslB-Cardiolngy INVESTIGATION seand",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8802606960137686
+    },
+    {
+      "ocr_text": "CBCRT",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.88664710521698
+    },
+    {
+      "ocr_text": "Aovice:",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9475823640823364
+    },
+    {
+      "ocr_text": "Tob.Ecospirin+5",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9254065155982971
+    },
+    {
+      "ocr_text": "Seaology.",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.726915180683136
+    },
+    {
+      "ocr_text": "Tob",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8579921126365662
+    },
+    {
+      "ocr_text": "licallog0",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7869042754173279
+    },
+    {
+      "ocr_text": "See",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5502459406852722
+    },
+    {
+      "ocr_text": "TabStrovasyo",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7776034474372864
+    },
+    {
+      "ocr_text": "seog",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.5407947301864624
+    },
+    {
+      "ocr_text": "Inj.Fondaylo.5s",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7586363554000854
+    },
+    {
+      "ocr_text": "hNitrocontind6",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.737325131893158
+    },
+    {
+      "ocr_text": "PlancAy",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8134570717811584
+    },
+    {
+      "ocr_text": "llcable):At admission relating to Care Plan/Care Plan Changes/Betore & After S Me",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8442048728466034
+    },
+    {
+      "ocr_text": "Signature of Doctor Name & Signature of Patient/Patient Party Interpreter Name & Sign",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.9184708197911581
+    }
+  ],
+  "cost_layer": "PRICE_DATA_UNAVAILABLE",
+  "pharmacy_layer": "PHARMACY_DATA_UNAVAILABLE"
+}

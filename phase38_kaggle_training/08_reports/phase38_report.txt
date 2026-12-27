@@ -1,0 +1,18 @@
+Dataset source: Phase 36
+Original TRAIN count: 1892
+Augmented TRAIN count: 1892
+Final TRAIN count: 3784
+TEST count: 551
+GPU environment: BLOCKED
+Smoke-test results: BLOCKED (NO CUDA)
+TrOCR training results: BLOCKED
+CRNN+CTC training results: BLOCKED
+GLM-OCR readiness: NOT_SUPPORTED
+PP-OCRv5 readiness: BLOCKED_MISSING_LABELS
+Donut readiness: BLOCKED_MISSING_STRUCTURED_TARGETS
+Test metrics: N/A
+Failures: Environment Error - No CUDA
+Unseen validation: NOT_AVAILABLE
+Comparison: N/A
+Exact configurations: None
+Limitations: Missing GPU

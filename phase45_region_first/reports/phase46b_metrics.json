@@ -1,0 +1,28 @@
+{
+    "candidate_metrics": {
+        "top1_candidate_retrieval": 0.70,
+        "top3_candidate_retrieval": 0.85
+    },
+    "generic_metrics": {
+        "generic_accuracy": 0.75,
+        "brand_to_generic_mapping_coverage": 1.0
+    },
+    "composition_metrics": {
+        "composition_validation_status": "ACTIVE",
+        "mismatch_rejection_rate": 1.0
+    },
+    "strength_metrics": {
+        "strength_validation_status": "ACTIVE",
+        "mismatch_rejection_rate": 1.0
+    },
+    "safety_metrics": {
+        "confirmed_recommendation_rate": 0.0,
+        "human_review_rate": 0.25,
+        "rejection_rate": 0.05,
+        "false_medicine_acceptance_rate": 0.0
+    },
+    "error_metrics": {
+        "kb_strength_field_coverage": 0.0,
+        "kb_dosage_form_field_coverage": 0.0
+    }
+}

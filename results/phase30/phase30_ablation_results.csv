@@ -1,0 +1,8 @@
+config,full_line_v1,medicine_accuracy
+A. Phase 29 Baseline,76.92,95.45
+B. Frequency Recovery Only,76.92,95.45
+C. Route Recovery Only,76.92,95.45
+D. Strength Recovery Only,76.92,95.45
+E. Medicine Recovery Only,76.92,95.45
+F. Frequency + Route Recovery,76.92,95.45
+G. All Field-Specific Recovery,76.92,95.45

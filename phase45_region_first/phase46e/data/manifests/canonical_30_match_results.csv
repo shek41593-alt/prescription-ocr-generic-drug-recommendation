@@ -1,0 +1,31 @@
+existing_brand,candidate_brand,match_status,matched_records_count
+Neomycin,Neomycin Sulphate 350mg Cream,STRONG_MATCH_REQUIRES_VALIDATION,2
+Meropenem,NONE,NO_MATCH,0
+Vitapain K,NONE,NO_MATCH,0
+PAN,Angispan - TR 2.5mg Capsule,STRONG_MATCH_REQUIRES_VALIDATION,3759
+Emeset,Emeset 4 Tablet,STRONG_MATCH_REQUIRES_VALIDATION,9
+Buscopan,Buscopan 10mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,4
+Normal Saline,Normal Saline Infusion,STRONG_MATCH_REQUIRES_VALIDATION,9
+Ringer Lactate,RINGER LACTATE SOLUTION,STRONG_MATCH_REQUIRES_VALIDATION,12
+Dilnip,Dilnip 10 Tablet,STRONG_MATCH_REQUIRES_VALIDATION,11
+Dytor,Dytor 10 Tablet,STRONG_MATCH_REQUIRES_VALIDATION,13
+Aldactone,Aldactone Tablet,STRONG_MATCH_REQUIRES_VALIDATION,8
+Moxon,Amoxon 500mg Capsule,STRONG_MATCH_REQUIRES_VALIDATION,10
+Acidose,Acidose 500mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,4
+Ondem,Jondem 4mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,15
+Paracetamol,DR Best Paracetamol 250 Oral Suspension,STRONG_MATCH_REQUIRES_VALIDATION,36
+Amoxicillin,NONE,NO_MATCH,0
+Azithromycin,DavaIndia Azithromycin 500mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,7
+Cetirizine,Cetirizine 10mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,18
+Levocetirizine,DavaIndia Levocetirizine 5mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,11
+Pantoprazole,DavaIndia Pantoprazole 40mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,13
+Omeprazole,DavaIndia Levosulpiride+Esomeprazole 75mg/40mg Capsule SR,STRONG_MATCH_REQUIRES_VALIDATION,14
+Metformin,Danavish Gliclazide+Metformin 80mg/500mg Tablet MR,STRONG_MATCH_REQUIRES_VALIDATION,72
+Ibuprofen,NONE,NO_MATCH,0
+Diclofenac,Diclofenac Sodium  Injection,STRONG_MATCH_REQUIRES_VALIDATION,20
+Amlodipine,DavaIndia Amlodipine+Atenolol 5mg/25mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,51
+Ciprofloxacin,Ciprofloxacin Usp 200mg Infusion,STRONG_MATCH_REQUIRES_VALIDATION,3
+Doxycycline,Omega Doxycycline 100mg Capsule,STRONG_MATCH_REQUIRES_VALIDATION,1
+Montelukast,DavaIndia Levocetirizine+Montelukast 5mg/10mg Tablet,STRONG_MATCH_REQUIRES_VALIDATION,14
+Domperidone,DavaIndia Domperidone+Rabeprazole 30mg/20mg Capsule SR,STRONG_MATCH_REQUIRES_VALIDATION,17
+Rabeprazole,DavaIndia Domperidone+Rabeprazole 30mg/20mg Capsule SR,STRONG_MATCH_REQUIRES_VALIDATION,11

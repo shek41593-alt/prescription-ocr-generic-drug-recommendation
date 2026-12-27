@@ -1,0 +1,39 @@
+{
+  "external_prescription": "test_images/prescription_03.jpg",
+  "total_regions": 12,
+  "handwritten_lines": 12,
+  "processed_lines": 12,
+  "timeout_lines": 0,
+  "extracted_medicine_lines": [
+    {
+      "line_id": "line_003",
+      "raw_ocr": "Neo mycin-5",
+      "normalized_ocr": "neo mycin-5",
+      "candidate": "Neo-Mercazole 5 Tablet",
+      "generic": "Carbimazole (5mg)",
+      "confidence": 0.453,
+      "status": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true
+    },
+    {
+      "line_id": "line_006",
+      "raw_ocr": "tab atcomine tab uriguard",
+      "normalized_ocr": "tab atcomine tab uriguard",
+      "candidate": "O-Tab 200mg Tablet",
+      "generic": "Ofloxacin (200mg)",
+      "confidence": 0.4186,
+      "status": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true
+    },
+    {
+      "line_id": "line_007",
+      "raw_ocr": "of 40mg",
+      "normalized_ocr": "of 40mg",
+      "candidate": "Liofen 40mg Capsule XL",
+      "generic": "Baclofen (40mg)",
+      "confidence": 0.6364,
+      "status": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true
+    }
+  ]
+}

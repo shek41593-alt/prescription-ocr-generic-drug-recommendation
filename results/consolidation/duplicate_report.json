@@ -1,0 +1,48 @@
+{
+    "exact_duplicate_groups": {
+        "2feae956a5c9a031f74cec60c2f2fa778534068c5f192335bcd93b60a81300ba": [
+            "REC_0158",
+            "REC_1846"
+        ],
+        "2cdbae4aaa63d80f9adbd62a95c2c0f1dae4493ec7c0e027f1c7131da52347b2": [
+            "REC_0188",
+            "REC_0266",
+            "REC_0381",
+            "REC_0444",
+            "REC_0817",
+            "REC_0829",
+            "REC_0900",
+            "REC_1261",
+            "REC_1286",
+            "REC_1330",
+            "REC_1392",
+            "REC_1411",
+            "REC_1536",
+            "REC_1577",
+            "REC_1623",
+            "REC_1642",
+            "REC_2007",
+            "REC_2214",
+            "REC_2459"
+        ],
+        "70933be5160e9d3ecf4925848e5cc9e1025bebca322d269612f2d75d6cbfc38d": [
+            "REC_1654",
+            "REC_1918"
+        ],
+        "c269643e7f70fbc4d5c5dd2fc1a2b549e2fd75d8dc4cd630a1b8d9c96ff20aab": [
+            "MED_PRES_114.jpg",
+            "MED_PRES_83.jpg"
+        ],
+        "29e6e0daebfc57c0ebb5e56d37513a9b79c72b94d763aa0b820596dc8e112bcf": [
+            "MED_PRES_41.jpg",
+            "MED_PRES_70.jpg"
+        ],
+        "736591e9de94f4f2bcbe1981166a4036a58f4881d6b428e57645e6d9a552a95f": [
+            "MED_PRES_61.jpg",
+            "MED_PRES_94.jpg"
+        ]
+    },
+    "exact_duplicate_images": 29,
+    "near_duplicate_groups": {},
+    "near_duplicate_images": 0
+}

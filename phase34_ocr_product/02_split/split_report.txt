@@ -1,0 +1,116 @@
+============================================================
+PHASE 34 FINAL 80/20 SPLIT REPORT
+============================================================
+
+Master dataset:
+2334
+
+Random seed:
+42
+
+------------------------------------------------------------
+FINAL SPLIT
+------------------------------------------------------------
+
+Training:
+1867
+
+Testing:
+467
+
+Training percentage:
+79.99% approximately
+
+Testing percentage:
+20.01% approximately
+
+------------------------------------------------------------
+PROTECTED TEST
+------------------------------------------------------------
+
+Protected records:
+32
+
+Additional test records:
+435
+
+Total test:
+467
+
+------------------------------------------------------------
+DOMAIN DISTRIBUTION
+------------------------------------------------------------
+
+Indian train:
+67
+
+Indian test:
+51
+
+Non-Indian train:
+1800
+
+Non-Indian test:
+416
+
+------------------------------------------------------------
+SOURCE DISTRIBUTION
+------------------------------------------------------------
+
+UNKNOWN: 2334
+
+------------------------------------------------------------
+LEAKAGE CHECK
+------------------------------------------------------------
+
+Train/test overlap:
+0
+
+Cross-split prescription groups:
+0
+
+Cross-split exact duplicates:
+0
+
+Cross-split derived prescription images:
+0
+
+------------------------------------------------------------
+DATA INTEGRITY
+------------------------------------------------------------
+
+Missing samples:
+0
+
+Duplicate assignments:
+0
+
+Broken references:
+0
+
+Protected test violations:
+0
+
+------------------------------------------------------------
+AUGMENTATION
+------------------------------------------------------------
+
+Performed:
+NO
+
+------------------------------------------------------------
+MODEL TRAINING
+------------------------------------------------------------
+
+Performed:
+NO
+
+------------------------------------------------------------
+FINAL STATUS
+------------------------------------------------------------
+
+Phase-34 80/20 prescription-level split successfully created.
+
+Next phase:
+TRAIN-ONLY AUGMENTATION AND MODEL-SPECIFIC DATA PREPARATION.
+============================================================

@@ -1,0 +1,6 @@
+{
+  "HANDWRITTEN": 0,
+  "MIXED": 1,
+  "OTHER": 2,
+  "PRINTED": 3
+}

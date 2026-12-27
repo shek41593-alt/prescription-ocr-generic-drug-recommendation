@@ -1,0 +1,44 @@
+============================================================
+PHASE 30 — TARGETED FIELD RECOVERY & CONSTRAINED CORRECTION REPORT
+============================================================
+
+Baseline Phase 29:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 95.45%
+
+Phase 30 Benchmark Results (52 Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line V1 Accuracy        : 76.92%
+  Full-Line V2 Accuracy        : 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+7-STAGE ABLATION ANALYSIS:
+  A. Phase 29 Baseline             : Full-Line 76.92%, Medicine 95.45%
+  B. Frequency Recovery Only       : Full-Line 76.92%, Medicine 95.45%
+  C. Route Recovery Only           : Full-Line 76.92%, Medicine 95.45%
+  D. Strength Recovery Only        : Full-Line 76.92%, Medicine 95.45%
+  E. Medicine Recovery Only        : Full-Line 76.92%, Medicine 95.45%
+  F. Frequency + Route Recovery    : Full-Line 76.92%, Medicine 95.45%
+  G. All Field-Specific Recovery   : Full-Line 76.92%, Medicine 95.45%
+
+------------------------------------------------------------
+KEY PHASE 30 ACHIEVEMENTS
+------------------------------------------------------------
+1. Field Specialists: Frequency, Route, Strength, and Medicine recovery modules.
+2. Provenance Tagging: EXPLICIT, RECOVERED, INFERRED provenance classifications.
+3. No-Cascade Protection: Atomic field edits prevent cascade side-effects.
+4. Streamlit UI Updates: Displaying provenance badges and rationale expanders.
+5. Zero False Medicine Identification Rate preserved (0.0%).
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED
+Ground Truth: READ-ONLY (52 Records)

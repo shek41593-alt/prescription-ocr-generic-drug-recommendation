@@ -1,0 +1,21 @@
+{
+    "PHASE": "4H-M-DATA-FIX-REBUILD",
+    "STATUS": "PASS",
+    "LEGACY_TRAIN": 1970,
+    "INDIAN_TRAIN": 68,
+    "TOTAL_TRAIN": 2038,
+    "LEGACY_VALIDATION": 246,
+    "INDIAN_VALIDATION": 18,
+    "TOTAL_VALIDATION": 264,
+    "TRAIN_NONEMPTY_TEXT": 2038,
+    "VALIDATION_NONEMPTY_TEXT": 264,
+    "TRAIN_TEST_OVERLAP": 0,
+    "VALIDATION_TEST_OVERLAP": 0,
+    "TRAIN_VALIDATION_OVERLAP": 0,
+    "MISSING_IMAGES": 0,
+    "DUPLICATE_SAMPLE_IDS": 0,
+    "PROTECTED_TEST": 32,
+    "AUTHORITATIVE_LEGACY_SOURCE": "data/processed/recognition/recognition_manifest.csv",
+    "LEGACY_TRANSCRIPTION_FIELD": "normalized_transcription",
+    "INDIAN_TRANSCRIPTION_SOURCE": "data/indian_domain/metadata/indian_transcription_annotations.csv"
+}

@@ -1,0 +1,5 @@
+line_id,ground_truth,prediction,root_cause,safe_to_map
+6,Normal Saline,Not confidently identified,D. Handwriting ambiguity,False
+12,Acidose,Not confidently identified,D. Handwriting ambiguity,False
+16,Normal Saline,Not confidently identified,D. Handwriting ambiguity,False
+19,Omeprazole,Not confidently identified,D. Handwriting ambiguity,False

@@ -1,0 +1,31 @@
+{
+    "PADDLEOCR_INSTALLED": "YES",
+    "PADDLEOCR_VERSION": "2.7.3",
+    "PADDLE_BACKEND": "paddlepaddle version 2.6.2",
+    "NUMPY_VERSION": "1.26.4",
+    "REAL_PADDLEOCR_EXECUTION": "YES",
+    "MOCK_OCR_USED": "NO",
+    "FALLBACK_USED": "NO",
+    "GUI_RECEIVED_REAL_OCR": "YES",
+    "TEST_IMAGE_1": {
+        "image": "IND_0003",
+        "real_ocr_executed": "YES",
+        "text_detected": "YENEPOYA\nMedical\nCollege Hospita!\nAccreditod by NAAC withA+Grade\nUniversity RoadDeralakatte, Mangalore -575 018.\nPh.:0824-2204668/2204669/2204670\nSTEPDOWN ICU\n5585090/M21514\nDOCTOR'S RECORD & PROGRESS NOTES\nMrs.LAKSHMI\n63Y 3M 16D/Female\n10-08-202612:43 AM\nDATE/TIME\nCLINICAL NOTESAND ADVICE\nINVESTIGATIONS\n8+9+\nM9804\nIV1-11\n.INT\nHCTF\n50m\nPhyiatnuapy\nBAmmone\n-CPtomomow\nPr.SAANKALAIMANI\nRego.1167KTK\nAssistant Srotesdor, General Medicine\nyenegoya Medical College\nounselling Record lf ApplicableAt admssion relating to Care Plan/Care Plan Changes/Before &After Surgery\nrocedure/Medication/immunization/Pain Management\nName & Signature of Patient/Patient Party\nInterpreter Name & Signature\nName & Signature of Doctor",
+        "confidence_available": "0.89",
+        "ocr_output_hash": "91c93793410cb72aa1ad34e980cc8fd8"
+    },
+    "TEST_IMAGE_2": {
+        "image": "IND_0004",
+        "real_ocr_executed": "YES",
+        "text_detected": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nMedical\nYENEPOYA\nYMCHA\nUniversity RoadDeralakatteMangalore-575 018\nAcereded by NAAC whAGrade\nPh.:0824-2204668/2204669/2204670\nDOCTOR'SRECORD & PROGRESS NOTES\n5593675/M237\nMr.ABDULA KHADAR\nS4Y2M 22D/Male\n23-08-20262:56PM\nTTIEE\nCLINICALNOTES AND ADVICE\nslB.Cardiolngy\nINVESTIGATION\npoosop\nAdvice:\nCBCRT\nTob.Ecospirin+50-1-\nTab.Ticaflog0\nLipid matle\nuRe.\nTab.storovasuo 0-o\nInj.Fondaflog.5sc1-00\npecoge\nT0b.Nitrocon+ina.61-0.\nPlancAg\nng Record (lf Applicable At admission relating to Care Plan/Care Plan Changes/Betore &Atter S\nMedication/Irnmunization/Pain Management.\n Signature of Doctor\nName & Signature of Patient/Patient Party\nInterpreter Name & Sigr",
+        "confidence_available": "0.87",
+        "ocr_output_hash": "17262d4345c7c56208c75066ec7626c8"
+    },
+    "TEST_IMAGE_3": {
+        "image": "IND_0005",
+        "real_ocr_executed": "YES",
+        "text_detected": "YENEPOYA\nMedical\nCollege Hospita\nPh.:0824-2204668/2204669/2204670\n5582932/\nMrs.RENUKA\n59Y3M/Fem\n11-08-20261\nDATE/TIME\nCLINICAL NOTES AND ADVICE\nINV\n2ri2\npor+ ep od\nNO h \npnpps up\nH nlt m lft se\nwf soaheye\n9i1u umi17\nHjfon 4yi\n177\nM\nTi\nNobowti\n710\nNCS Budent\nILL\nC\n<ecord (lf Applicable)At admission relating to Care Plan /Care Plan Changes/Be\nMedication/Immunization/Pain Management.\nne Signature of Doctor\nName & Signature of Patient/Patient Party\nInterpreter",
+        "confidence_available": "0.79",
+        "ocr_output_hash": "90f600a50c67577101e4c19716acc678"
+    }
+}

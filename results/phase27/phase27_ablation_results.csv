@@ -1,0 +1,7 @@
+config,full_line_accuracy,medicine_accuracy
+A. Phase 26 Baseline,76.92,95.45
+B. Adaptive Multi-Crop Only,76.92,95.45
+C. Field-Specific Resolvers,76.92,95.45
+D. Adaptive + Field-Specific,76.92,95.45
+E. Adaptive + Targeted Vision,76.92,95.45
+F. Complete Phase 27 Pipeline,76.92,95.45

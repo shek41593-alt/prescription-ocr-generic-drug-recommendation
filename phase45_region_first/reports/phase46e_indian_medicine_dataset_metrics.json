@@ -1,0 +1,20 @@
+{
+  "dataset_source": "https://github.com/junioralive/Indian-Medicine-Dataset",
+  "source_files": 1,
+  "raw_records": 253973,
+  "valid_records": 253973,
+  "unique_products": 249345,
+  "duplicates_count": 0,
+  "brand_coverage": 1.0,
+  "generic_coverage": 1.0,
+  "composition_coverage": 1.0,
+  "strength_coverage": 0.9238,
+  "dosage_form_coverage": 0.9531,
+  "pack_size_coverage": 1.0,
+  "manufacturer_coverage": 1.0,
+  "inr_price_coverage": 1.0,
+  "foreign_currency_excluded": 0,
+  "canonical_30_match_rate": 0.8667,
+  "equivalence_ready_count": 230254,
+  "price_comparison_ready_count": 253969
+}

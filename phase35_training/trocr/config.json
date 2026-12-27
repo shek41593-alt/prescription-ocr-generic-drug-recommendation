@@ -1,0 +1,26 @@
+{
+    "model": "microsoft/trocr-base-handwritten",
+    "status": "BLOCKED_NO_GPU",
+    "planned_config": {
+        "model": "microsoft/trocr-base-handwritten",
+        "image_size": 384,
+        "max_target_length": 512,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 8,
+        "learning_rate": 5e-05,
+        "num_epochs": 5,
+        "warmup_steps": 100,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "mixed_precision": "fp16",
+        "seed": 42,
+        "optimizer": "AdamW",
+        "scheduler": "linear_with_warmup"
+    },
+    "train_manifest": "E:\\Trocr\\phase34_ocr_product\\04_models\\trocr\\train_manifest.csv",
+    "test_manifest": "E:\\Trocr\\phase34_ocr_product\\02_split\\test.csv",
+    "epochs_completed": 0,
+    "best_checkpoint": null,
+    "training_loss": null,
+    "blocker": "PyTorch is CPU-only build. No CUDA GPU detected. Phase 35 GPU training CANNOT proceed."
+}

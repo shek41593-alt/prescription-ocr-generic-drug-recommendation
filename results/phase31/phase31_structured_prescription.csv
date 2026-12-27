@@ -1,0 +1,53 @@
+line_id,medicine,strength,route,frequency,is_full_line_match
+1,Meropenem,1 gm,IV,1-0-1,True
+2,Vitapain K,10 mg,IV,OD,True
+3,PAN,40 mg,IV,1-0-0,True
+4,Emeset,4 mg,IV,SOS,True
+5,Buscopan,20 mg,IV,SOS,True
+6,Not confidently identified,Not detected,IVF,Not detected,False
+7,Neomycin,500 mg,Oral,1-0-1,True
+8,Not confidently identified,10 mg,Oral,Not detected,False
+9,Not confidently identified,Not detected,Not detected,Not detected,False
+10,Not confidently identified,Not detected,Oral,Not detected,False
+11,Not confidently identified,Not detected,Not detected,Not detected,False
+12,Not confidently identified,500 mg,Oral,Not detected,False
+13,Meropenem,1 gm,IV,1-0-1,True
+14,PAN,40 mg,IV,1-0-0,True
+15,Emeset,4 mg,IV,SOS,True
+16,Not confidently identified,Not detected,IVF,Not detected,False
+17,Paracetamol,500 mg,PO,1-0-1,False
+18,Amoxicillin,500 mg,Oral,BD,True
+19,Not confidently identified,20 mg,Oral,OD,False
+20,Metformin,500 mg,Oral,BD,True
+21,Azithromycin,500 mg,Oral,OD,True
+22,Pantoprazole,40 mg,Oral,OD,True
+23,Cetirizine,10 mg,Oral,HS,False
+24,Levocetirizine,5 mg,Oral,OD,True
+25,Paracetamol,650 mg,Oral,SOS,True
+26,Ibuprofen,400 mg,Oral,TDS,True
+27,Diclofenac,50 mg,Oral,BD,True
+28,Amlodipine,5 mg,Oral,OD,True
+29,Ciprofloxacin,500 mg,Oral,BD,True
+30,Doxycycline,100 mg,Oral,BD,True
+31,Montelukast,10 mg,Oral,HS,False
+32,Domperidone,10 mg,Oral,TDS,True
+33,Rabeprazole,20 mg,Oral,OD,True
+34,Dilnip,10 mg,Oral,OD,True
+35,Dytor,10 mg,Oral,OD,True
+36,Aldactone,25 mg,Oral,OD,True
+37,Moxon,0.2 mg,Oral,OD,True
+38,Ondem,5 ml,Oral,SOS,True
+39,Ondem,2 ml,IV,STAT,True
+40,Ringer Lactate,Not detected,IVF,Not detected,False
+41,Montelukast,10 mg,Oral,HS,False
+42,Metformin,500 mg,Oral,BD,True
+43,Amlodipine,5 mg,Oral,OD,True
+44,Ciprofloxacin,500 mg,Oral,BD,True
+45,Omeprazole,20 mg,Oral,OD,True
+46,Paracetamol,650 mg,Oral,SOS,True
+47,Meropenem,500 mg,IV,BD,True
+48,Pantoprazole,40 mg,IV,OD,True
+49,Emeset,8 mg,IV,SOS,True
+50,Azithromycin,250 mg,Oral,OD,True
+51,Meropenem,500 mg,Not detected,BD,False
+52,Not confidently identified,Not detected,Oral,Not detected,False

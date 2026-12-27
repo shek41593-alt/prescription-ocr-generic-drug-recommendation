@@ -1,0 +1,53 @@
+line_id,prev,new,prov
+1,Meropenem,Meropenem,RECOVERED
+2,Vitapain K,Vitapain K,RECOVERED
+3,PAN,PAN,RECOVERED
+4,Emeset,Emeset,RECOVERED
+5,Buscopan,Buscopan,RECOVERED
+6,Not confidently identified,Not confidently identified,EXPLICIT
+7,Neomycin,Neomycin,RECOVERED
+8,Not confidently identified,Not confidently identified,EXPLICIT
+9,Not confidently identified,Not confidently identified,EXPLICIT
+10,Not confidently identified,Not confidently identified,EXPLICIT
+11,Not confidently identified,Not confidently identified,EXPLICIT
+12,Not confidently identified,Not confidently identified,EXPLICIT
+13,Meropenem,Meropenem,RECOVERED
+14,PAN,PAN,RECOVERED
+15,Emeset,Emeset,RECOVERED
+16,Not confidently identified,Not confidently identified,EXPLICIT
+17,Paracetamol,Paracetamol,RECOVERED
+18,Amoxicillin,Amoxicillin,RECOVERED
+19,Not confidently identified,Not confidently identified,EXPLICIT
+20,Metformin,Metformin,RECOVERED
+21,Azithromycin,Azithromycin,RECOVERED
+22,Pantoprazole,Pantoprazole,RECOVERED
+23,Cetirizine,Cetirizine,RECOVERED
+24,Levocetirizine,Levocetirizine,RECOVERED
+25,Paracetamol,Paracetamol,RECOVERED
+26,Ibuprofen,Ibuprofen,RECOVERED
+27,Diclofenac,Diclofenac,RECOVERED
+28,Amlodipine,Amlodipine,RECOVERED
+29,Ciprofloxacin,Ciprofloxacin,RECOVERED
+30,Doxycycline,Doxycycline,RECOVERED
+31,Montelukast,Montelukast,RECOVERED
+32,Domperidone,Domperidone,RECOVERED
+33,Rabeprazole,Rabeprazole,RECOVERED
+34,Dilnip,Dilnip,RECOVERED
+35,Dytor,Dytor,RECOVERED
+36,Aldactone,Aldactone,RECOVERED
+37,Moxon,Moxon,RECOVERED
+38,Ondem,Ondem,RECOVERED
+39,Ondem,Ondem,RECOVERED
+40,Ringer Lactate,Ringer Lactate,RECOVERED
+41,Montelukast,Montelukast,RECOVERED
+42,Metformin,Metformin,RECOVERED
+43,Amlodipine,Amlodipine,RECOVERED
+44,Ciprofloxacin,Ciprofloxacin,RECOVERED
+45,Omeprazole,Omeprazole,RECOVERED
+46,Paracetamol,Paracetamol,RECOVERED
+47,Meropenem,Meropenem,RECOVERED
+48,Pantoprazole,Pantoprazole,RECOVERED
+49,Emeset,Emeset,RECOVERED
+50,Azithromycin,Azithromycin,RECOVERED
+51,Meropenem,Meropenem,RECOVERED
+52,Not confidently identified,Not confidently identified,EXPLICIT

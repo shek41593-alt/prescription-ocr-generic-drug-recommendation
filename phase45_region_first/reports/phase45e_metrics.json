@@ -1,0 +1,8 @@
+{
+  "total_prescriptions": 5,
+  "total_regions_detected": 417,
+  "handwritten_regions": 110,
+  "printed_regions": 112,
+  "mixed_regions": 2,
+  "paddle_predictions_count": 222
+}

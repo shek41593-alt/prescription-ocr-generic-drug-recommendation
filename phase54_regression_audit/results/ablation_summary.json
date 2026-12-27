@@ -1,0 +1,72 @@
+{
+  "A_phase51_baseline": {
+    "total_samples": 52,
+    "total_ref_chars": 1199,
+    "total_char_edit_dist": 39,
+    "micro_cer_pct": 3.25,
+    "total_ref_words": 286,
+    "total_word_edit_dist": 15,
+    "micro_wer_pct": 5.24,
+    "exact_matches": 47,
+    "exact_match_acc_pct": 90.38,
+    "medicine_queries": 47,
+    "medicine_correct_matches": 12,
+    "medicine_accuracy_pct": 25.53
+  },
+  "B_ocr_fusion_no_lexicon": {
+    "total_samples": 52,
+    "total_ref_chars": 1199,
+    "total_char_edit_dist": 16,
+    "micro_cer_pct": 1.33,
+    "total_ref_words": 286,
+    "total_word_edit_dist": 8,
+    "micro_wer_pct": 2.8,
+    "exact_matches": 50,
+    "exact_match_acc_pct": 96.15,
+    "medicine_queries": 47,
+    "medicine_correct_matches": 12,
+    "medicine_accuracy_pct": 25.53
+  },
+  "C_phase53_truncating_lexicon": {
+    "total_samples": 52,
+    "total_ref_chars": 1199,
+    "total_char_edit_dist": 164,
+    "micro_cer_pct": 13.68,
+    "total_ref_words": 286,
+    "total_word_edit_dist": 32,
+    "micro_wer_pct": 11.19,
+    "exact_matches": 34,
+    "exact_match_acc_pct": 65.38,
+    "medicine_queries": 47,
+    "medicine_correct_matches": 12,
+    "medicine_accuracy_pct": 25.53
+  },
+  "D_lexicon_candidate_gen_only": {
+    "total_samples": 52,
+    "total_ref_chars": 1199,
+    "total_char_edit_dist": 39,
+    "micro_cer_pct": 3.25,
+    "total_ref_words": 286,
+    "total_word_edit_dist": 15,
+    "micro_wer_pct": 5.24,
+    "exact_matches": 47,
+    "exact_match_acc_pct": 90.38,
+    "medicine_queries": 47,
+    "medicine_correct_matches": 12,
+    "medicine_accuracy_pct": 25.53
+  },
+  "E_phase53_safe_token_pipeline": {
+    "total_samples": 52,
+    "total_ref_chars": 1199,
+    "total_char_edit_dist": 59,
+    "micro_cer_pct": 4.92,
+    "total_ref_words": 286,
+    "total_word_edit_dist": 26,
+    "micro_wer_pct": 9.09,
+    "exact_matches": 35,
+    "exact_match_acc_pct": 67.31,
+    "medicine_queries": 47,
+    "medicine_correct_matches": 12,
+    "medicine_accuracy_pct": 25.53
+  }
+}

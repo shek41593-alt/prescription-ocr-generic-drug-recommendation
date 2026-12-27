@@ -1,0 +1,14 @@
+line_id,raw_ocr,gt_medicine,pred_medicine,gt_generic,pred_generic,gt_strength,pred_strength,gt_route,pred_route,gt_frequency,pred_frequency,status_match
+1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem,Meropenem,Meropenem,1 gm,1 gm,IV,IV,1-0-1,1-0-1,True
+2,Inj. Vitapain K 10 mg OD,Vitapain K,Vitapain K,Phytonadione,Phytonadione (Vitamin K),10 mg,10 mg,Not detected,Not detected,1-0-0,OD,True
+3,Inj. PAN 40 mg IV 1-0-0,PAN,PAN,Pantoprazole,Pantoprazole,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True
+4,Inj. Emeset 4 mg IV SOS,Emeset,Emeset,Ondansetron,Ondansetron,4 mg,4 mg,IV,IV,SOS,SOS,True
+5,Inj. Buscopan 20 mg IV SOS,Buscopan,Buscopan,Hyoscine butylbromide,Hyoscine butylbromide,20 mg,20 mg,IV,IV,SOS,SOS,True
+6,IVF NS @ 75 ml/hr,Normal Saline,Normal Saline,Normal Saline,Normal Saline,Not detected,Not detected,IV,IV,Not detected,Not detected,True
+7,Tab Neo mycin 500mg 1-0-1,Neomycin,Neomycin,Neomycin,Neomycin,500 mg,500 mg,Oral,Not detected,1-0-1,1-0-1,True
+8,tab dioxip 10mg 150mg,Not confidently identified,Not confidently identified,,,10 mg,10 mg,Not detected,Not detected,Not detected,Not detected,True
+9,Alarmid 20-4,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True
+10,tab movel az,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True
+11,IVC. as per Doxycycline,Not confidently identified,Not confidently identified,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True
+12,Tab Acidox 500mg 100mg,Not confidently identified,Not confidently identified,,,500 mg,500 mg,Not detected,Not detected,Not detected,Not detected,True
+13,YENEPOYA MEDICAL COLLEGE HOSPITAL,,,,,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True

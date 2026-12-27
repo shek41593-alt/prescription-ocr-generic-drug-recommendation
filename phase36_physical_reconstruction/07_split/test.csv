@@ -1,0 +1,552 @@
+image_id,prescription_group_id,grouping_method,grouping_confidence,source_path,transcription,sample_id
+HM_Azathioprine-1.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine-1.png,Azathioprine-1,REC_0879
+HM_Azathioprine-2.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine-2.png,Azathioprine-2,REC_2342
+HM_Azathioprine-3.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine-3.png,Azathioprine-3,REC_0144
+HM_Azathioprine-4.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine-4.png,Azathioprine-4,REC_1621
+HM_Azathioprine-5.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine-5.png,Azathioprine-5,REC_0270
+HM_Azathioprine.png,GRP_HM_Azath,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azathioprine.png,Azathioprine,REC_1333
+HM_Codeine-1.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine-1.png,Codeine-1,REC_0891
+HM_Codeine-2.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine-2.png,Codeine-2,REC_1872
+HM_Codeine-3.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine-3.png,Codeine-3,REC_0973
+HM_Codeine-4.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine-4.png,Codeine-4,REC_0274
+HM_Codeine-5.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine-5.png,Codeine-5,REC_0550
+HM_Codeine.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine.png,Codeine,REC_0581
+HM_Codeine_Methyl_Bromide-1.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide-1.png,Codeine Methyl Bromide-1,REC_0658
+HM_Codeine_Methyl_Bromide-2.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide-2.png,Codeine Methyl Bromide-2,REC_1153
+HM_Codeine_Methyl_Bromide-3.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide-3.png,Codeine Methyl Bromide-3,REC_1944
+HM_Codeine_Methyl_Bromide-4.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide-4.png,Codeine Methyl Bromide-4,REC_2447
+HM_Codeine_Methyl_Bromide-5.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide-5.png,Codeine Methyl Bromide-5,REC_0284
+HM_Codeine_Methyl_Bromide.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine_Methyl_Bromide.png,Codeine Methyl Bromide,REC_2405
+HM_Codeine–N–oxide-1.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide-1.png,Codeine–N–oxide-1,REC_1822
+HM_Codeine–N–oxide-2.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide-2.png,Codeine–N–oxide-2,REC_0376
+HM_Codeine–N–oxide-3.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide-3.png,Codeine–N–oxide-3,REC_1468
+HM_Codeine–N–oxide-4.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide-4.png,Codeine–N–oxide-4,REC_0580
+HM_Codeine–N–oxide-5.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide-5.png,Codeine–N–oxide-5,REC_1563
+HM_Codeine–N–oxide.png,GRP_HM_Codei,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Codeine–N–oxide.png,Codeine–N–oxide,REC_0693
+HM_Cyprine_phine-1.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine-1.png,Cyprine phine-1,REC_0440
+HM_Cyprine_phine-2.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine-2.png,Cyprine phine-2,REC_0752
+HM_Cyprine_phine-3.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine-3.png,Cyprine phine-3,REC_2309
+HM_Cyprine_phine-4.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine-4.png,Cyprine phine-4,REC_0516
+HM_Cyprine_phine-5.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine-5.png,Cyprine phine-5,REC_1360
+HM_Cyprine_phine.png,GRP_HM_Cypri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Cyprine_phine.png,Cyprine phine,REC_1228
+HM_Amphetamin-1.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin-1.png,Amphetamin-1,REC_0430
+HM_Amphetamin-2.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin-2.png,Amphetamin-2,REC_2157
+HM_Amphetamin-3.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin-3.png,Amphetamin-3,REC_0340
+HM_Amphetamin-4.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin-4.png,Amphetamin-4,REC_2334
+HM_Amphetamin-5.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin-5.png,Amphetamin-5,REC_1289
+HM_Amphetamin.png,GRP_HM_Amphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amphetamin.png,Amphetamin,REC_1929
+HM_Methyl_Chlorothiazide-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide-1.png,Methyl Chlorothiazide-1,REC_1908
+HM_Methyl_Chlorothiazide-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide-2.png,Methyl Chlorothiazide-2,REC_1794
+HM_Methyl_Chlorothiazide-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide-3.png,Methyl Chlorothiazide-3,REC_1569
+HM_Methyl_Chlorothiazide-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide-4.png,Methyl Chlorothiazide-4,REC_0108
+HM_Methyl_Chlorothiazide-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide-5.png,Methyl Chlorothiazide-5,REC_1851
+HM_Methyl_Chlorothiazide.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Chlorothiazide.png,Methyl Chlorothiazide,REC_1776
+HM_Methyl_Pheno_Barbital-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital-1.png,Methyl Pheno Barbital-1,REC_1480
+HM_Methyl_Pheno_Barbital-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital-2.png,Methyl Pheno Barbital-2,REC_1928
+HM_Methyl_Pheno_Barbital-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital-3.png,Methyl Pheno Barbital-3,REC_0355
+HM_Methyl_Pheno_Barbital-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital-4.png,Methyl Pheno Barbital-4,REC_0035
+HM_Methyl_Pheno_Barbital-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital-5.png,Methyl Pheno Barbital-5,REC_0931
+HM_Methyl_Pheno_Barbital.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_Pheno_Barbital.png,Methyl Pheno Barbital,REC_2417
+HM_Methyl_desarphine-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine-1.png,Methyl desarphine-1,REC_1239
+HM_Methyl_desarphine-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine-2.png,Methyl desarphine-2,REC_2217
+HM_Methyl_desarphine-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine-3.png,Methyl desarphine-3,REC_1415
+HM_Methyl_desarphine-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine-4.png,Methyl desarphine-4,REC_2052
+HM_Methyl_desarphine-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine-5.png,Methyl desarphine-5,REC_2388
+HM_Methyl_desarphine.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_desarphine.png,Methyl desarphine,REC_0360
+HM_Methyl_dihydromerphine-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine-1.png,Methyl dihydromerphine-1,REC_1177
+HM_Methyl_dihydromerphine-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine-2.png,Methyl dihydromerphine-2,REC_0222
+HM_Methyl_dihydromerphine-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine-3.png,Methyl dihydromerphine-3,REC_2426
+HM_Methyl_dihydromerphine-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine-4.png,Methyl dihydromerphine-4,REC_0705
+HM_Methyl_dihydromerphine-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine-5.png,Methyl dihydromerphine-5,REC_0040
+HM_Methyl_dihydromerphine.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_dihydromerphine.png,Methyl dihydromerphine,REC_1797
+HM_Methyl_phenidet-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet-1.png,Methyl phenidet-1,REC_0745
+HM_Methyl_phenidet-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet-2.png,Methyl phenidet-2,REC_2276
+HM_Methyl_phenidet-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet-3.png,Methyl phenidet-3,REC_1602
+HM_Methyl_phenidet-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet-4.png,Methyl phenidet-4,REC_1202
+HM_Methyl_phenidet-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet-5.png,Methyl phenidet-5,REC_1062
+HM_Methyl_phenidet.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyl_phenidet.png,Methyl phenidet,REC_2347
+HM_Methyldopa-1.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa-1.png,Methyldopa-1,REC_0523
+HM_Methyldopa-2.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa-2.png,Methyldopa-2,REC_1478
+HM_Methyldopa-3.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa-3.png,Methyldopa-3,REC_0335
+HM_Methyldopa-4.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa-4.png,Methyldopa-4,REC_2093
+HM_Methyldopa-5.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa-5.png,Methyldopa-5,REC_1858
+HM_Methyldopa.png,GRP_HM_Methy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methyldopa.png,Methyldopa,REC_1903
+HM_Phencyclidine-1.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine-1.png,Phencyclidine-1,REC_0712
+HM_Phencyclidine-2.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine-2.png,Phencyclidine-2,REC_2240
+HM_Phencyclidine-3.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine-3.png,Phencyclidine-3,REC_1948
+HM_Phencyclidine-4.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine-4.png,Phencyclidine-4,REC_1839
+HM_Phencyclidine-5.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine-5.png,Phencyclidine-5,REC_0537
+HM_Phencyclidine.png,GRP_HM_Phenc,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phencyclidine.png,Phencyclidine,REC_2439
+HM_Thalium-1.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium-1.png,Thalium-1,REC_1882
+HM_Thalium-2.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium-2.png,Thalium-2,REC_0211
+HM_Thalium-3.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium-3.png,Thalium-3,REC_0820
+HM_Thalium-4.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium-4.png,Thalium-4,REC_0624
+HM_Thalium-5.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium-5.png,Thalium-5,REC_1724
+HM_Thalium.png,GRP_HM_Thali,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thalium.png,Thalium,REC_1221
+HM_Streptomycin-1.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin-1.png,Streptomycin-1,REC_1748
+HM_Streptomycin-2.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin-2.png,Streptomycin-2,REC_0708
+HM_Streptomycin-3.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin-3.png,Streptomycin-3,REC_2392
+HM_Streptomycin-4.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin-4.png,Streptomycin-4,REC_1519
+HM_Streptomycin-5.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin-5.png,Streptomycin-5,REC_0535
+HM_Streptomycin.png,GRP_HM_Strep,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Streptomycin.png,Streptomycin,REC_1215
+HM_Azamaline_and_Its_compounds-1.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds-1.png,Azamaline and Its compounds-1,REC_1296
+HM_Azamaline_and_Its_compounds-2.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds-2.png,Azamaline and Its compounds-2,REC_1036
+HM_Azamaline_and_Its_compounds-3.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds-3.png,Azamaline and Its compounds-3,REC_0701
+HM_Azamaline_and_Its_compounds-4.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds-4.png,Azamaline and Its compounds-4,REC_1346
+HM_Azamaline_and_Its_compounds-5.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds-5.png,Azamaline and Its compounds-5,REC_1659
+HM_Azamaline_and_Its_compounds.png,GRP_HM_Azama,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azamaline_and_Its_compounds.png,Azamaline and Its compounds,REC_1219
+HM_Trimeperidine-1.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine-1.png,Trimeperidine-1,REC_0505
+HM_Trimeperidine-2.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine-2.png,Trimeperidine-2,REC_0003
+HM_Trimeperidine-3.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine-3.png,Trimeperidine-3,REC_1183
+HM_Trimeperidine-4.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine-4.png,Trimeperidine-4,REC_1407
+HM_Trimeperidine-5.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine-5.png,Trimeperidine-5,REC_1562
+HM_Trimeperidine.png,GRP_HM_Trime,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Trimeperidine.png,Trimeperidine,REC_1149
+HM_Rifampin-1.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin-1.png,Rifampin-1,REC_0051
+HM_Rifampin-2.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin-2.png,Rifampin-2,REC_1192
+HM_Rifampin-3.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin-3.png,Rifampin-3,REC_1102
+HM_Rifampin-4.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin-4.png,Rifampin-4,REC_0049
+HM_Rifampin-5.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin-5.png,Rifampin-5,REC_0127
+HM_Rifampin.png,GRP_HM_Rifam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Rifampin.png,Rifampin,REC_0014
+HM_Heroine_or_Diacetyl_morphine-1.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine-1.png,Heroine or Diacetyl morphine-1,REC_1702
+HM_Heroine_or_Diacetyl_morphine-2.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine-2.png,Heroine or Diacetyl morphine-2,REC_0555
+HM_Heroine_or_Diacetyl_morphine-3.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine-3.png,Heroine or Diacetyl morphine-3,REC_1132
+HM_Heroine_or_Diacetyl_morphine-4.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine-4.png,Heroine or Diacetyl morphine-4,REC_0930
+HM_Heroine_or_Diacetyl_morphine-5.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine-5.png,Heroine or Diacetyl morphine-5,REC_1232
+HM_Heroine_or_Diacetyl_morphine.png,GRP_HM_Heroi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Heroine_or_Diacetyl_morphine.png,Heroine or Diacetyl morphine,REC_1905
+HM_Edrenocarticotropic_Hermons-1.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons-1.png,Edrenocarticotropic Hermons-1,REC_0945
+HM_Edrenocarticotropic_Hermons-2.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons-2.png,Edrenocarticotropic Hermons-2,REC_2040
+HM_Edrenocarticotropic_Hermons-3.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons-3.png,Edrenocarticotropic Hermons-3,REC_0180
+HM_Edrenocarticotropic_Hermons-4.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons-4.png,Edrenocarticotropic Hermons-4,REC_1509
+HM_Edrenocarticotropic_Hermons-5.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons-5.png,Edrenocarticotropic Hermons-5,REC_0883
+HM_Edrenocarticotropic_Hermons.png,GRP_HM_Edren,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Edrenocarticotropic_Hermons.png,Edrenocarticotropic Hermons,REC_1645
+HM_(f)_Ampicillin-1.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin-1.png,(f) Ampicillin-1,REC_1804
+HM_(f)_Ampicillin-2.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin-2.png,(f) Ampicillin-2,REC_0269
+HM_(f)_Ampicillin-3.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin-3.png,(f) Ampicillin-3,REC_0148
+HM_(f)_Ampicillin-4.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin-4.png,(f) Ampicillin-4,REC_2130
+HM_(f)_Ampicillin-5.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin-5.png,(f) Ampicillin-5,REC_1854
+HM_(f)_Ampicillin.png,GRP_HM_(f)_A,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(f)_Ampicillin.png,(f) Ampicillin,REC_2175
+HM_Alyl_Isopropyle_Acetyl_Uuria-1.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria-1.png,Alyl Isopropyle Acetyl Uuria-1,REC_1088
+HM_Alyl_Isopropyle_Acetyl_Uuria-2.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria-2.png,Alyl Isopropyle Acetyl Uuria-2,REC_0990
+HM_Alyl_Isopropyle_Acetyl_Uuria-3.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria-3.png,Alyl Isopropyle Acetyl Uuria-3,REC_0275
+HM_Alyl_Isopropyle_Acetyl_Uuria-4.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria-4.png,Alyl Isopropyle Acetyl Uuria-4,REC_2027
+HM_Alyl_Isopropyle_Acetyl_Uuria-5.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria-5.png,Alyl Isopropyle Acetyl Uuria-5,REC_1727
+HM_Alyl_Isopropyle_Acetyl_Uuria.png,GRP_HM_Alyl_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Alyl_Isopropyle_Acetyl_Uuria.png,Alyl Isopropyle Acetyl Uuria,REC_1231
+HM_Dextran_40-1.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40-1.png,Dextran 40-1,REC_1058
+HM_Dextran_40-2.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40-2.png,Dextran 40-2,REC_1638
+HM_Dextran_40-3.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40-3.png,Dextran 40-3,REC_1117
+HM_Dextran_40-4.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40-4.png,Dextran 40-4,REC_0694
+HM_Dextran_40-5.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40-5.png,Dextran 40-5,REC_1552
+HM_Dextran_40.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_40.png,Dextran 40,REC_1916
+HM_Dextran_70-1.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70-1.png,Dextran 70-1,REC_2187
+HM_Dextran_70-2.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70-2.png,Dextran 70-2,REC_0184
+HM_Dextran_70-3.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70-3.png,Dextran 70-3,REC_2366
+HM_Dextran_70-4.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70-4.png,Dextran 70-4,REC_1460
+HM_Dextran_70-5.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70-5.png,Dextran 70-5,REC_1964
+HM_Dextran_70.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextran_70.png,Dextran 70,REC_0357
+HM_Dextro_Moramide-1.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide-1.png,Dextro Moramide-1,REC_1418
+HM_Dextro_Moramide-2.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide-2.png,Dextro Moramide-2,REC_2285
+HM_Dextro_Moramide-3.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide-3.png,Dextro Moramide-3,REC_2097
+HM_Dextro_Moramide-4.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide-4.png,Dextro Moramide-4,REC_1213
+HM_Dextro_Moramide-5.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide-5.png,Dextro Moramide-5,REC_2244
+HM_Dextro_Moramide.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextro_Moramide.png,Dextro Moramide,REC_1252
+HM_Dextropropoxyphene-1.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene-1.png,Dextropropoxyphene-1,REC_1394
+HM_Dextropropoxyphene-2.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene-2.png,Dextropropoxyphene-2,REC_1004
+HM_Dextropropoxyphene-3.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene-3.png,Dextropropoxyphene-3,REC_0533
+HM_Dextropropoxyphene-4.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene-4.png,Dextropropoxyphene-4,REC_0181
+HM_Dextropropoxyphene-5.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene-5.png,Dextropropoxyphene-5,REC_2110
+HM_Dextropropoxyphene.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextropropoxyphene.png,Dextropropoxyphene,REC_2234
+HM_Dextroraphan-1.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan-1.png,Dextroraphan-1,REC_1462
+HM_Dextroraphan-2.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan-2.png,Dextroraphan-2,REC_1870
+HM_Dextroraphan-3.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan-3.png,Dextroraphan-3,REC_0140
+HM_Dextroraphan-4.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan-4.png,Dextroraphan-4,REC_0098
+HM_Dextroraphan-5.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan-5.png,Dextroraphan-5,REC_1187
+HM_Dextroraphan.png,GRP_HM_Dextr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dextroraphan.png,Dextroraphan,REC_2272
+HM_Methohexital-1.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital-1.png,Methohexital-1,REC_1913
+HM_Methohexital-2.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital-2.png,Methohexital-2,REC_0226
+HM_Methohexital-3.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital-3.png,Methohexital-3,REC_0814
+HM_Methohexital-4.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital-4.png,Methohexital-4,REC_0628
+HM_Methohexital-5.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital-5.png,Methohexital-5,REC_1619
+HM_Methohexital.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methohexital.png,Methohexital,REC_0798
+HM_Methosoximide-1.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide-1.png,Methosoximide-1,REC_2290
+HM_Methosoximide-2.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide-2.png,Methosoximide-2,REC_1844
+HM_Methosoximide-3.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide-3.png,Methosoximide-3,REC_2322
+HM_Methosoximide-4.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide-4.png,Methosoximide-4,REC_2032
+HM_Methosoximide-5.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide-5.png,Methosoximide-5,REC_2410
+HM_Methosoximide.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methosoximide.png,Methosoximide,REC_0671
+HM_Methotrexate-1.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate-1.png,Methotrexate-1,REC_1786
+HM_Methotrexate-2.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate-2.png,Methotrexate-2,REC_0971
+HM_Methotrexate-3.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate-3.png,Methotrexate-3,REC_0473
+HM_Methotrexate-4.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate-4.png,Methotrexate-4,REC_1675
+HM_Methotrexate-5.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate-5.png,Methotrexate-5,REC_1956
+HM_Methotrexate.png,GRP_HM_Metho,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methotrexate.png,Methotrexate,REC_1989
+HM_Hiparin-1.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin-1.png,Hiparin-1,REC_1051
+HM_Hiparin-2.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin-2.png,Hiparin-2,REC_0751
+HM_Hiparin-3.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin-3.png,Hiparin-3,REC_0189
+HM_Hiparin-4.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin-4.png,Hiparin-4,REC_0396
+HM_Hiparin-5.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin-5.png,Hiparin-5,REC_1520
+HM_Hiparin.png,GRP_HM_Hipar,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Hiparin.png,Hiparin,REC_1306
+HM_Amobarbital-1.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital-1.png,Amobarbital-1,REC_0767
+HM_Amobarbital-2.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital-2.png,Amobarbital-2,REC_1031
+HM_Amobarbital-3.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital-3.png,Amobarbital-3,REC_0358
+HM_Amobarbital-4.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital-4.png,Amobarbital-4,REC_0765
+HM_Amobarbital-5.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital-5.png,Amobarbital-5,REC_0778
+HM_Amobarbital.png,GRP_HM_Amoba,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Amobarbital.png,Amobarbital,REC_2197
+HM_M–Methyl–3_pipradyle_Bengilet-1.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet-1.png,M–Methyl–3 pipradyle Bengilet-1,REC_1495
+HM_M–Methyl–3_pipradyle_Bengilet-2.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet-2.png,M–Methyl–3 pipradyle Bengilet-2,REC_0855
+HM_M–Methyl–3_pipradyle_Bengilet-3.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet-3.png,M–Methyl–3 pipradyle Bengilet-3,REC_0901
+HM_M–Methyl–3_pipradyle_Bengilet-4.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet-4.png,M–Methyl–3 pipradyle Bengilet-4,REC_0932
+HM_M–Methyl–3_pipradyle_Bengilet-5.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet-5.png,M–Methyl–3 pipradyle Bengilet-5,REC_0454
+HM_M–Methyl–3_pipradyle_Bengilet.png,GRP_HM_M–Met,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_M–Methyl–3_pipradyle_Bengilet.png,M–Methyl–3 pipradyle Bengilet,REC_2371
+HM_Betamethasone-1.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone-1.png,Betamethasone-1,REC_1137
+HM_Betamethasone-2.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone-2.png,Betamethasone-2,REC_1162
+HM_Betamethasone-3.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone-3.png,Betamethasone-3,REC_2193
+HM_Betamethasone-4.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone-4.png,Betamethasone-4,REC_1017
+HM_Betamethasone-5.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone-5.png,Betamethasone-5,REC_0810
+HM_Betamethasone.png,GRP_HM_Betam,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Betamethasone.png,Betamethasone,REC_0928
+HM_Pheno_Barbital-1.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital-1.png,Pheno Barbital-1,REC_1466
+HM_Pheno_Barbital-2.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital-2.png,Pheno Barbital-2,REC_1341
+HM_Pheno_Barbital-3.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital-3.png,Pheno Barbital-3,REC_0006
+HM_Pheno_Barbital-4.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital-4.png,Pheno Barbital-4,REC_1865
+HM_Pheno_Barbital-5.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital-5.png,Pheno Barbital-5,REC_0213
+HM_Pheno_Barbital.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Pheno_Barbital.png,Pheno Barbital,REC_0966
+HM_Phenobarbital-1.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital-1.png,Phenobarbital-1,REC_1532
+HM_Phenobarbital-2.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital-2.png,Phenobarbital-2,REC_2401
+HM_Phenobarbital-3.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital-3.png,Phenobarbital-3,REC_2333
+HM_Phenobarbital-4.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital-4.png,Phenobarbital-4,REC_1796
+HM_Phenobarbital-5.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital-5.png,Phenobarbital-5,REC_0084
+HM_Phenobarbital.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenobarbital.png,Phenobarbital,REC_0147
+HM_Phenomorphan-1.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan-1.png,Phenomorphan-1,REC_0520
+HM_Phenomorphan-2.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan-2.png,Phenomorphan-2,REC_0715
+HM_Phenomorphan-3.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan-3.png,Phenomorphan-3,REC_0080
+HM_Phenomorphan-4.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan-4.png,Phenomorphan-4,REC_2213
+HM_Phenomorphan-5.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan-5.png,Phenomorphan-5,REC_0929
+HM_Phenomorphan.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenomorphan.png,Phenomorphan,REC_1616
+HM_Phenoperidine-1.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine-1.png,Phenoperidine-1,REC_0806
+HM_Phenoperidine-2.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine-2.png,Phenoperidine-2,REC_1708
+HM_Phenoperidine-3.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine-3.png,Phenoperidine-3,REC_0871
+HM_Phenoperidine-4.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine-4.png,Phenoperidine-4,REC_0495
+HM_Phenoperidine-5.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine-5.png,Phenoperidine-5,REC_0199
+HM_Phenoperidine.png,GRP_HM_Pheno,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Phenoperidine.png,Phenoperidine,REC_0600
+HM_(e)_cloxacillin-1.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin-1.png,(e) cloxacillin-1,REC_0543
+HM_(e)_cloxacillin-2.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin-2.png,(e) cloxacillin-2,REC_0601
+HM_(e)_cloxacillin-3.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin-3.png,(e) cloxacillin-3,REC_1660
+HM_(e)_cloxacillin-4.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin-4.png,(e) cloxacillin-4,REC_1909
+HM_(e)_cloxacillin-5.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin-5.png,(e) cloxacillin-5,REC_1958
+HM_(e)_cloxacillin.png,GRP_HM_(e)_c,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(e)_cloxacillin.png,(e) cloxacillin,REC_0519
+HM_Flurazepam-1.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam-1.png,Flurazepam-1,REC_0853
+HM_Flurazepam-2.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam-2.png,Flurazepam-2,REC_0329
+HM_Flurazepam-3.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam-3.png,Flurazepam-3,REC_1840
+HM_Flurazepam-4.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam-4.png,Flurazepam-4,REC_1453
+HM_Flurazepam-5.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam-5.png,Flurazepam-5,REC_0459
+HM_Flurazepam.png,GRP_HM_Flura,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Flurazepam.png,Flurazepam,REC_0441
+HM_Marpheridine-1.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine-1.png,Marpheridine-1,REC_1738
+HM_Marpheridine-2.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine-2.png,Marpheridine-2,REC_2112
+HM_Marpheridine-3.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine-3.png,Marpheridine-3,REC_0091
+HM_Marpheridine-4.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine-4.png,Marpheridine-4,REC_0407
+HM_Marpheridine-5.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine-5.png,Marpheridine-5,REC_1179
+HM_Marpheridine.png,GRP_HM_Marph,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Marpheridine.png,Marpheridine,REC_1578
+HM_Methacoilan-1.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan-1.png,Methacoilan-1,REC_1695
+HM_Methacoilan-2.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan-2.png,Methacoilan-2,REC_0544
+HM_Methacoilan-3.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan-3.png,Methacoilan-3,REC_0238
+HM_Methacoilan-4.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan-4.png,Methacoilan-4,REC_1843
+HM_Methacoilan-5.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan-5.png,Methacoilan-5,REC_0656
+HM_Methacoilan.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methacoilan.png,Methacoilan,REC_2273
+HM_Methadone-1.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone-1.png,Methadone-1,REC_1426
+HM_Methadone-2.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone-2.png,Methadone-2,REC_2002
+HM_Methadone-3.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone-3.png,Methadone-3,REC_0840
+HM_Methadone-4.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone-4.png,Methadone-4,REC_1299
+HM_Methadone-5.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone-5.png,Methadone-5,REC_1809
+HM_Methadone.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methadone.png,Methadone,REC_1331
+HM_Methamphetamin-1.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin-1.png,Methamphetamin-1,REC_2191
+HM_Methamphetamin-2.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin-2.png,Methamphetamin-2,REC_0077
+HM_Methamphetamin-3.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin-3.png,Methamphetamin-3,REC_2120
+HM_Methamphetamin-4.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin-4.png,Methamphetamin-4,REC_2159
+HM_Methamphetamin-5.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin-5.png,Methamphetamin-5,REC_0637
+HM_Methamphetamin.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methamphetamin.png,Methamphetamin,REC_1521
+HM_Methanol-1.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol-1.png,Methanol-1,REC_2398
+HM_Methanol-2.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol-2.png,Methanol-2,REC_0033
+HM_Methanol-3.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol-3.png,Methanol-3,REC_0111
+HM_Methanol-4.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol-4.png,Methanol-4,REC_0507
+HM_Methanol-5.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol-5.png,Methanol-5,REC_1121
+HM_Methanol.png,GRP_HM_Metha,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Methanol.png,Methanol,REC_1350
+HM_Apomorphine-1.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine-1.png,Apomorphine-1,REC_0851
+HM_Apomorphine-2.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine-2.png,Apomorphine-2,REC_0342
+HM_Apomorphine-3.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine-3.png,Apomorphine-3,REC_1993
+HM_Apomorphine-4.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine-4.png,Apomorphine-4,REC_1445
+HM_Apomorphine-5.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine-5.png,Apomorphine-5,REC_1890
+HM_Apomorphine.png,GRP_HM_Apomo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Apomorphine.png,Apomorphine,REC_1109
+HM_Naracymethadol-1.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol-1.png,Naracymethadol-1,REC_2176
+HM_Naracymethadol-2.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol-2.png,Naracymethadol-2,REC_1262
+HM_Naracymethadol-3.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol-3.png,Naracymethadol-3,REC_1636
+HM_Naracymethadol-4.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol-4.png,Naracymethadol-4,REC_0653
+HM_Naracymethadol-5.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol-5.png,Naracymethadol-5,REC_2006
+HM_Naracymethadol.png,GRP_HM_Narac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Naracymethadol.png,Naracymethadol,REC_0195
+HM_Troxidone-1.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone-1.png,Troxidone-1,REC_0841
+HM_Troxidone-2.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone-2.png,Troxidone-2,REC_2139
+HM_Troxidone-3.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone-3.png,Troxidone-3,REC_1054
+HM_Troxidone-4.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone-4.png,Troxidone-4,REC_1404
+HM_Troxidone-5.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone-5.png,Troxidone-5,REC_0066
+HM_Troxidone.png,GRP_HM_Troxi,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Troxidone.png,Troxidone,REC_1322
+HM_Viomycin-1.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin-1.png,Viomycin-1,REC_0526
+HM_Viomycin-2.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin-2.png,Viomycin-2,REC_0153
+HM_Viomycin-3.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin-3.png,Viomycin-3,REC_0192
+HM_Viomycin-4.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin-4.png,Viomycin-4,REC_0312
+HM_Viomycin-5.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin-5.png,Viomycin-5,REC_1298
+HM_Viomycin.png,GRP_HM_Viomy,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Viomycin.png,Viomycin,REC_1954
+HM_Lorazepam-1.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam-1.png,Lorazepam-1,REC_0992
+HM_Lorazepam-2.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam-2.png,Lorazepam-2,REC_1113
+HM_Lorazepam-3.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam-3.png,Lorazepam-3,REC_0352
+HM_Lorazepam-4.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam-4.png,Lorazepam-4,REC_2076
+HM_Lorazepam-5.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam-5.png,Lorazepam-5,REC_1615
+HM_Lorazepam.png,GRP_HM_Loraz,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lorazepam.png,Lorazepam,REC_1257
+HM_Diphenyl_Pyraline_Hydrochloride-1.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride-1.png,Diphenyl Pyraline Hydrochloride-1,REC_1974
+HM_Diphenyl_Pyraline_Hydrochloride-2.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride-2.png,Diphenyl Pyraline Hydrochloride-2,REC_1785
+HM_Diphenyl_Pyraline_Hydrochloride-3.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride-3.png,Diphenyl Pyraline Hydrochloride-3,REC_2387
+HM_Diphenyl_Pyraline_Hydrochloride-4.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride-4.png,Diphenyl Pyraline Hydrochloride-4,REC_1887
+HM_Diphenyl_Pyraline_Hydrochloride-5.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride-5.png,Diphenyl Pyraline Hydrochloride-5,REC_0881
+HM_Diphenyl_Pyraline_Hydrochloride.png,GRP_HM_Diphe,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diphenyl_Pyraline_Hydrochloride.png,Diphenyl Pyraline Hydrochloride,REC_1973
+HM_Carbutamide-1.png,GRP_HM_Carbu,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Carbutamide-1.png,Carbutamide-1,REC_1301
+HM_Carbutamide-2.png,GRP_HM_Carbu,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Carbutamide-2.png,Carbutamide-2,REC_0087
+HM_Carbutamide-3.png,GRP_HM_Carbu,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Carbutamide-3.png,Carbutamide-3,REC_1321
+HM_Carbutamide-4.png,GRP_HM_Carbu,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Carbutamide-4.png,Carbutamide-4,REC_0353
+HM_Carbutamide-5.png,GRP_HM_Carbu,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Carbutamide-5.png,Carbutamide-5,REC_1419
+HM_Thyroid_Extract_and_Thyroxin-1.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin-1.png,Thyroid Extract and Thyroxin-1,REC_0951
+HM_Thyroid_Extract_and_Thyroxin-2.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin-2.png,Thyroid Extract and Thyroxin-2,REC_1762
+HM_Thyroid_Extract_and_Thyroxin-3.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin-3.png,Thyroid Extract and Thyroxin-3,REC_1516
+HM_Thyroid_Extract_and_Thyroxin-4.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin-4.png,Thyroid Extract and Thyroxin-4,REC_2245
+HM_Thyroid_Extract_and_Thyroxin-5.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin-5.png,Thyroid Extract and Thyroxin-5,REC_0782
+HM_Thyroid_Extract_and_Thyroxin.png,GRP_HM_Thyro,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thyroid_Extract_and_Thyroxin.png,Thyroid Extract and Thyroxin,REC_1506
+HM_Lycergic_Acid-1.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid-1.png,Lycergic Acid-1,REC_0363
+HM_Lycergic_Acid-2.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid-2.png,Lycergic Acid-2,REC_0607
+HM_Lycergic_Acid-3.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid-3.png,Lycergic Acid-3,REC_0563
+HM_Lycergic_Acid-4.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid-4.png,Lycergic Acid-4,REC_1639
+HM_Lycergic_Acid-5.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid-5.png,Lycergic Acid-5,REC_1293
+HM_Lycergic_Acid.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid.png,Lycergic Acid,REC_0586
+HM_Lycergic_Acid_Amide-1.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide-1.png,Lycergic Acid Amide-1,REC_1879
+HM_Lycergic_Acid_Amide-2.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide-2.png,Lycergic Acid Amide-2,REC_1497
+HM_Lycergic_Acid_Amide-3.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide-3.png,Lycergic Acid Amide-3,REC_2108
+HM_Lycergic_Acid_Amide-4.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide-4.png,Lycergic Acid Amide-4,REC_0548
+HM_Lycergic_Acid_Amide-5.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide-5.png,Lycergic Acid Amide-5,REC_1580
+HM_Lycergic_Acid_Amide.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Amide.png,Lycergic Acid Amide,REC_2254
+HM_Lycergic_Acid_Diethylamide-1.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide-1.png,Lycergic Acid Diethylamide-1,REC_1167
+HM_Lycergic_Acid_Diethylamide-2.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide-2.png,Lycergic Acid Diethylamide-2,REC_1233
+HM_Lycergic_Acid_Diethylamide-3.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide-3.png,Lycergic Acid Diethylamide-3,REC_0907
+HM_Lycergic_Acid_Diethylamide-4.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide-4.png,Lycergic Acid Diethylamide-4,REC_0793
+HM_Lycergic_Acid_Diethylamide-5.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide-5.png,Lycergic Acid Diethylamide-5,REC_2397
+HM_Lycergic_Acid_Diethylamide.png,GRP_HM_Lycer,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Lycergic_Acid_Diethylamide.png,Lycergic Acid Diethylamide,REC_1469
+HM_Verapamil_Injection-1.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection-1.png,Verapamil Injection-1,REC_2325
+HM_Verapamil_Injection-2.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection-2.png,Verapamil Injection-2,REC_2070
+HM_Verapamil_Injection-3.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection-3.png,Verapamil Injection-3,REC_0848
+HM_Verapamil_Injection-4.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection-4.png,Verapamil Injection-4,REC_0029
+HM_Verapamil_Injection-5.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection-5.png,Verapamil Injection-5,REC_0923
+HM_Verapamil_Injection.png,GRP_HM_Verap,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Verapamil_Injection.png,Verapamil Injection,REC_1176
+HM_Chlophazimine-1.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine-1.png,Chlophazimine-1,REC_1361
+HM_Chlophazimine-2.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine-2.png,Chlophazimine-2,REC_2281
+HM_Chlophazimine-3.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine-3.png,Chlophazimine-3,REC_1871
+HM_Chlophazimine-4.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine-4.png,Chlophazimine-4,REC_1538
+HM_Chlophazimine-5.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine-5.png,Chlophazimine-5,REC_0032
+HM_Chlophazimine.png,GRP_HM_Chlop,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Chlophazimine.png,Chlophazimine,REC_0217
+DH_img_20.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_20.jpg,distalgesic,REC_1932
+DH_img_21.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_21.jpg,tab atcomid,REC_2013
+DH_img_22.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_22.jpg,tab atconate,REC_0596
+DH_img_23.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_23.jpg,tab mesulid,REC_0578
+DH_img_24.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_24.jpg,tab movelate,REC_1476
+DH_img_25.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_25.jpg,tab uriguard,REC_1076
+DH_img_26.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_26.jpg,tab na dard,REC_2238
+DH_img_27.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_27.jpg,tab atcam,REC_0545
+DH_img_28.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_28.jpg,my-d,REC_2030
+DH_img_29.jpg,GRP_DH_img_2,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\DH_img_29.jpg,ostium,REC_2123
+HM_Griseofulvin-1.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin-1.png,Griseofulvin-1,REC_0876
+HM_Griseofulvin-2.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin-2.png,Griseofulvin-2,REC_1820
+HM_Griseofulvin-3.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin-3.png,Griseofulvin-3,REC_1395
+HM_Griseofulvin-4.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin-4.png,Griseofulvin-4,REC_2292
+HM_Griseofulvin-5.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin-5.png,Griseofulvin-5,REC_0201
+HM_Griseofulvin.png,GRP_HM_Grise,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Griseofulvin.png,Griseofulvin,REC_0124
+HM_Petrichloral-1.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral-1.png,Petrichloral-1,REC_1716
+HM_Petrichloral-2.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral-2.png,Petrichloral-2,REC_0721
+HM_Petrichloral-3.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral-3.png,Petrichloral-3,REC_2454
+HM_Petrichloral-4.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral-4.png,Petrichloral-4,REC_1092
+HM_Petrichloral-5.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral-5.png,Petrichloral-5,REC_0053
+HM_Petrichloral.png,GRP_HM_Petri,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Petrichloral.png,Petrichloral,REC_1953
+HM_Disulphiram-1.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram-1.png,Disulphiram-1,REC_0372
+HM_Disulphiram-2.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram-2.png,Disulphiram-2,REC_2146
+HM_Disulphiram-3.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram-3.png,Disulphiram-3,REC_0443
+HM_Disulphiram-4.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram-4.png,Disulphiram-4,REC_1063
+HM_Disulphiram-5.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram-5.png,Disulphiram-5,REC_1842
+HM_Disulphiram.png,GRP_HM_Disul,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Disulphiram.png,Disulphiram,REC_0744
+HM_Opium-1.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium-1.png,Opium-1,REC_0608
+HM_Opium-2.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium-2.png,Opium-2,REC_1127
+HM_Opium-3.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium-3.png,Opium-3,REC_1487
+HM_Opium-4.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium-4.png,Opium-4,REC_0200
+HM_Opium-5.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium-5.png,Opium-5,REC_2184
+HM_Opium.png,GRP_HM_Opium,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Opium.png,Opium,REC_2441
+HM_Vincristine-1.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine-1.png,Vincristine-1,REC_2096
+HM_Vincristine-2.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine-2.png,Vincristine-2,REC_1449
+HM_Vincristine-3.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine-3.png,Vincristine-3,REC_0479
+HM_Vincristine-4.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine-4.png,Vincristine-4,REC_0112
+HM_Vincristine-5.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine-5.png,Vincristine-5,REC_0273
+HM_Vincristine.png,GRP_HM_Vincr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vincristine.png,Vincristine,REC_1290
+HM_Diazepam-1.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam-1.png,Diazepam-1,REC_0233
+HM_Diazepam-2.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam-2.png,Diazepam-2,REC_1345
+HM_Diazepam-3.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam-3.png,Diazepam-3,REC_1351
+HM_Diazepam-4.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam-4.png,Diazepam-4,REC_0889
+HM_Diazepam-5.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam-5.png,Diazepam-5,REC_1363
+HM_Diazepam.png,GRP_HM_Diaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Diazepam.png,Diazepam,REC_2381
+HM_Thiacetazone-1.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone-1.png,Thiacetazone-1,REC_1587
+HM_Thiacetazone-2.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone-2.png,Thiacetazone-2,REC_1326
+HM_Thiacetazone-3.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone-3.png,Thiacetazone-3,REC_0468
+HM_Thiacetazone-4.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone-4.png,Thiacetazone-4,REC_2242
+HM_Thiacetazone-5.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone-5.png,Thiacetazone-5,REC_2094
+HM_Thiacetazone.png,GRP_HM_Thiac,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Thiacetazone.png,Thiacetazone,REC_1598
+HM_(a)_Propanolol-1.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol-1.png,(a) Propanolol-1,REC_1123
+HM_(a)_Propanolol-2.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol-2.png,(a) Propanolol-2,REC_0416
+HM_(a)_Propanolol-3.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol-3.png,(a) Propanolol-3,REC_1226
+HM_(a)_Propanolol-4.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol-4.png,(a) Propanolol-4,REC_0351
+HM_(a)_Propanolol-5.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol-5.png,(a) Propanolol-5,REC_1086
+HM_(a)_Propanolol.png,GRP_HM_(a)_P,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Propanolol.png,(a) Propanolol,REC_1768
+HM_Proparidine-1.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine-1.png,Proparidine-1,REC_1267
+HM_Proparidine-2.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine-2.png,Proparidine-2,REC_0574
+HM_Proparidine-3.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine-3.png,Proparidine-3,REC_0103
+HM_Proparidine-4.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine-4.png,Proparidine-4,REC_0013
+HM_Proparidine-5.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine-5.png,Proparidine-5,REC_1666
+HM_Proparidine.png,GRP_HM_Propa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Proparidine.png,Proparidine,REC_1607
+HM_Epiyol-1.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol-1.png,Epiyol-1,REC_1931
+HM_Epiyol-2.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol-2.png,Epiyol-2,REC_0910
+HM_Epiyol-3.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol-3.png,Epiyol-3,REC_1007
+HM_Epiyol-4.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol-4.png,Epiyol-4,REC_0956
+HM_Epiyol-5.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol-5.png,Epiyol-5,REC_0370
+HM_Epiyol.png,GRP_HM_Epiyo,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Epiyol.png,Epiyol,REC_1256
+HM_Dipipanone-2.png,GRP_HM_Dipip,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dipipanone-2.png,Dipipanone-2,REC_0845
+HM_Dipipanone-4.png,GRP_HM_Dipip,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dipipanone-4.png,Dipipanone-4,REC_1873
+HM_Dipipanone.png,GRP_HM_Dipip,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dipipanone.png,Dipipanone,REC_0096
+HM_Antitoxin-1.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin-1.png,Antitoxin-1,REC_2218
+HM_Antitoxin-2.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin-2.png,Antitoxin-2,REC_1420
+HM_Antitoxin-3.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin-3.png,Antitoxin-3,REC_2299
+HM_Antitoxin-4.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin-4.png,Antitoxin-4,REC_1874
+HM_Antitoxin-5.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin-5.png,Antitoxin-5,REC_0639
+HM_Antitoxin.png,GRP_HM_Antit,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Antitoxin.png,Antitoxin,REC_1861
+HM_(b)_Chlortetracycline-1.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline-1.png,(b) Chlortetracycline-1,REC_1649
+HM_(b)_Chlortetracycline-2.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline-2.png,(b) Chlortetracycline-2,REC_2286
+HM_(b)_Chlortetracycline-3.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline-3.png,(b) Chlortetracycline-3,REC_0150
+HM_(b)_Chlortetracycline-4.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline-4.png,(b) Chlortetracycline-4,REC_1731
+HM_(b)_Chlortetracycline-5.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline-5.png,(b) Chlortetracycline-5,REC_1629
+HM_(b)_Chlortetracycline.png,GRP_HM_(b)_C,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Chlortetracycline.png,(b) Chlortetracycline,REC_1962
+HM_(b)_Isopreterenol-1.png,GRP_HM_(b)_I,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Isopreterenol-1.png,(b) Isopreterenol-1,REC_1263
+HM_(b)_Isopreterenol-2.png,GRP_HM_(b)_I,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Isopreterenol-2.png,(b) Isopreterenol-2,REC_1979
+HM_(b)_Isopreterenol-4.png,GRP_HM_(b)_I,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Isopreterenol-4.png,(b) Isopreterenol-4,REC_1680
+HM_(b)_Isopreterenol-5.png,GRP_HM_(b)_I,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Isopreterenol-5.png,(b) Isopreterenol-5,REC_0094
+HM_(b)_Isopreterenol.png,GRP_HM_(b)_I,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(b)_Isopreterenol.png,(b) Isopreterenol,REC_0215
+HM_Oxazepam-1.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam-1.png,Oxazepam-1,REC_0005
+HM_Oxazepam-2.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam-2.png,Oxazepam-2,REC_0133
+HM_Oxazepam-3.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam-3.png,Oxazepam-3,REC_0082
+HM_Oxazepam-4.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam-4.png,Oxazepam-4,REC_0036
+HM_Oxazepam-5.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam-5.png,Oxazepam-5,REC_1066
+HM_Oxazepam.png,GRP_HM_Oxaze,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Oxazepam.png,Oxazepam,REC_2185
+HM_Vaso_precin-1.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin-1.png,Vaso precin-1,REC_2375
+HM_Vaso_precin-2.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin-2.png,Vaso precin-2,REC_1294
+HM_Vaso_precin-3.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin-3.png,Vaso precin-3,REC_1942
+HM_Vaso_precin-4.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin-4.png,Vaso precin-4,REC_1590
+HM_Vaso_precin-5.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin-5.png,Vaso precin-5,REC_0160
+HM_Vaso_precin.png,GRP_HM_Vaso_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Vaso_precin.png,Vaso precin,REC_0941
+HM_Anti_Rabies_Serum-1.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum-1.png,Anti Rabies Serum-1,REC_2321
+HM_Anti_Rabies_Serum-2.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum-2.png,Anti Rabies Serum-2,REC_1408
+HM_Anti_Rabies_Serum-3.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum-3.png,Anti Rabies Serum-3,REC_1085
+HM_Anti_Rabies_Serum-4.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum-4.png,Anti Rabies Serum-4,REC_1635
+HM_Anti_Rabies_Serum-5.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum-5.png,Anti Rabies Serum-5,REC_1270
+HM_Anti_Rabies_Serum.png,GRP_HM_Anti_,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Anti_Rabies_Serum.png,Anti Rabies Serum,REC_2104
+HM_Sulfadoxine-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine-1.png,Sulfadoxine-1,REC_1512
+HM_Sulfadoxine-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine-2.png,Sulfadoxine-2,REC_0833
+HM_Sulfadoxine-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine-3.png,Sulfadoxine-3,REC_0528
+HM_Sulfadoxine-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine-4.png,Sulfadoxine-4,REC_1788
+HM_Sulfadoxine-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine-5.png,Sulfadoxine-5,REC_0903
+HM_Sulfadoxine.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfadoxine.png,Sulfadoxine,REC_0611
+HM_Sulfameopyrazin-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin-1.png,Sulfameopyrazin-1,REC_1206
+HM_Sulfameopyrazin-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin-2.png,Sulfameopyrazin-2,REC_0531
+HM_Sulfameopyrazin-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin-3.png,Sulfameopyrazin-3,REC_0229
+HM_Sulfameopyrazin-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin-4.png,Sulfameopyrazin-4,REC_0392
+HM_Sulfameopyrazin-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin-5.png,Sulfameopyrazin-5,REC_2419
+HM_Sulfameopyrazin.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfameopyrazin.png,Sulfameopyrazin,REC_1083
+HM_Sulfamethoxazole-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole-1.png,Sulfamethoxazole-1,REC_0924
+HM_Sulfamethoxazole-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole-2.png,Sulfamethoxazole-2,REC_1410
+HM_Sulfamethoxazole-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole-3.png,Sulfamethoxazole-3,REC_1164
+HM_Sulfamethoxazole-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole-4.png,Sulfamethoxazole-4,REC_2340
+HM_Sulfamethoxazole-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole-5.png,Sulfamethoxazole-5,REC_1227
+HM_Sulfamethoxazole.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxazole.png,Sulfamethoxazole,REC_1631
+HM_Sulfamethoxine-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine-1.png,Sulfamethoxine-1,REC_1588
+HM_Sulfamethoxine-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine-2.png,Sulfamethoxine-2,REC_1764
+HM_Sulfamethoxine-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine-3.png,Sulfamethoxine-3,REC_2064
+HM_Sulfamethoxine-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine-4.png,Sulfamethoxine-4,REC_2020
+HM_Sulfamethoxine-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine-5.png,Sulfamethoxine-5,REC_0240
+HM_Sulfamethoxine.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxine.png,Sulfamethoxine,REC_0061
+HM_Sulfamethoxy_Pyridizine-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine-1.png,Sulfamethoxy Pyridizine-1,REC_0818
+HM_Sulfamethoxy_Pyridizine-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine-2.png,Sulfamethoxy Pyridizine-2,REC_0625
+HM_Sulfamethoxy_Pyridizine-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine-3.png,Sulfamethoxy Pyridizine-3,REC_1697
+HM_Sulfamethoxy_Pyridizine-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine-4.png,Sulfamethoxy Pyridizine-4,REC_2364
+HM_Sulfamethoxy_Pyridizine-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine-5.png,Sulfamethoxy Pyridizine-5,REC_2294
+HM_Sulfamethoxy_Pyridizine.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfamethoxy_Pyridizine.png,Sulfamethoxy Pyridizine,REC_1741
+HM_Sulfasalazine-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine-1.png,Sulfasalazine-1,REC_1517
+HM_Sulfasalazine-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine-2.png,Sulfasalazine-2,REC_2320
+HM_Sulfasalazine-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine-3.png,Sulfasalazine-3,REC_1005
+HM_Sulfasalazine-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine-4.png,Sulfasalazine-4,REC_0540
+HM_Sulfasalazine-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine-5.png,Sulfasalazine-5,REC_0649
+HM_Sulfasalazine.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasalazine.png,Sulfasalazine,REC_1803
+HM_Sulfasomizole-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole-1.png,Sulfasomizole-1,REC_1182
+HM_Sulfasomizole-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole-2.png,Sulfasomizole-2,REC_2229
+HM_Sulfasomizole-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole-3.png,Sulfasomizole-3,REC_1779
+HM_Sulfasomizole-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole-4.png,Sulfasomizole-4,REC_0025
+HM_Sulfasomizole-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole-5.png,Sulfasomizole-5,REC_1644
+HM_Sulfasomizole.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfasomizole.png,Sulfasomizole,REC_0315
+HM_Sulfaurazole-1.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole-1.png,Sulfaurazole-1,REC_1801
+HM_Sulfaurazole-2.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole-2.png,Sulfaurazole-2,REC_0271
+HM_Sulfaurazole-3.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole-3.png,Sulfaurazole-3,REC_1663
+HM_Sulfaurazole-4.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole-4.png,Sulfaurazole-4,REC_1368
+HM_Sulfaurazole-5.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole-5.png,Sulfaurazole-5,REC_0024
+HM_Sulfaurazole.png,GRP_HM_Sulfa,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Sulfaurazole.png,Sulfaurazole,REC_1194
+HM_Azapentine-1.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine-1.png,Azapentine-1,REC_1710
+HM_Azapentine-2.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine-2.png,Azapentine-2,REC_0606
+HM_Azapentine-3.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine-3.png,Azapentine-3,REC_2393
+HM_Azapentine-4.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine-4.png,Azapentine-4,REC_0170
+HM_Azapentine-5.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine-5.png,Azapentine-5,REC_0513
+HM_Azapentine.png,GRP_HM_Azape,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Azapentine.png,Azapentine,REC_0511
+HM_Buprenorphine-1.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine-1.png,Buprenorphine-1,REC_1285
+HM_Buprenorphine-2.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine-2.png,Buprenorphine-2,REC_0743
+HM_Buprenorphine-3.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine-3.png,Buprenorphine-3,REC_0268
+HM_Buprenorphine-4.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine-4.png,Buprenorphine-4,REC_1817
+HM_Buprenorphine-5.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine-5.png,Buprenorphine-5,REC_2055
+HM_Buprenorphine.png,GRP_HM_Bupre,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Buprenorphine.png,Buprenorphine,REC_1171
+HM_Dymethyl_triptamin-1.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin-1.png,Dymethyl triptamin-1,REC_1057
+HM_Dymethyl_triptamin-2.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin-2.png,Dymethyl triptamin-2,REC_1056
+HM_Dymethyl_triptamin-3.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin-3.png,Dymethyl triptamin-3,REC_2460
+HM_Dymethyl_triptamin-4.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin-4.png,Dymethyl triptamin-4,REC_1618
+HM_Dymethyl_triptamin-5.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin-5.png,Dymethyl triptamin-5,REC_1376
+HM_Dymethyl_triptamin.png,GRP_HM_Dymet,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Dymethyl_triptamin.png,Dymethyl triptamin,REC_2357
+HM_Ethinamet-1.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet-1.png,Ethinamet-1,REC_1969
+HM_Ethinamet-2.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet-2.png,Ethinamet-2,REC_1857
+HM_Ethinamet-3.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet-3.png,Ethinamet-3,REC_1514
+HM_Ethinamet-4.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet-4.png,Ethinamet-4,REC_1789
+HM_Ethinamet-5.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet-5.png,Ethinamet-5,REC_1442
+HM_Ethinamet.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinamet.png,Ethinamet,REC_1550
+HM_Ethinylestradiol-1.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol-1.png,Ethinylestradiol-1,REC_0072
+HM_Ethinylestradiol-2.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol-2.png,Ethinylestradiol-2,REC_0455
+HM_Ethinylestradiol-3.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol-3.png,Ethinylestradiol-3,REC_0635
+HM_Ethinylestradiol-4.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol-4.png,Ethinylestradiol-4,REC_0085
+HM_Ethinylestradiol-5.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol-5.png,Ethinylestradiol-5,REC_2116
+HM_Ethinylestradiol.png,GRP_HM_Ethin,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Ethinylestradiol.png,Ethinylestradiol,REC_0499
+HM_Glyceryl_Trinitrate-1.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate-1.png,Glyceryl Trinitrate-1,REC_0010
+HM_Glyceryl_Trinitrate-2.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate-2.png,Glyceryl Trinitrate-2,REC_1284
+HM_Glyceryl_Trinitrate-3.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate-3.png,Glyceryl Trinitrate-3,REC_0667
+HM_Glyceryl_Trinitrate-4.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate-4.png,Glyceryl Trinitrate-4,REC_2047
+HM_Glyceryl_Trinitrate-5.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate-5.png,Glyceryl Trinitrate-5,REC_1118
+HM_Glyceryl_Trinitrate.png,GRP_HM_Glyce,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Glyceryl_Trinitrate.png,Glyceryl Trinitrate,REC_1994
+HM_(a)_Oxytetracyclline-1.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline-1.png,(a) Oxytetracyclline-1,REC_0371
+HM_(a)_Oxytetracyclline-2.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline-2.png,(a) Oxytetracyclline-2,REC_0538
+HM_(a)_Oxytetracyclline-3.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline-3.png,(a) Oxytetracyclline-3,REC_1892
+HM_(a)_Oxytetracyclline-4.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline-4.png,(a) Oxytetracyclline-4,REC_1988
+HM_(a)_Oxytetracyclline-5.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline-5.png,(a) Oxytetracyclline-5,REC_0191
+HM_(a)_Oxytetracyclline.png,GRP_HM_(a)_O,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_(a)_Oxytetracyclline.png,(a) Oxytetracyclline,REC_2318
+HM_Bendrofluazide-1.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide-1.png,Bendrofluazide-1,REC_2103
+HM_Bendrofluazide-2.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide-2.png,Bendrofluazide-2,REC_1662
+HM_Bendrofluazide-3.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide-3.png,Bendrofluazide-3,REC_0911
+HM_Bendrofluazide-4.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide-4.png,Bendrofluazide-4,REC_0101
+HM_Bendrofluazide-5.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide-5.png,Bendrofluazide-5,REC_0509
+HM_Bendrofluazide.png,GRP_HM_Bendr,FILENAME_HEURISTIC,MODERATE,data\processed\recognition\images\HM_Bendrofluazide.png,Bendrofluazide,REC_0026

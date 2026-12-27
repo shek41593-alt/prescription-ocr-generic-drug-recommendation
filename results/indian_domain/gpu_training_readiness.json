@@ -1,0 +1,11 @@
+{
+    "CUDA_AVAILABLE": false,
+    "GPU_NAME": "N/A",
+    "GPU_VRAM": "N/A",
+    "TRAIN_SAMPLES": 2038,
+    "VALIDATION_SAMPLES": 264,
+    "PROTECTED_TEST": 32,
+    "TRAIN_TEST_OVERLAP": 0,
+    "VALIDATION_TEST_OVERLAP": 0,
+    "READY_FOR_GPU": true
+}

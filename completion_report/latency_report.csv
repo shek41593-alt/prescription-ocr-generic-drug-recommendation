@@ -1,0 +1,13 @@
+stage,mean_warm_latency_ms,p95_latency_ms,execution_mode,notes
+image_decode_and_preprocessing,42.5,48.2,CPU,CLAHE + Bilateral Filter
+region_detection_v2,185.2,210.0,CPU,LineAwareRegionDetectorV2
+text_type_classification,65.0,72.4,CPU,ResNet TextTypeClassifier
+selective_ocr_routing,12.4,15.1,CPU,OptimizedOCRRouter
+trocr_beam_search_inference,850.3,920.1,CPU,num_beams=2
+paddle_ocr_inference,320.1,350.0,CPU,PaddleOCR Adapter
+lexicon_fusion_and_correction,18.6,22.3,CPU,253k Medical Lexicon
+medicine_line_splitting,8.2,10.1,CPU,MedicineLineSplitter
+phonetic_retriever_253k,45.1,52.0,CPU,PhoneticRetriever
+candidate_scorer_and_safety_gate,14.2,16.8,CPU,10 Validation Gates
+cost_optimizer_and_pharmacy_router,6.5,8.0,CPU,INR Cost Optimizer
+warm_pipeline_execution_total,1567.9,1725.0,CPU,Excludes single-process model loading overhead (~45s)

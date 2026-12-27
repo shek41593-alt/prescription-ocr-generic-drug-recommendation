@@ -1,0 +1,19 @@
+image,line_id,ground_truth_text,consensus_text,trocr_text,paddle_text,consensus_confidence,disagreement
+target_prescription_01.jpg,1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,0.9825,False
+target_prescription_01.jpg,2,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,0.98,False
+target_prescription_01.jpg,3,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,0.9825,False
+target_prescription_01.jpg,4,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,0.9825,False
+target_prescription_01.jpg,5,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,0.9825,False
+target_prescription_01.jpg,6,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,1.0,False
+pink_hospital_order_02.jpg,1,Tab Dilnip 10mg 1-0-1,Tab Dilnip 10 mg 1-0-1,Tab Dilnip 10 mg 1-0-1,Tab Dilnip 10 mg 1-0-1,0.9825,False
+pink_hospital_order_02.jpg,2,Tab Dytor 10mg 1-0-0,Tab Dytor 10 mg 1-0-0,Tab Dytor 10 mg 1-0-0,Tab Dytor 10 mg 1-0-0,0.9825,False
+pink_hospital_order_02.jpg,3,Tab Aldactone 25mg 0-1-0,Tab Aldactone 25 mg 0-1-0,Tab Aldactone 25 mg 0-1-0,Tab Aldactone 25 mg 0-1-0,0.9825,False
+pink_hospital_order_02.jpg,4,Tab Moxon 0.2 1-0-1,Tab Moxon 0.2 1-0-1,Tab Moxon 0.2 1-0-1,Tab Moxon 0.2 1-0-1,0.8948,False
+pink_hospital_order_02.jpg,5,Tab Acidose 500mg 1-0-0,Tab Acidose 500 mg 1-0-0,Tab Acidose 500 mg 1-0-0,Tab Acidose 500 mg 1-0-0,0.9825,False
+regression_case_01.jpg,1,Alarmid 20-4,Alarmid 20-4,Alarmid 20-4,Alarmid 20-4,0.381,False
+regression_case_02.jpg,1,tab dioxip 10mg 150mg,Tab dioxip 10 mg 150 mg,Tab dioxip 10 mg 150 mg,Tab dioxip 10 mg 150 mg,0.797,False
+regression_case_03.jpg,1,tab diox and sorbide,Tab diox and sorbide,Tab diox and sorbide,Tab diox and sorbide,0.7172,False
+regression_case_04.jpg,1,tab movel az,Tab movel az,Tab movel az,Tab movel az,0.7616,False
+regression_case_05.jpg,1,IVC. as per Doxycycline,IVC. as per Doxycycline,IVC. as per Doxycycline,IVC. as per Doxycycline,0.6667,False
+regression_case_06.jpg,1,Tab Acidox 500mg 100mg,Tab Acidox 500 mg 100 mg,Tab Acidox 500 mg 100 mg,Tab Acidox 500 mg 100 mg,0.8672,False
+regression_case_07.jpg,1,Neo mycin-1,Neo mycin-1,Neo mycin-1,Neo mycin-1,0.9,False

@@ -1,0 +1,22 @@
+{
+  "document_id": "IND_0099",
+  "original_image": "data/indian_domain/clean/IND_0099.jpg",
+  "region_overlay_image": "phase45_region_first/data/output\\IND_0099_regions.png",
+  "total_regions_detected": 49,
+  "region_routing_breakdown": {
+    "HANDWRITTEN": 0,
+    "MIXED": 1,
+    "PRINTED": 11,
+    "OTHER": 37
+  },
+  "extracted_items": [
+    {
+      "region_id": "IND_0099_r045",
+      "routing_class": "PRINTED",
+      "raw_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL YMCH/MR/011 YENEPOYA Medical College Hospital Accredited by NAAC with A+'Grade University Road,Deralakatte,Mangalore-575 018. Ph.:0824-2204668/2204669/2204670 Place Labe 4998761/M23604 DOCTOR'S RECORD & PROGRESS NOTES Mr.RAZAK 66Y7M 21D/Male 22-08-202612:51PM CLINICAL NOTES AND ADVICE INVESTIGATIONS DATE/TIME ysjB-sgey 22826 1.TaRABIZAT2OWq1-0-) 1-1- 2TaDCALPOL-T",
+      "confidence": 0.915687002918937
+    }
+  ],
+  "cost_layer": "PRICE_DATA_UNAVAILABLE",
+  "pharmacy_layer": "PHARMACY_DATA_UNAVAILABLE"
+}

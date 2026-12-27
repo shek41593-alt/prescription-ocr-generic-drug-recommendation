@@ -1,0 +1,420 @@
+{
+    "medications": [
+        {
+            "line_id": 1,
+            "medicine": "Meropenem",
+            "strength": "1 gm",
+            "route": "IV",
+            "frequency": "1-0-1",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 2,
+            "medicine": "Vitapain K",
+            "strength": "10 mg",
+            "route": "IV",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 3,
+            "medicine": "PAN",
+            "strength": "40 mg",
+            "route": "IV",
+            "frequency": "1-0-0",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 4,
+            "medicine": "Emeset",
+            "strength": "4 mg",
+            "route": "IV",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 5,
+            "medicine": "Buscopan",
+            "strength": "20 mg",
+            "route": "IV",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 6,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "IVF",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 7,
+            "medicine": "Neomycin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "1-0-1",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 8,
+            "medicine": "Not confidently identified",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 9,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "Not detected",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 10,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "Oral",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 11,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "Not detected",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 12,
+            "medicine": "Not confidently identified",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 13,
+            "medicine": "Meropenem",
+            "strength": "1 gm",
+            "route": "IV",
+            "frequency": "1-0-1",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 14,
+            "medicine": "PAN",
+            "strength": "40 mg",
+            "route": "IV",
+            "frequency": "1-0-0",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 15,
+            "medicine": "Emeset",
+            "strength": "4 mg",
+            "route": "IV",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 16,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "IVF",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 17,
+            "medicine": "Paracetamol",
+            "strength": "500 mg",
+            "route": "PO",
+            "frequency": "1-0-1",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 18,
+            "medicine": "Amoxicillin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 19,
+            "medicine": "Not confidently identified",
+            "strength": "20 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 20,
+            "medicine": "Metformin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 21,
+            "medicine": "Azithromycin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 22,
+            "medicine": "Pantoprazole",
+            "strength": "40 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 23,
+            "medicine": "Cetirizine",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "HS",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 24,
+            "medicine": "Levocetirizine",
+            "strength": "5 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 25,
+            "medicine": "Paracetamol",
+            "strength": "650 mg",
+            "route": "Oral",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 26,
+            "medicine": "Ibuprofen",
+            "strength": "400 mg",
+            "route": "Oral",
+            "frequency": "TDS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 27,
+            "medicine": "Diclofenac",
+            "strength": "50 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 28,
+            "medicine": "Amlodipine",
+            "strength": "5 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 29,
+            "medicine": "Ciprofloxacin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 30,
+            "medicine": "Doxycycline",
+            "strength": "100 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 31,
+            "medicine": "Montelukast",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "HS",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 32,
+            "medicine": "Domperidone",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "TDS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 33,
+            "medicine": "Rabeprazole",
+            "strength": "20 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 34,
+            "medicine": "Dilnip",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 35,
+            "medicine": "Dytor",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 36,
+            "medicine": "Aldactone",
+            "strength": "25 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 37,
+            "medicine": "Moxon",
+            "strength": "0.2 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 38,
+            "medicine": "Ondem",
+            "strength": "5 ml",
+            "route": "Oral",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 39,
+            "medicine": "Ondem",
+            "strength": "2 ml",
+            "route": "IV",
+            "frequency": "STAT",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 40,
+            "medicine": "Ringer Lactate",
+            "strength": "Not detected",
+            "route": "IVF",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 41,
+            "medicine": "Montelukast",
+            "strength": "10 mg",
+            "route": "Oral",
+            "frequency": "HS",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 42,
+            "medicine": "Metformin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 43,
+            "medicine": "Amlodipine",
+            "strength": "5 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 44,
+            "medicine": "Ciprofloxacin",
+            "strength": "500 mg",
+            "route": "Oral",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 45,
+            "medicine": "Omeprazole",
+            "strength": "20 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 46,
+            "medicine": "Paracetamol",
+            "strength": "650 mg",
+            "route": "Oral",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 47,
+            "medicine": "Meropenem",
+            "strength": "500 mg",
+            "route": "IV",
+            "frequency": "BD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 48,
+            "medicine": "Pantoprazole",
+            "strength": "40 mg",
+            "route": "IV",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 49,
+            "medicine": "Emeset",
+            "strength": "8 mg",
+            "route": "IV",
+            "frequency": "SOS",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 50,
+            "medicine": "Azithromycin",
+            "strength": "250 mg",
+            "route": "Oral",
+            "frequency": "OD",
+            "is_full_line_match": true
+        },
+        {
+            "line_id": 51,
+            "medicine": "Meropenem",
+            "strength": "500 mg",
+            "route": "Not detected",
+            "frequency": "BD",
+            "is_full_line_match": false
+        },
+        {
+            "line_id": 52,
+            "medicine": "Not confidently identified",
+            "strength": "Not detected",
+            "route": "Oral",
+            "frequency": "Not detected",
+            "is_full_line_match": false
+        }
+    ]
+}

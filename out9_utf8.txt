@@ -1,0 +1,704 @@
+﻿============================================================
+PHASE 9 ù INTELLIGENT MEDICINE CORRECTION
+============================================================
+
+--- IMAGE: prescription_01.jpg ---
+
+RAW OCR:
+Dr. Methylû
+MEDICINE CANDIDATE:
+Methylû
+MATCH:
+None
+SIMILARITY:
+0.4615
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Flora Xosco Building Berivatives and Its Derivatives-5
+MEDICINE CANDIDATE:
+Flora Xosco Building Berivatives and Its Derivatives-5
+MATCH:
+None
+SIMILARITY:
+0.2188
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguard from Derivatives
+MEDICINE CANDIDATE:
+uriguard from Derivatives
+MATCH:
+None
+SIMILARITY:
+0.3889
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Neo mycin
+MEDICINE CANDIDATE:
+Neo mycin
+MATCH:
+Neomycin
+SIMILARITY:
+1.0
+STATUS:
+MATCHED
+
+RAW OCR:
+co op atcomad Uadald
+MEDICINE CANDIDATE:
+co op atcomad Uadald
+MATCH:
+None
+SIMILARITY:
+0.3125
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab teriguard
+MEDICINE CANDIDATE:
+teriguard
+MATCH:
+None
+SIMILARITY:
+0.4
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Griseoceo nard di-5
+MEDICINE CANDIDATE:
+Griseoceo nard di-5
+MATCH:
+None
+SIMILARITY:
+0.32
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguard
+MEDICINE CANDIDATE:
+uriguard
+MATCH:
+None
+SIMILARITY:
+0.3158
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguardine
+MEDICINE CANDIDATE:
+uriguardine
+MATCH:
+None
+SIMILARITY:
+0.4762
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Carbuting Time and ItÆs 200mg 200mg 200rpm 7.0rpm
+MEDICINE CANDIDATE:
+Carbuting Time and ItÆs
+MATCH:
+None
+SIMILARITY:
+0.3125
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Sunday holiday
+MEDICINE CANDIDATE:
+Sunday holiday
+MATCH:
+None
+SIMILARITY:
+0.381
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab atconate
+MEDICINE CANDIDATE:
+atconate
+MATCH:
+None
+SIMILARITY:
+0.5
+STATUS:
+NO_MEDICINE_MATCH
+
+--- IMAGE: prescription_02.jpg ---
+
+RAW OCR:
+Swarthi Health consultants
+MEDICINE CANDIDATE:
+Swarthi Health consultants
+MATCH:
+None
+SIMILARITY:
+0.2703
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab urigu
+MEDICINE CANDIDATE:
+urigu
+MATCH:
+None
+SIMILARITY:
+0.3333
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Consulate physician
+MEDICINE CANDIDATE:
+Consulate physician
+MATCH:
+None
+SIMILARITY:
+0.4286
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Mr. Seltium 70
+MEDICINE CANDIDATE:
+Mr. Seltium 70
+MATCH:
+None
+SIMILARITY:
+0.3333
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+27f12f23
+MEDICINE CANDIDATE:
+27f12f23
+MATCH:
+None
+SIMILARITY:
+0.1429
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab distal
+MEDICINE CANDIDATE:
+distal
+MATCH:
+Domperidone
+SIMILARITY:
+0.7692
+STATUS:
+MATCHED_WITH_REVIEW
+
+RAW OCR:
+tab propanone Dihydrocodeine
+MEDICINE CANDIDATE:
+propanone Dihydrocodeine
+MATCH:
+None
+SIMILARITY:
+0.4242
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Mkambrazo
+MEDICINE CANDIDATE:
+Mkambrazo
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+labort 20
+MEDICINE CANDIDATE:
+labort 20
+MATCH:
+None
+SIMILARITY:
+0.375
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab narcosyl D
+MEDICINE CANDIDATE:
+narcosyl D
+MATCH:
+None
+SIMILARITY:
+0.5
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Forapointment distalgesic
+MEDICINE CANDIDATE:
+Forapointment distalgesic
+MATCH:
+None
+SIMILARITY:
+0.375
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguard
+MEDICINE CANDIDATE:
+uriguard
+MATCH:
+None
+SIMILARITY:
+0.3158
+STATUS:
+NO_MEDICINE_MATCH
+
+--- IMAGE: prescription_03.jpg ---
+
+RAW OCR:
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL
+MEDICINE CANDIDATE:
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL
+MATCH:
+None
+SIMILARITY:
+0.1746
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab atconate
+MEDICINE CANDIDATE:
+atconate
+MATCH:
+None
+SIMILARITY:
+0.5
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Hb13485
+MEDICINE CANDIDATE:
+Hb13485
+MATCH:
+None
+SIMILARITY:
+0.1538
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+iso mycin-5
+MEDICINE CANDIDATE:
+iso mycin-5
+MATCH:
+Neomycin
+SIMILARITY:
+0.7368
+STATUS:
+MATCHED_WITH_REVIEW
+
+RAW OCR:
+tab atconatef
+MEDICINE CANDIDATE:
+atconatef
+MATCH:
+None
+SIMILARITY:
+0.4762
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab atcomid
+MEDICINE CANDIDATE:
+atcomid
+MATCH:
+None
+SIMILARITY:
+0.6667
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguard
+MEDICINE CANDIDATE:
+uriguard
+MATCH:
+None
+SIMILARITY:
+0.3158
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Dipipanadihav Pediatric
+MEDICINE CANDIDATE:
+Dipipanadihav Pediatric
+MATCH:
+None
+SIMILARITY:
+0.3636
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab atcomid
+MEDICINE CANDIDATE:
+atcomid
+MATCH:
+None
+SIMILARITY:
+0.6667
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+minicope
+MEDICINE CANDIDATE:
+minicope
+MATCH:
+None
+SIMILARITY:
+0.4444
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab redid
+MEDICINE CANDIDATE:
+redid
+MATCH:
+None
+SIMILARITY:
+0.375
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+nard
+MEDICINE CANDIDATE:
+nard
+MATCH:
+None
+SIMILARITY:
+0.5455
+STATUS:
+NO_MEDICINE_MATCH
+
+--- IMAGE: prescription_04.jpg ---
+
+RAW OCR:
+Outpatient Datasheet
+MEDICINE CANDIDATE:
+Outpatient Datasheet
+MATCH:
+None
+SIMILARITY:
+0.4516
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab nims dioxide
+MEDICINE CANDIDATE:
+nims dioxide
+MATCH:
+None
+SIMILARITY:
+0.4545
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+HB1296
+MEDICINE CANDIDATE:
+HB1296
+MATCH:
+None
+SIMILARITY:
+0.1667
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+sozczczod
+MEDICINE CANDIDATE:
+sozczczod
+MATCH:
+None
+SIMILARITY:
+0.3529
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Dipipanone
+MEDICINE CANDIDATE:
+Dipipanone
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab uriguard
+MEDICINE CANDIDATE:
+uriguard
+MATCH:
+None
+SIMILARITY:
+0.3158
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Dipipanone
+MEDICINE CANDIDATE:
+Dipipanone
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Dmithin Madhav Pediatric
+MEDICINE CANDIDATE:
+Dmithin Madhav Pediatric
+MATCH:
+None
+SIMILARITY:
+0.3429
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Neo mycin-3
+MEDICINE CANDIDATE:
+Neo mycin-3
+MATCH:
+Neomycin
+SIMILARITY:
+0.9474
+STATUS:
+MATCHED
+
+RAW OCR:
+Icycliclasto and itÆs Derivatives
+MEDICINE CANDIDATE:
+Icycliclasto and itÆs Derivatives
+MATCH:
+None
+SIMILARITY:
+0.3256
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+nimsurgical
+MEDICINE CANDIDATE:
+nimsurgical
+MATCH:
+None
+SIMILARITY:
+0.4444
+STATUS:
+NO_MEDICINE_MATCH
+
+--- IMAGE: prescription_05.jpg ---
+
+RAW OCR:
+Dipipanone
+MEDICINE CANDIDATE:
+Dipipanone
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Dipipanone
+MEDICINE CANDIDATE:
+Dipipanone
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Outpatient Datasheet
+MEDICINE CANDIDATE:
+Outpatient Datasheet
+MATCH:
+None
+SIMILARITY:
+0.4516
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Neo mycin-5
+MEDICINE CANDIDATE:
+Neo mycin-5
+MATCH:
+Neomycin
+SIMILARITY:
+0.9474
+STATUS:
+MATCHED
+
+RAW OCR:
+Neo mycin-5
+MEDICINE CANDIDATE:
+Neo mycin-5
+MATCH:
+Neomycin
+SIMILARITY:
+0.9474
+STATUS:
+MATCHED
+
+RAW OCR:
+Dipipanone
+MEDICINE CANDIDATE:
+Dipipanone
+MATCH:
+None
+SIMILARITY:
+0.6
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Carbutamide
+MEDICINE CANDIDATE:
+Carbutamide
+MATCH:
+None
+SIMILARITY:
+0.4545
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+tab atcomid
+MEDICINE CANDIDATE:
+atcomid
+MATCH:
+None
+SIMILARITY:
+0.6667
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+countryloxone-5
+MEDICINE CANDIDATE:
+countryloxone-5
+MATCH:
+None
+SIMILARITY:
+0.48
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Zohnt BD X acet-5
+MEDICINE CANDIDATE:
+Zohnt BD X acet-5
+MATCH:
+None
+SIMILARITY:
+0.4444
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Oxityl prodine-5
+MEDICINE CANDIDATE:
+Oxityl prodine-5
+MATCH:
+None
+SIMILARITY:
+0.5385
+STATUS:
+NO_MEDICINE_MATCH
+
+RAW OCR:
+Orljnice(2
+MEDICINE CANDIDATE:
+Orljnice(2
+MATCH:
+None
+SIMILARITY:
+0.4286
+STATUS:
+NO_MEDICINE_MATCH
+
+------------------------------------------------------------
+Images:
+5
+
+OCR regions:
+59
+
+Medicine candidates:
+59
+
+Matched:
+4
+
+Matched with review:
+2
+
+No match:
+53
+
+Repetitive:
+0
+------------------------------------------------------------
+
+OUTPUT:
+E:\Trocr\results\phase9_medicine_extraction.json
+E:\Trocr\results\phase9_medicine_extraction.csv
+
+LEXICON:
+E:\Trocr\data\medicine_lexicon.json
+
+============================================================

@@ -1,0 +1,475 @@
+{
+  "document_id": "IND_0001",
+  "original_image": "data/indian_domain/clean\\IND_0001.jpg",
+  "total_regions": 22,
+  "lines": [
+    {
+      "line_id": "line_001",
+      "bbox": [
+        252,
+        0,
+        436,
+        35
+      ],
+      "line_text": "BLAEG",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0001_r021",
+          "bbox": [
+            252,
+            0,
+            288,
+            13
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r020",
+          "bbox": [
+            289,
+            0,
+            436,
+            35
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "BLAEG"
+        }
+      ]
+    },
+    {
+      "line_id": "line_002",
+      "bbox": [
+        205,
+        33,
+        437,
+        155
+      ],
+      "line_text": "CHx+9bpm bp130mm D.ELVM",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0001_r019",
+          "bbox": [
+            205,
+            33,
+            437,
+            155
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "CHx+9bpm bp130mm D.ELVM"
+        }
+      ]
+    },
+    {
+      "line_id": "line_003",
+      "bbox": [
+        242,
+        70,
+        292,
+        92
+      ],
+      "line_text": "",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0001_r018",
+          "bbox": [
+            242,
+            70,
+            292,
+            92
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_004",
+      "bbox": [
+        198,
+        103,
+        353,
+        193
+      ],
+      "line_text": "ELVrMG FN R",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0001_r017",
+          "bbox": [
+            198,
+            103,
+            238,
+            123
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r016",
+          "bbox": [
+            241,
+            111,
+            353,
+            193
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "ELVrMG FN R"
+        }
+      ]
+    },
+    {
+      "line_id": "line_005",
+      "bbox": [
+        106,
+        129,
+        171,
+        162
+      ],
+      "line_text": "Adv",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0001_r015",
+          "bbox": [
+            106,
+            129,
+            171,
+            162
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "Adv"
+        }
+      ]
+    },
+    {
+      "line_id": "line_006",
+      "bbox": [
+        217,
+        157,
+        533,
+        208
+      ],
+      "line_text": "WF eon",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0001_r014",
+          "bbox": [
+            217,
+            157,
+            270,
+            179
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "WF"
+        },
+        {
+          "region_id": "IND_0001_r012",
+          "bbox": [
+            326,
+            172,
+            374,
+            189
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r013",
+          "bbox": [
+            375,
+            165,
+            533,
+            208
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "eon"
+        }
+      ]
+    },
+    {
+      "line_id": "line_007",
+      "bbox": [
+        201,
+        207,
+        512,
+        265
+      ],
+      "line_text": "DUOLINt BUDECONY",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0001_r010",
+          "bbox": [
+            201,
+            221,
+            302,
+            265
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r011",
+          "bbox": [
+            295,
+            207,
+            397,
+            234
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "DUOLINt"
+        },
+        {
+          "region_id": "IND_0001_r009",
+          "bbox": [
+            408,
+            221,
+            512,
+            251
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "BUDECONY"
+        }
+      ]
+    },
+    {
+      "line_id": "line_008",
+      "bbox": [
+        269,
+        241,
+        683,
+        392
+      ],
+      "line_text": "rom ROPINOY",
+      "region_count": 3,
+      "regions": [
+        {
+          "region_id": "IND_0001_r006",
+          "bbox": [
+            269,
+            246,
+            522,
+            392
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "rom ROPINOY"
+        },
+        {
+          "region_id": "IND_0001_r008",
+          "bbox": [
+            595,
+            241,
+            618,
+            262
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r007",
+          "bbox": [
+            625,
+            243,
+            683,
+            269
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_009",
+      "bbox": [
+        191,
+        267,
+        674,
+        318
+      ],
+      "line_text": "",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0001_r005",
+          "bbox": [
+            191,
+            267,
+            307,
+            318
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        },
+        {
+          "region_id": "IND_0001_r004",
+          "bbox": [
+            628,
+            287,
+            674,
+            309
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_010",
+      "bbox": [
+        186,
+        298,
+        539,
+        384
+      ],
+      "line_text": "GRBE shet ROPINOY",
+      "region_count": 2,
+      "regions": [
+        {
+          "region_id": "IND_0001_r002",
+          "bbox": [
+            186,
+            317,
+            273,
+            384
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "GRBE shet"
+        },
+        {
+          "region_id": "IND_0001_r003",
+          "bbox": [
+            408,
+            298,
+            539,
+            334
+          ],
+          "region_type": "HANDWRITTEN",
+          "candidate_text": "ROPINOY"
+        }
+      ]
+    },
+    {
+      "line_id": "line_011",
+      "bbox": [
+        701,
+        536,
+        758,
+        588
+      ],
+      "line_text": "",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0001_r001",
+          "bbox": [
+            701,
+            536,
+            758,
+            588
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    },
+    {
+      "line_id": "line_012",
+      "bbox": [
+        53,
+        570,
+        154,
+        588
+      ],
+      "line_text": "",
+      "region_count": 1,
+      "regions": [
+        {
+          "region_id": "IND_0001_r000",
+          "bbox": [
+            53,
+            570,
+            154,
+            588
+          ],
+          "region_type": "OTHER",
+          "candidate_text": ""
+        }
+      ]
+    }
+  ],
+  "medicines": [
+    {
+      "ocr_text": "GRBE shet",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.6279284954071045
+    },
+    {
+      "ocr_text": "ROPINOY",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8630296587944031
+    },
+    {
+      "ocr_text": "rom ROPINOY",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.6953402161598206
+    },
+    {
+      "ocr_text": "BUDECONY",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "REVIEW_REQUIRED",
+      "confidence": 0.8891307711601257
+    },
+    {
+      "ocr_text": "DUOLINt",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8089661002159119
+    },
+    {
+      "ocr_text": "eon",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7004353404045105
+    },
+    {
+      "ocr_text": "WF",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.8312463164329529
+    },
+    {
+      "ocr_text": "Adv",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7887938022613525
+    },
+    {
+      "ocr_text": "ELVrMG FN R",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7558167974154154
+    },
+    {
+      "ocr_text": "CHx+9bpm bp130mm D.ELVM",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7257511218388876
+    },
+    {
+      "ocr_text": "BLAEG",
+      "medicine_name": "UNKNOWN",
+      "verification_status": "HUMAN_VERIFICATION_REQUIRED",
+      "confidence": 0.7012951970100403
+    }
+  ],
+  "cost_layer": "PRICE_DATA_UNAVAILABLE",
+  "pharmacy_layer": "PHARMACY_DATA_UNAVAILABLE"
+}

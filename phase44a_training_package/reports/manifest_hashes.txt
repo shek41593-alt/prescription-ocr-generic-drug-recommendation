@@ -1,0 +1,6 @@
+train_manifest.csv            : 180e05b150c3f9a345e605b8f2a76dabee3ec37a3c5e7c22b5ce92dfc4054351
+validation_manifest.csv       : c5e2eb451ade5b8353bd3f256be7341fbb11a0d5a47e8465134ae43fb0913d6b
+test_manifest_locked.csv      : 457537efe8f2703323ec39e387f99b880ceb69159ee0cfb7769843e63a3f1dc2
+trocr_train.csv               : 6d500ac7837a8435b9beda766c48547fecd1ff6aa65a2759e28c0a91c1278679
+trocr_validation.csv          : a50d8a86e06ea4b40cfbe0745f659369a124a699fa6527b7ef9a2886a17e9aa5
+trocr_test_locked.csv         : 8fc91cfa642a08dcf18ecab28c47a61b2a562ee4814841040ac517de06370400

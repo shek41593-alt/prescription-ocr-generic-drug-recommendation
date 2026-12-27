@@ -1,0 +1,14 @@
+{
+  "dataset_name": "IEEE Dataport Doctor Prescription Dataset",
+  "status": "NOT_DOWNLOADED",
+  "reason": "IEEE Dataport requires manual OAuth/IEEE member authentication.",
+  "found_files": [],
+  "annotations": {
+    "has_bbox": false,
+    "has_polygon": false,
+    "has_word_regions": false,
+    "has_line_regions": false,
+    "has_handwritten_printed_labels": false
+  },
+  "recommendation": "Use Roboflow prescription bbox annotations for region detection, keep IEEE adapter active."
+}

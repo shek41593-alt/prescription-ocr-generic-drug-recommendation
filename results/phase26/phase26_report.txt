@@ -1,0 +1,40 @@
+============================================================
+PHASE 26 — PRESCRIPTION ORDER-LEVEL RECONSTRUCTION REPORT
+============================================================
+
+Baseline Phase 25:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 95.45%
+
+Phase 26 Benchmark Results (52 Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+6-STAGE ABLATION ANALYSIS:
+  A. Phase 25 Baseline             : Full-Line 76.92%, Medicine 95.45%
+  B. Order Object Only             : Full-Line 76.92%, Medicine 95.45%
+  C. Order + Metadata Attachment   : Full-Line 76.92%, Medicine 95.45%
+  D. Order + Cross-Line Consistency: Full-Line 76.92%, Medicine 95.45%
+  E. Order + Vision LLM Recovery   : Full-Line 76.92%, Medicine 95.45%
+  F. Full Phase 26 Pipeline        : Full-Line 76.92%, Medicine 95.45%
+
+------------------------------------------------------------
+KEY PHASE 26 ACHIEVEMENTS
+------------------------------------------------------------
+1. PrescriptionOrder Architecture: Atomic order-level clinical instruction objects.
+2. Cross-Line Consistency Engine: Leakage detection & structural order validation.
+3. Order-Based UI Presentation: Structured order summary table in Streamlit.
+4. Zero False Medicine Identification Rate preserved (0.0%).
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED

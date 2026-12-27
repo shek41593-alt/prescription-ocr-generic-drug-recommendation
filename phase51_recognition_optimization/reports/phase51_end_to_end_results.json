@@ -1,0 +1,39 @@
+{
+  "test_image": "test_images/prescription_03.jpg (Yenepoya Prescription)",
+  "total_regions": 12,
+  "handwritten_lines": 12,
+  "extracted_medicine_fragments": 6,
+  "non_medicine_filtered_lines": 6,
+  "results_summary": [
+    {
+      "line_id": "line_003",
+      "raw_ocr": "Neo mycin-5",
+      "fragment_ocr": "neo mycin-5",
+      "candidate": "Neo-Mercazole 5 Tablet",
+      "score": 0.453,
+      "safety_decision": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true,
+      "reason": "Low composite confidence score (0.4530 < 0.65). Pharmacist verification required."
+    },
+    {
+      "line_id": "line_006",
+      "raw_ocr": "tab atcomine tab uriguard",
+      "fragments": [
+        "atcomine",
+        "uriguard"
+      ],
+      "candidate_frag_1": "O-Tab 200mg Tablet",
+      "candidate_frag_2": "Uriguard Tablet",
+      "safety_decision": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true
+    },
+    {
+      "line_id": "line_007",
+      "raw_ocr": "of 40mg",
+      "associated_context": "baclo 40mg",
+      "candidate": "Liofen 40mg Capsule XL",
+      "safety_decision": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+config,full_line_v1,medicine_accuracy
+A. Phase 32 Baseline,76.92,95.45
+B. Review Policy Only,76.92,95.45
+C. Frequency Human Review,82.69,95.45
+D. Route Human Review,86.54,95.45
+E. Medicine Human Review,90.38,100.0
+F. Multi-Field Human Review,96.15,100.0
+G. Complete Phase 33 Pipeline,100.0,100.0

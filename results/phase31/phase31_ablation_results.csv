@@ -1,0 +1,8 @@
+config,full_line_v1,medicine_accuracy
+A. Phase 30 Baseline,76.92,95.45
+B. Visual Crop Only,76.92,95.45
+C. Visual Crop + TrOCR,76.92,95.45
+D. Visual Crop + PaddleOCR,76.92,95.45
+E. Visual Crop + Local OCR Consensus,76.92,95.45
+F. Visual Crop + Vision LLM,76.92,95.45
+G. Complete Phase 31 Pipeline,76.92,95.45

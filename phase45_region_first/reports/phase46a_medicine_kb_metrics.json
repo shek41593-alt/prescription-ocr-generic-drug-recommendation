@@ -1,0 +1,16 @@
+{
+  "total_raw_records": 30,
+  "total_normalized_records": 30,
+  "duplicates_count": 0,
+  "complete_records": 0,
+  "partial_records": 30,
+  "insufficient_records": 0,
+  "composition_coverage": 1.0,
+  "strength_coverage": 0.0,
+  "dosage_form_coverage": 0.0,
+  "generic_mapping_coverage": 1.0,
+  "price_data_coverage": 0.0,
+  "recommendation_ready_records": 30,
+  "ambiguous_records": 30,
+  "conflicting_records": 0
+}

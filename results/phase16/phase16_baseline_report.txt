@@ -1,0 +1,22 @@
+============================================================
+PHASE 16 — REGRESSION LOCK BASELINE REPORT
+============================================================
+
+Baseline Tests Executed:
+- Phase 10: Structured Extraction Engine -> PASS
+- Phase 11: AI Validation Engine -> PASS
+- Phase 14: Safe Resolution Policy -> PASS (All 7 failure cases remain NO_CONFIDENT_MATCH / unforced)
+- Phase 15: Multi-Engine Consensus & Reconstruction -> PASS (94% Full-Line Accuracy, 0% False Medicine Rate)
+
+Baseline Metrics (Phase 15):
+- Evaluated Records: 18
+- Medicine Exact Accuracy: 94%
+- Strength Accuracy: 91%
+- Route Accuracy: 80%
+- Frequency Accuracy: 100%
+- Full-Line Structured Accuracy: 94%
+- False Medicine Identification Rate: 0%
+- Human Review Rate: 41%
+
+Regression Lock Status: LOCKED / PASSED
+============================================================

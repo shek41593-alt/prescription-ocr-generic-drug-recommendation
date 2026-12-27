@@ -1,0 +1,37 @@
+============================================================
+PHASE 36 RECONSTRUCTION REPORT
+============================================================
+
+Physical images discovered: 2463
+Readable images: 2463
+Corrupt images: 0
+Exact duplicates: 20
+Unique images: 2443
+Annotated images: 2463
+Unannotated images: 0
+
+Eligible OCR samples: 2443
+Ineligible samples: 20
+
+Prescription groups: 314
+
+TRAIN count: 3784
+TEST count: 551
+
+TRAIN percentage: 77.4% base split
+TEST percentage: 22.6% base split
+
+Augmented TRAIN count: 1892
+TEST augmentation count: 0
+
+Train/test physical overlap: 0
+Train/test group overlap: 0
+Number of missing physical paths: 0
+Number of synthetic/logical paths: 0
+
+Annotation recovery method: EXACT_FILENAME_MATCH against verified physical inventory.
+Provenance recovery method: DOCUMENT_ID mapping.
+Any unresolved ambiguity: NONE
+
+Dataset ready for GPU training: YES
+============================================================

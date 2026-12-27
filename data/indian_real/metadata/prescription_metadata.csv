@@ -1,0 +1,1 @@
+record_id,document_id,writer_id,source_id,collection_date,consent_status,deidentification_status,language,script,prescription_type,handwriting_type,printed_or_handwritten,mixed_content,image_quality,capture_device,resolution,lighting_condition,blur_level,perspective_level,background_type,medicine_count,annotation_status,split,notes

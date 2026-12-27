@@ -1,0 +1,24 @@
+prediction,confidence,correct,status
+Meropenem,0.9825,True,MATCHED
+Vitapain K,0.98,True,MATCHED
+PAN,0.9825,True,MATCHED
+Emeset,0.9825,True,MATCHED
+Buscopan,0.9825,True,MATCHED
+Normal Saline,1.0,True,EXTRACTED
+Dilnip,0.98,True,MATCHED
+Dytor,0.98,True,MATCHED
+Aldactone,0.98,True,MATCHED
+Not confidently identified,0.8472,False,NO_CONFIDENT_MATCH
+Acidose,0.98,True,MATCHED
+YENEPOYA MEDICAL COLLEGE HOSPITAL,1.0,True,NON_MEDICINE
+Dr. Smith MBBS MD Consultant Physician,1.0,True,NON_MEDICINE
+Amoxicillin,0.975,True,MATCHED
+Not confidently identified,0.8825,False,NO_CONFIDENT_MATCH
+Cetirizine,0.98,True,MATCHED
+Not confidently identified,0.381,True,NO_CONFIDENT_MATCH
+Not confidently identified,0.7006,True,NO_CONFIDENT_MATCH
+Not confidently identified,0.4444,True,NO_CONFIDENT_MATCH
+Not confidently identified,0.5333,True,NO_CONFIDENT_MATCH
+Not confidently identified,0.6667,True,NO_CONFIDENT_MATCH
+Not confidently identified,0.8058,True,NO_CONFIDENT_MATCH
+Neomycin,0.9,True,MATCHED

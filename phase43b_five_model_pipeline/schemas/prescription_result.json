@@ -1,0 +1,69 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "PrescriptionResult",
+    "type": "object",
+    "properties": {
+        "request_id": {
+            "type": "string"
+        },
+        "image": {
+            "type": "object",
+            "properties": {
+                "filename": {
+                    "type": "string"
+                },
+                "quality_status": {
+                    "type": "string"
+                },
+                "handwriting_detected": {
+                    "type": [
+                        "boolean",
+                        "string",
+                        "null"
+                    ]
+                },
+                "handwriting_regions": {
+                    "type": "array"
+                }
+            },
+            "required": [
+                "filename",
+                "quality_status"
+            ]
+        },
+        "ocr_candidates": {
+            "type": "array"
+        },
+        "medicines": {
+            "type": "array"
+        },
+        "validation": {
+            "type": "object"
+        },
+        "generic_options": {
+            "type": "array"
+        },
+        "cost_comparison": {
+            "type": "object"
+        },
+        "pharmacy_routing": {
+            "type": "object"
+        },
+        "human_review": {
+            "type": "object"
+        },
+        "overall_status": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "request_id",
+        "image",
+        "ocr_candidates",
+        "medicines",
+        "validation",
+        "cost_comparison",
+        "pharmacy_routing",
+        "overall_status"
+    ]
+}

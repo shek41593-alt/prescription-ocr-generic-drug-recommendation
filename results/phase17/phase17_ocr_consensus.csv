@@ -1,0 +1,14 @@
+line_id,raw_ocr,trocr_text,paddle_text,consensus_text,candidate,confidence
+1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,,0.9825
+2,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,,0.98
+3,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,,0.9825
+4,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,,0.9825
+5,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,,0.9825
+6,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,,1.0
+7,Tab Neo mycin 500mg 1-0-1,Tab Neo mycin 500mg 1-0-1,Tab Neo mycin 500mg 1-0-1,Tab Neo mycin 500mg 1-0-1,,0.98
+8,tab dioxip 10mg 150mg,tab dioxip 10mg 150mg,tab dioxip 10mg 150mg,tab dioxip 10mg 150mg,,0.7006
+9,Alarmid 20-4,Alarmid 20-4,Alarmid 20-4,Alarmid 20-4,,0.381
+10,tab movel az,tab movel az,tab movel az,tab movel az,,0.5333
+11,IVC. as per Doxycycline,IVC. as per Doxycycline,IVC. as per Doxycycline,IVC. as per Doxycycline,,0.6667
+12,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,,0.8058
+13,YENEPOYA MEDICAL COLLEGE HOSPITAL,YENEPOYA MEDICAL COLLEGE HOSPITAL,YENEPOYA MEDICAL COLLEGE HOSPITAL,YENEPOYA MEDICAL COLLEGE HOSPITAL,,1.0

@@ -1,0 +1,19 @@
+{
+    "model": "ppocrv5",
+    "data_manifest": "PRESENT",
+    "dependency_status": "READY",
+    "model_load_status": "READY",
+    "processor_status": "NOT_READY",
+    "image_preprocessing_status": "NOT_READY",
+    "target_preprocessing_status": "NOT_READY",
+    "forward_pass_status": "READY",
+    "loss_status": "NOT_READY",
+    "backward_pass_status": "NOT_READY",
+    "decode_status": "READY",
+    "gpu_status": "INSUFFICIENT",
+    "memory_status": "INSUFFICIENT",
+    "training_status": "NOT_READY",
+    "inference_status": "READY",
+    "overall_status": "NOT_READY",
+    "blocking_reason": "DETECTION_LABELS NOT_AVAILABLE - training impossible natively"
+}

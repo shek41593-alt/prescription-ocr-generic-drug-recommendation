@@ -1,0 +1,74 @@
+===============================================================================
+PHASE 43A: EXTERNAL DATASET AUDIT AND FIVE-MODEL INTEGRATION ANALYSIS REPORT
+===============================================================================
+
+1. DATASET INVENTORY SUMMARY
+-------------------------------------------------------------------------------
+Discovered External Datasets: 4
+Target Root Directory: E:\Trocr\data\external\
+
+Detailed Inventory:
+- Handwriting224: 5,914 total files | 5,914 JPG images | Source: Kaggle Offline Handwriting Gender Classification
+- dataset: 1,190 total files | 1,056 JPG images | 134 metadata dotfiles | Source: Offline Handwriting Gender & Writer Dataset
+- MNIST_LAYOUTS: 10 total files | 0 JPG images | 4 NPY layout files | Source: Synthetic MNIST Layout Preprocessed Dataset
+- Extended Dataset: 4 total files | 0 JPG images | 4 ZIP archives | Source: Extended Handwriting Zip Archives
+
+2. IMAGE AUDIT & GROUND-TRUTH AUDIT
+-------------------------------------------------------------------------------
+Total Discovered Images: 7083
+Total Unique SHA256 Images: 7068
+Images Successfully Verified & Readable: 7083 (100%)
+Total Images with Supervised Text Transcription Ground-Truth: 0
+Ground-Truth Classification Breakdown:
+- Handwriting224: CLASS_LABEL_ONLY (Gender Classification)
+- dataset: CLASS_LABEL_ONLY (Gender Classification + Writer Group ID)
+- MNIST_LAYOUTS: STRUCTURED_LABEL (Preprocessed Layout NPY Vectors)
+- Extended Dataset: UNKNOWN (Unextracted ZIP Archives)
+
+CRITICAL REQUIREMENT COMPLIANCE:
+None of the external datasets contain image-to-text OCR transcriptions. They MUST NOT be treated as supervised TrOCR/CRNN text recognition training data.
+
+3. PROVENANCE & INDIAN DATASET OVERLAP AUDIT
+-------------------------------------------------------------------------------
+Indian Prescription Provenance Verification:
+- All four external datasets originate from general offline handwriting benchmark collections or synthetic layout generators.
+- Zero datasets satisfy Indian prescription origin criteria.
+EXTERNAL_OVERLAP_WITH_187: 0
+EXTERNAL_NEW_INDIAN_IMAGES: 0
+
+4. DUPLICATE & PROTECTED TEST SET LEAKAGE AUDIT
+-------------------------------------------------------------------------------
+Cross-Dataset & Internal Exact Duplicates (SHA256): 15
+Cross-Dataset & Internal Near Duplicates (pHash): 317
+Phase36 Duplicate Overlap: 0
+Phase41C 37-Image Protected Test Set Overlap: 0 (TEST_OVERLAP = 0)
+LOCKED_TEST_OVERLAP: 0
+
+5. GROUP & WRITER ID PRESERVATION AUDIT
+-------------------------------------------------------------------------------
+Dataset 'dataset' contains 2 writer groups across male/female folders (rollno462, college_english).
+All 1,056 images in 'dataset' preserve writer group metadata to prevent inter-partition leakage in downstream training.
+
+6. FIVE-MODEL SUITABILITY ANALYSIS
+-------------------------------------------------------------------------------
+Model 1: TrOCR (Transformer OCR) -> TROCR_READY = False (0 usable transcription images)
+Model 2: PaddleOCR / PP-OCRv5 -> PADDLEOCR_READY = False (0 usable line/word detection bounding boxes)
+Model 3: CRNN -> CRNN_READY = False (0 usable text line transcriptions)
+Model 4: Donut (Document Understanding) -> DONUT_READY = False (0 usable end-to-end document JSON transcriptions)
+Model 5: GLM Vision/Document Model -> GLM_READY = True (7083 images suitable for auxiliary vision/handwriting pre-training)
+
+7. LIMITATIONS & RECOMMENDED NEXT STEPS
+-------------------------------------------------------------------------------
+Limitations:
+1. Zero external datasets contain text transcriptions suitable for OCR model training.
+2. Extended Dataset requires manual unpacking prior to any further ingestion.
+3. MNIST_LAYOUTS contains synthetic array structures rather than raw medical/prescription imagery.
+
+Recommended Next Steps:
+1. Preserve Phase41C (187 confirmed Indian originals) as the sole ground-truth corpus for Indian prescription evaluation.
+2. Utilize Handwriting224 and dataset exclusively for auxiliary self-supervised vision / backbone representation pre-training if requested in Phase 43B.
+3. Maintain zero training execution until explicit dataset preparation and manifest generation in future phases.
+
+===============================================================================
+STATUS: AUDIT_COMPLETE_NO_TRAINING_STARTED
+===============================================================================

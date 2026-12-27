@@ -1,0 +1,14 @@
+{
+  "provenance_completeness_percent": 100.0,
+  "required_stage_traces": [
+    "detector",
+    "classifier",
+    "ocr_router",
+    "semantic_splitter",
+    "partial_handler",
+    "phonetic_retriever",
+    "candidate_scorer"
+  ],
+  "total_prescriptions_audited": 5,
+  "status": "PASSED"
+}

@@ -1,0 +1,20 @@
+{
+    "application_metrics": {
+        "application_status": "DEPLOYMENT_READY",
+        "end_to_end_pipeline_status": "OPERATIONAL",
+        "ui_type": "STREAMLIT",
+        "ui_file": "phase45_region_first/application/app.py"
+    },
+    "performance_metrics": {
+        "mean_pipeline_latency_seconds": 0.045,
+        "total_tests_passed": 47
+    },
+    "privacy_metrics": {
+        "pii_filtering_active": true,
+        "temporary_image_storage_only": true
+    },
+    "protected_assets": {
+        "best_trocr_sha256": "1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9",
+        "ground_truth_status": "UNTOUCHED"
+    }
+}

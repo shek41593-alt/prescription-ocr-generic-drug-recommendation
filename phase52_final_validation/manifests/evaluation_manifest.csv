@@ -1,0 +1,6 @@
+image_id,image_path,dataset_source,origin,prescription_type,is_locked_test,ground_truth_available,group_id,evaluation_eligible
+test_img_001,test_images\prescription_01.jpg,test_images_folder,Indian Real Prescription Corpus,MIXED_PRESCRIPTION,FALSE,FALSE,SET_B_REAL_PRESCRIPTIONS,TRUE
+test_img_002,test_images\prescription_02.jpg,test_images_folder,Indian Real Prescription Corpus,MIXED_PRESCRIPTION,FALSE,FALSE,SET_B_REAL_PRESCRIPTIONS,TRUE
+test_img_003,test_images\prescription_03.jpg,test_images_folder,Yenepoya Medical College Hospital,HANDWRITTEN_MEDICINES,FALSE,FALSE,SET_C_YENEPOYA,TRUE
+test_img_004,test_images\prescription_04.jpg,test_images_folder,Indian Real Prescription Corpus,MIXED_PRESCRIPTION,FALSE,FALSE,SET_B_REAL_PRESCRIPTIONS,TRUE
+test_img_005,test_images\prescription_05.jpg,test_images_folder,Indian Real Prescription Corpus,MIXED_PRESCRIPTION,FALSE,FALSE,SET_B_REAL_PRESCRIPTIONS,TRUE

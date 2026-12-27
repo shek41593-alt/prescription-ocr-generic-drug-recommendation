@@ -1,0 +1,24 @@
+{
+  "evidence_transparency_policy": "EXPLICIT_MULTI_COMPONENT_BREAKDOWN",
+  "evaluated_sample_line": "neo mycin-5",
+  "candidate_evaluations": [
+    {
+      "brand_name": "Neo-Mercazole 5 Tablet",
+      "overall_score": 0.453,
+      "score_breakdown": {
+        "brand_score": 0.453,
+        "generic_score": 0.21,
+        "char_ngram_score": 0.42,
+        "phonetic_score": 0.6667,
+        "composition_score": 0.0,
+        "strength_score": 1.0,
+        "form_score": 1.0,
+        "route_score": 0.5,
+        "context_score": 1.0
+      },
+      "safety_decision": "LOW_CONFIDENCE_CANDIDATES",
+      "requires_human_review": true,
+      "reason": "Low composite confidence score (0.4530 < 0.65). Pharmacist verification required."
+    }
+  ]
+}

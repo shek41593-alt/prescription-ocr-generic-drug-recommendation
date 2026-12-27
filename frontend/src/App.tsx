@@ -1,69 +1,59 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { checkBackendHealth } from './services/api';
+import { Header } from './components/Header';
+import { Sidebar } from './components/Sidebar';
 
-const Home = () => <div><h2>Home</h2><p>Welcome to AI Prescription Reader</p></div>;
+import { Dashboard } from './pages/Dashboard';
+import { NewPrescription } from './pages/NewPrescription';
+import { PrescriptionReader } from './pages/PrescriptionReader';
+import { MedicineMatching } from './pages/MedicineMatching';
+import { PharmacistWorkbench } from './pages/PharmacistWorkbench';
+import { PharmacyComparison } from './pages/PharmacyComparison';
+import { SystemHealth } from './pages/SystemHealth';
+import { AuditHistory } from './pages/AuditHistory';
+import { MedicalKnowledge } from './pages/MedicalKnowledge';
+import { Settings } from './pages/Settings';
 
-const Scan = () => {
-    return (
-        <div className="p-4 border rounded relative">
-            <h2 className="text-xl font-bold mb-2">Prescription Scanner</h2>
-            <button className="bg-blue-500 text-white px-4 py-2 rounded mb-4">Upload Image</button>
-            <div className="border border-dashed p-10 text-center mb-4">
-                Camera/Capture placeholder
-            </div>
-            <p className="text-sm text-gray-500">Supported formats: JPG, PNG</p>
-            <p className="text-red-500 mt-4 text-sm font-semibold">OCR will be connected in a later phase</p>
-        </div>
-    );
-};
-
-const Processing = () => <div><h2>Processing</h2><p>Analysis in progress... (Simulated for Phase 1)</p></div>;
-const Results = () => <div><h2>Results</h2><p>No OCR implementation exists yet.</p></div>;
-const Verification = () => <div><h2>Verification</h2><p>Verify extracted medicines here.</p></div>;
-const History = () => <div><h2>Prescription History</h2><p>No real data implemented.</p></div>;
-
-function App() {
-    const [backendStatus, setBackendStatus] = useState<boolean | null>(null);
+export default function App() {
+    const [backendConnected, setBackendConnected] = useState<boolean | null>(null);
 
     useEffect(() => {
-        checkBackendHealth().then(status => setBackendStatus(status));
+        checkBackendHealth().then((status) => setBackendConnected(status));
+        const interval = setInterval(() => {
+            checkBackendHealth().then((status) => setBackendConnected(status));
+        }, 10000);
+        return () => clearInterval(interval);
     }, []);
 
     return (
         <BrowserRouter>
-            <div className="min-h-screen bg-gray-100 flex flex-col p-4 w-full">
-                <header className="bg-white shadow p-4 mb-4 rounded flex justify-between items-center w-full">
-                    <h1 className="text-2xl font-bold">AI Prescription Reader Analyzer</h1>
-                    <div>
-                        <span className={`text-sm font-bold p-2 rounded ${backendStatus === null ? 'bg-gray-200 text-gray-600' : backendStatus ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}`}>
-                            {backendStatus === null ? 'Checking Backend...' : backendStatus ? 'Backend: Connected' : 'Backend: Offline'}
-                        </span>
-                    </div>
-                </header>
+            <div className="flex min-h-screen bg-slate-950 font-sans text-slate-100 selection:bg-teal-500 selection:text-white">
+                {/* Navigation Sidebar */}
+                <Sidebar />
 
-                <nav className="flex gap-4 mb-4">
-                    <Link to="/" className="text-blue-600 hover:underline">Home</Link>
-                    <Link to="/scan" className="text-blue-600 hover:underline">Scan/Upload</Link>
-                    <Link to="/processing" className="text-blue-600 hover:underline">Processing</Link>
-                    <Link to="/results" className="text-blue-600 hover:underline">Results</Link>
-                    <Link to="/verification" className="text-blue-600 hover:underline">Verification</Link>
-                    <Link to="/history" className="text-blue-600 hover:underline">History</Link>
-                </nav>
+                {/* Main Content Area */}
+                <div className="flex-1 flex flex-col min-w-0">
+                    <Header backendConnected={backendConnected} activeReviewer="PHARMACIST_001" />
 
-                <main className="flex-grow bg-white p-6 shadow rounded">
-                    <Routes>
-                        <Route path="/" element={<Home />} />
-                        <Route path="/scan" element={<Scan />} />
-                        <Route path="/processing" element={<Processing />} />
-                        <Route path="/results" element={<Results />} />
-                        <Route path="/verification" element={<Verification />} />
-                        <Route path="/history" element={<History />} />
-                    </Routes>
-                </main>
+                    <main className="flex-1 p-6 overflow-y-auto">
+                        <Routes>
+                            <Route path="/" element={<Navigate to="/dashboard" replace />} />
+                            <Route path="/dashboard" element={<Dashboard />} />
+                            <Route path="/prescriptions/new" element={<NewPrescription />} />
+                            <Route path="/prescriptions/:scanId" element={<PrescriptionReader />} />
+                            <Route path="/prescriptions/:scanId/medicines" element={<MedicineMatching />} />
+                            <Route path="/reviews" element={<PharmacistWorkbench />} />
+                            <Route path="/medical-knowledge" element={<MedicalKnowledge />} />
+                            <Route path="/pharmacies" element={<PharmacyComparison />} />
+                            <Route path="/system/health" element={<SystemHealth />} />
+                            <Route path="/audit" element={<AuditHistory />} />
+                            <Route path="/settings" element={<Settings />} />
+                            <Route path="*" element={<Navigate to="/dashboard" replace />} />
+                        </Routes>
+                    </main>
+                </div>
             </div>
         </BrowserRouter>
     );
 }
-
-export default App;

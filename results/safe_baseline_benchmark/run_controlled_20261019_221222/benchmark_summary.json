@@ -1,0 +1,100 @@
+{
+  "benchmark_name": "Controlled Memory-Safe OCR Baseline Benchmark (Locked Test Manifest)",
+  "timestamp": "2026-10-19T22:13:20.057382",
+  "manifest_file": "E:\\Trocr\\phase44a_training_package\\manifests\\test_manifest_locked.csv",
+  "total_manifest_samples": 17,
+  "blocked_configurations": {
+    "TrOCR_LineSegmented": {
+      "description": "TrOCR + LineAwareRegionDetectorV2",
+      "status": "BLOCKED",
+      "reason": "Host free physical RAM (~1.7 GB) is insufficient to allocate the 1.33 GB TrOCR checkpoint (requires >= 2.5 GB). Loading omitted to protect host stability.",
+      "evaluated": false
+    },
+    "TrOCR_DirectPage_Ablation": {
+      "description": "TrOCR Direct Page (Ablation Baseline)",
+      "status": "BLOCKED",
+      "reason": "Host free physical RAM (~1.7 GB) is insufficient to allocate the 1.33 GB TrOCR checkpoint (requires >= 2.5 GB). Loading omitted to protect host stability.",
+      "evaluated": false
+    }
+  },
+  "corpus_metrics": {
+    "PaddleOCR_FullPage": {
+      "configuration_description": "Full-Page PaddleOCR (DBNet + SVTR/CRNN)",
+      "operational_status": "READY",
+      "total_manifest_samples": 17,
+      "successful_samples": 12,
+      "failed_samples": 5,
+      "exact_matches": 5,
+      "exact_match_rate_pct": 29.41,
+      "corpus_cer_raw": 0.6902,
+      "corpus_wer_raw": 0.6767,
+      "corpus_cer_lower": 0.6902,
+      "corpus_wer_lower": 0.6767,
+      "latency_mean_ms": 913.8,
+      "latency_median_ms": 104.57,
+      "latency_p95_ms": 2764.81,
+      "errors": [
+        "IND_0106: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 2250720 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0107: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1545264 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0109: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 13086528 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0110: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1891776 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0112: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 19686240 bytes in function 'cv::OutOfMemoryError'\n"
+      ]
+    },
+    "Fusion_Confidence_Fallback": {
+      "configuration_description": "RegionOCRAdapterFusion (Fallback Mode: PaddleOCR single-model)",
+      "operational_status": "READY_FALLBACK_MODE",
+      "total_manifest_samples": 17,
+      "successful_samples": 12,
+      "failed_samples": 5,
+      "exact_matches": 0,
+      "exact_match_rate_pct": 0.0,
+      "corpus_cer_raw": 0.92,
+      "corpus_wer_raw": 0.9989,
+      "corpus_cer_lower": 0.9171,
+      "corpus_wer_lower": 0.9978,
+      "latency_mean_ms": 3403.07,
+      "latency_median_ms": 485.76,
+      "latency_p95_ms": 12725.34,
+      "errors": [
+        "IND_0106: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 2250720 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0107: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1545264 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0109: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 13086528 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0110: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1891776 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0112: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 19686240 bytes in function 'cv::OutOfMemoryError'\n"
+      ]
+    },
+    "Fusion_LexiconAware_Fallback": {
+      "configuration_description": "LexiconAwareOCRAdapterFusion (Fallback Mode: PaddleOCR + Medical Lexicon)",
+      "operational_status": "READY_FALLBACK_MODE",
+      "total_manifest_samples": 17,
+      "successful_samples": 12,
+      "failed_samples": 5,
+      "exact_matches": 0,
+      "exact_match_rate_pct": 0.0,
+      "corpus_cer_raw": 0.926,
+      "corpus_wer_raw": 1.0011,
+      "corpus_cer_lower": 0.9234,
+      "corpus_wer_lower": 1.0011,
+      "latency_mean_ms": 3403.07,
+      "latency_median_ms": 485.76,
+      "latency_p95_ms": 12725.34,
+      "errors": [
+        "IND_0106: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 2250720 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0107: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1545264 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0109: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 13086528 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0110: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1891776 bytes in function 'cv::OutOfMemoryError'\n",
+        "IND_0112: Image load failed (error): OpenCV(4.11.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 19686240 bytes in function 'cv::OutOfMemoryError'\n"
+      ]
+    }
+  },
+  "database_safety_audit": {
+    "status": "STRICTLY_READ_ONLY",
+    "db_path": "E:\\Trocr\\backend\\data\\persistence\\prescriptions.db",
+    "sha_before": "602874a84482f9a9000c4f1a098698233c100bdc90570609361bf18607970545",
+    "sha_after": "602874a84482f9a9000c4f1a098698233c100bdc90570609361bf18607970545",
+    "mtime_before": 1792346644.5411944,
+    "mtime_after": 1792346644.5411944,
+    "unmodified": true
+  }
+}

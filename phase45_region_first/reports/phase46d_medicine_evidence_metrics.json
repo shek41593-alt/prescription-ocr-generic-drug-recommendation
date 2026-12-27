@@ -1,0 +1,22 @@
+{
+  "local_sources_discovered": 1,
+  "relevant_medicine_sources": 1,
+  "total_medicine_records_discovered": 30,
+  "canonical_medicines_enriched": 0,
+  "strength_coverage": 0.0,
+  "dosage_form_coverage": 0.0,
+  "pack_size_coverage": 0.0,
+  "manufacturer_coverage": 0.0,
+  "price_coverage": 0.0,
+  "equivalence_ready_count": 0,
+  "price_comparison_ready_count": 0,
+  "conflict_count": 0,
+  "missing_fields": [
+    "strength",
+    "dosage_form",
+    "pack_size",
+    "manufacturer",
+    "price"
+  ],
+  "phase_46d_status": "NO_LOCAL_MEDICINE_EVIDENCE_SOURCE"
+}

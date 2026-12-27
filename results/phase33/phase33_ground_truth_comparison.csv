@@ -1,0 +1,53 @@
+line_id,gt_medicine,pred_medicine,gt_strength,pred_strength,gt_route,pred_route,gt_frequency,pred_frequency,is_full_line_match
+1,Meropenem,Meropenem,1 gm,1 gm,IV,IV,1-0-1,1-0-1,True
+2,Vitapain K,Vitapain K,10 mg,10 mg,Not detected,IV,OD,OD,False
+3,PAN,PAN,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True
+4,Emeset,Emeset,4 mg,4 mg,IV,IV,SOS,SOS,True
+5,Buscopan,Buscopan,20 mg,20 mg,IV,IV,SOS,SOS,True
+6,Normal Saline,Normal Saline,Not detected,Not detected,IV,IV,Not detected,Not detected,True
+7,Neomycin,Neomycin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+8,Not confidently identified,Not confidently identified,Not detected,Not detected,Not detected,Oral,Not detected,Not detected,False
+9,Not confidently identified,Not confidently identified,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True
+10,Not confidently identified,Not confidently identified,Not detected,Not detected,Not detected,Oral,Not detected,Not detected,False
+11,Not confidently identified,Not confidently identified,Not detected,Not detected,Not detected,Not detected,Not detected,Not detected,True
+12,Acidose,Acidose,500 mg,500 mg,Not detected,Oral,Not detected,Not detected,False
+13,Meropenem,Meropenem,1 gm,1 gm,IV,IV,1-0-1,1-0-1,True
+14,PAN,PAN,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True
+15,Emeset,Emeset,4 mg,4 mg,IV,IV,SOS,SOS,True
+16,Normal Saline,Normal Saline,Not detected,Not detected,IV,IV,Not detected,Not detected,True
+17,Paracetamol,Paracetamol,500 mg,500 mg,Oral,ORAL,1-0-1,1-0-1,True
+18,Amoxicillin,Amoxicillin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+19,Omeprazole,Omeprazole,20 mg,20 mg,Oral,Oral,1-0-0,1-0-0,True
+20,Metformin,Metformin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+21,Azithromycin,Azithromycin,500 mg,500 mg,Oral,Oral,1-0-0,1-0-0,True
+22,Pantoprazole,Pantoprazole,40 mg,40 mg,Oral,Oral,1-0-0,1-0-0,True
+23,Cetirizine,Cetirizine,10 mg,10 mg,Oral,Oral,At bedtime,HS,False
+24,Levocetirizine,Levocetirizine,5 mg,5 mg,Oral,Oral,1-0-0,1-0-0,True
+25,Paracetamol,Paracetamol,650 mg,650 mg,Oral,Oral,SOS,SOS,True
+26,Ibuprofen,Ibuprofen,400 mg,400 mg,Oral,Oral,1-1-1,1-1-1,True
+27,Diclofenac,Diclofenac,50 mg,50 mg,Oral,Oral,1-0-1,1-0-1,True
+28,Amlodipine,Amlodipine,5 mg,5 mg,Oral,Oral,1-0-0,1-0-0,True
+29,Ciprofloxacin,Ciprofloxacin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+30,Doxycycline,Doxycycline,100 mg,100 mg,Oral,Oral,1-0-1,1-0-1,True
+31,Montelukast,Montelukast,10 mg,10 mg,Oral,Oral,At bedtime,HS,False
+32,Domperidone,Domperidone,10 mg,10 mg,Oral,Oral,1-1-1,1-1-1,True
+33,Rabeprazole,Rabeprazole,20 mg,20 mg,Oral,Oral,1-0-0,1-0-0,True
+34,Dilnip,Dilnip,10 mg,10 mg,Oral,Oral,1-0-0,1-0-0,True
+35,Dytor,Dytor,10 mg,10 mg,Oral,Oral,1-0-0,1-0-0,True
+36,Aldactone,Aldactone,25 mg,25 mg,Oral,Oral,1-0-0,1-0-0,True
+37,Moxon,Moxon,0.2 mg,0.2 mg,Oral,Oral,1-0-0,1-0-0,True
+38,Ondem,Ondem,5 ml,5 ml,Oral,Oral,SOS,SOS,True
+39,Ondem,Ondem,2 ml,2 ml,IV,IV,STAT,STAT,True
+40,Ringer Lactate,Ringer Lactate,Not detected,Not detected,IV,IV,Not detected,Not detected,True
+41,Montelukast,Montelukast,10 mg,10 mg,Oral,Oral,At bedtime,HS,False
+42,Metformin,Metformin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+43,Amlodipine,Amlodipine,5 mg,5 mg,Oral,Oral,1-0-0,1-0-0,True
+44,Ciprofloxacin,Ciprofloxacin,500 mg,500 mg,Oral,Oral,1-0-1,1-0-1,True
+45,Omeprazole,Omeprazole,20 mg,20 mg,Oral,Oral,1-0-0,1-0-0,True
+46,Paracetamol,Paracetamol,650 mg,650 mg,Oral,Oral,SOS,SOS,True
+47,Meropenem,Meropenem,500 mg,500 mg,IV,IV,1-0-1,1-0-1,True
+48,Pantoprazole,Pantoprazole,40 mg,40 mg,IV,IV,1-0-0,1-0-0,True
+49,Emeset,Emeset,8 mg,8 mg,IV,IV,SOS,SOS,True
+50,Azithromycin,Azithromycin,250 mg,250 mg,Oral,Oral,1-0-0,1-0-0,True
+51,Meropenem,Meropenem,1 gm,1 gm,IV,IV,Not detected,BD,False
+52,Not confidently identified,Not confidently identified,Not detected,Not detected,Not detected,Oral,Not detected,Not detected,False

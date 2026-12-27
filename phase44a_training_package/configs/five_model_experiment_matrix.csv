@@ -1,0 +1,6 @@
+model,role,training_possible,inference_possible,dataset,ground_truth_type,training_manifest,validation_manifest,test_manifest,status,reason
+trocr,PRIMARY_HANDWRITTEN_TEXT_RECOGNITION,TRUE,TRUE,Phase41C_IndianDomain,TEXT_TRANSCRIPTION,trocr_train.csv,trocr_validation.csv,trocr_test_locked.csv,READY,HuggingFace Transformers / PyTorch training pipeline fully prepared and verified.
+paddleocr,TEXT_DETECTION_AND_COMPLEMENTARY_OCR,FALSE,TRUE,Phase41C_IndianDomain,BOUNDING_BOX_DETECTION,N/A,N/A,N/A,DETECTION_TRAINING_BLOCKED,PP-OCRv5 inference engine ready. Supervised detection bounding box training labels absent.
+crnn,CONVENTIONAL_OCR_BASELINE,FALSE,FALSE,Phase41C_IndianDomain,CHARACTER_SEQUENCE,N/A,N/A,N/A,BLOCKED,Model weight checkpoint (.pth) absent in workspace.
+donut,DOCUMENT_LEVEL_STRUCTURED_UNDERSTANDING,FALSE,FALSE,Phase41C_IndianDomain,STRUCTURED_JSON_SCHEMA,N/A,N/A,N/A,BLOCKED,Model weight checkpoint (.bin/.safetensors) and structured JSON GT absent.
+glm,VISUAL_DOCUMENT_INTERPRETATION,FALSE,FALSE,Phase41C_IndianDomain,VISUAL_GROUNDING,N/A,N/A,N/A,BLOCKED,GLM Vision model weight checkpoint absent in local workspace.

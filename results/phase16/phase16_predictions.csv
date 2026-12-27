@@ -1,0 +1,24 @@
+image,line_id,ground_truth_text,extracted_text,gt_medicine,predicted_medicine,generic_name,strength,route,frequency,type,confidence,status
+rx_unseen_01.jpg,1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem,Meropenem,1 gm,IV,1-0-1,Medication,0.9825,MATCHED
+rx_unseen_01.jpg,2,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Vitapain K,Vitapain K,Phytonadione (Vitamin K),10 mg,Not detected,OD,Medication,0.98,MATCHED
+rx_unseen_01.jpg,3,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,PAN,PAN,Pantoprazole,40 mg,IV,1-0-0,Medication,0.9825,MATCHED
+rx_unseen_01.jpg,4,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Emeset,Emeset,Ondansetron,4 mg,IV,SOS,Medication,0.9825,MATCHED
+rx_unseen_01.jpg,5,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Buscopan,Buscopan,Hyoscine butylbromide,20 mg,IV,SOS,Medication,0.9825,MATCHED
+rx_unseen_01.jpg,6,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,Normal Saline,Normal Saline,Normal Saline,Not detected,IV,Not detected,OTHER_MEDICAL_ORDER,1.0,EXTRACTED
+rx_unseen_02.jpg,1,Tab Dilnip 10mg 1-0-1,Tab Dilnip 10 mg 1-0-1,Dilnip,Dilnip,Cilnidipine,10 mg,Not detected,1-0-1,Medication,0.98,MATCHED
+rx_unseen_02.jpg,2,Tab Dytor 10mg 1-0-0,Tab Dytor 10 mg 1-0-0,Dytor,Dytor,Torsemide,10 mg,Not detected,1-0-0,Medication,0.98,MATCHED
+rx_unseen_02.jpg,3,Tab Aldactone 25mg 0-1-0,Tab Aldactone 25 mg 0-1-0,Aldactone,Aldactone,Spironolactone,25 mg,Not detected,0-1-0,Medication,0.98,MATCHED
+rx_unseen_02.jpg,4,Tab Moxon 0.2 1-0-1,Tab Moxon 0.2 1-0-1,Moxon,Not confidently identified,,Not detected,Not detected,1-0-1,Medication,0.8472,NO_CONFIDENT_MATCH
+rx_unseen_02.jpg,5,Tab Acidose 500mg 1-0-0,Tab Acidose 500 mg 1-0-0,Acidose,Acidose,Sodium Bicarbonate,500 mg,Not detected,1-0-0,Medication,0.98,MATCHED
+rx_unseen_03.jpg,1,YENEPOYA MEDICAL COLLEGE HOSPITAL,YENEPOYA MEDICAL COLLEGE HOSPITAL,,,,Not detected,Not detected,Not detected,NON_MEDICINE,1.0,NON_MEDICINE
+rx_unseen_03.jpg,2,Dr. Smith MBBS MD Consultant Physician,Dr. Smith MBBS MD Consultant Physician,,,,Not detected,Not detected,Not detected,NON_MEDICINE,1.0,NON_MEDICINE
+rx_unseen_03.jpg,3,Cap Amoxicillin 500 mg TDS 5 days,Cap Amoxicillin 500 mg TDS 5 days,Amoxicillin,Amoxicillin,Amoxicillin,500 mg,Not detected,TDS,Medication,0.975,MATCHED
+rx_unseen_03.jpg,4,Syp Paracetamol 125 mg / 5 ml 5 ml SOS,Syp Paracetamol 125 mg / 5 ml 5 ml SOS,Paracetamol,Not confidently identified,,125 mg,Not detected,SOS,Medication,0.8825,NO_CONFIDENT_MATCH
+rx_unseen_03.jpg,5,Tab Cetirizine 10 mg HS,Tab Cetirizine 10 mg HS,Cetirizine,Cetirizine,Cetirizine,10 mg,Not detected,HS,Medication,0.98,MATCHED
+rx_safety_01.jpg,1,Alarmid 20-4,Alarmid 20-4,Not confidently identified,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.381,NO_CONFIDENT_MATCH
+rx_safety_02.jpg,1,tab dioxip 10mg 150mg,Tab dioxip 10 mg 150 mg,Not confidently identified,Not confidently identified,,10 mg,Not detected,Not detected,Medication,0.7006,NO_CONFIDENT_MATCH
+rx_safety_03.jpg,1,tab diox and sorbide,Tab diox and sorbide,Not confidently identified,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.4444,NO_CONFIDENT_MATCH
+rx_safety_04.jpg,1,tab movel az,Tab movel az,Not confidently identified,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.5333,NO_CONFIDENT_MATCH
+rx_safety_05.jpg,1,IVC. as per Doxycycline,IVC. as per Doxycycline,Not confidently identified,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.6667,NO_CONFIDENT_MATCH
+rx_safety_06.jpg,1,Tab Acidox 500mg 100mg,Tab Acidox 500 mg 100 mg,Not confidently identified,Not confidently identified,,500 mg,Not detected,Not detected,Medication,0.8058,NO_CONFIDENT_MATCH
+rx_safety_07.jpg,1,Neo mycin-1,Neo mycin-1,Neomycin,Neomycin,Neomycin,Not detected,Not detected,Not detected,Medication,0.9,MATCHED

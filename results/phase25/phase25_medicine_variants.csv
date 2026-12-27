@@ -1,0 +1,53 @@
+line_id,raw_ocr,trocr_text,paddle_text,resolved_brand,resolved_generic
+1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem
+2,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Inj. Vitapain K 10 mg OD,Vitapain K,Phytonadione (Vitamin K)
+3,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,Inj. PAN 40 mg IV 1-0-0,PAN,Pantoprazole
+4,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Inj. Emeset 4 mg IV SOS,Emeset,Ondansetron
+5,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Inj. Buscopan 20 mg IV SOS,Buscopan,Hyoscine butylbromide
+6,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,IVF NS @ 75 ml/hr,Not confidently identified,
+7,Tab Neo mycin 500mg 1-0-1,Tab Neo mycin 500mg 1-0-1,Tab Neo mycin 500mg 1-0-1,Neomycin,Neomycin
+8,tab dioxip 10mg 150mg,tab dioxip 10mg 150mg,tab dioxip 10mg 150mg,Not confidently identified,
+9,Alarmid 20-4,Alarmid 20-4,Alarmid 20-4,Not confidently identified,
+10,tab movel az,tab movel az,tab movel az,Not confidently identified,
+11,IVC. as per Doxycycline,IVC. as per Doxycycline,IVC. as per Doxycycline,Not confidently identified,
+12,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,Not confidently identified,
+13,Meropenam 1 gm lV l-o-l,Meropenam 1 gm lV l-o-l,Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem
+14,PAN 40 m g lV 1-o-0,PAN 40 m g lV 1-o-0,PAN 40 mg IV 1-0-0,PAN,Pantoprazole
+15,Emeset 4mg lV SOS,Emeset 4mg lV SOS,Emeset 4 mg IV SOS,Emeset,Ondansetron
+16,NS @ 75 ml/hr,NS @ 75 ml/hr,IVF NS @ 75 ml/hr,Not confidently identified,
+17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Paracetamol,Paracetamol
+18,Tab Amoxicillin 500 mg BD x 7 days,Tab Amoxicillin 500 mg BD x 7 days,Tab Amoxicillin 500 mg BD x 7 days,Amoxicillin,Amoxicillin
+19,Cap Omez 20 mg OD before food,Cap Omez 20 mg OD before food,Cap Omez 20 mg OD before food,Not confidently identified,
+20,Tab Metformin 500 mg BD,Tab Metformin 500 mg BD,Tab Metformin 500 mg BD,Metformin,Metformin
+21,Tab Azithromycin 500 mg OD for 3 days,Tab Azithromycin 500 mg OD for 3 days,Tab Azithromycin 500 mg OD for 3 days,Azithromycin,Azithromycin
+22,Tab Pantocid 40 mg OD,Tab Pantocid 40 mg OD,Tab Pantocid 40 mg OD,Pantoprazole,Pantoprazole
+23,Tab Cetirizine 10 mg HS,Tab Cetirizine 10 mg HS,Tab Cetirizine 10 mg HS,Cetirizine,Cetirizine
+24,Tab Levocet 5 mg OD,Tab Levocet 5 mg OD,Tab Levocet 5 mg OD,Levocetirizine,Levocetirizine
+25,Tab Dolo 650 mg SOS,Tab Dolo 650 mg SOS,Tab Dolo 650 mg SOS,Paracetamol,Paracetamol
+26,Tab Brufen 400 mg TDS,Tab Brufen 400 mg TDS,Tab Brufen 400 mg TDS,Ibuprofen,Ibuprofen
+27,Tab Voveran 50 mg BD,Tab Voveran 50 mg BD,Tab Voveran 50 mg BD,Diclofenac,Diclofenac
+28,Tab Amlodipine 5 mg OD,Tab Amlodipine 5 mg OD,Tab Amlodipine 5 mg OD,Amlodipine,Amlodipine
+29,Tab Ciprofloxacin 500 mg BD x 5 days,Tab Ciprofloxacin 500 mg BD x 5 days,Tab Ciprofloxacin 500 mg BD x 5 days,Ciprofloxacin,Ciprofloxacin
+30,Tab Doxy 100 mg BD for 7 days,Tab Doxy 100 mg BD for 7 days,Tab Doxy 100 mg BD for 7 days,Doxycycline,Doxycycline
+31,Tab Montair 10 mg HS,Tab Montair 10 mg HS,Tab Montair 10 mg HS,Montelukast,Montelukast
+32,Tab Domstal 10 mg TDS,Tab Domstal 10 mg TDS,Tab Domstal 10 mg TDS,Domperidone,Domperidone
+33,Tab Rabicip 20 mg OD,Tab Rabicip 20 mg OD,Tab Rabicip 20 mg OD,Rabeprazole,Rabeprazole
+34,Tab Dilnip 10 mg OD,Tab Dilnip 10 mg OD,Tab Dilnip 10 mg OD,Dilnip,Cilnidipine
+35,Tab Dytor 10 mg OD,Tab Dytor 10 mg OD,Tab Dytor 10 mg OD,Dytor,Torsemide
+36,Tab Aldactone 25 mg OD,Tab Aldactone 25 mg OD,Tab Aldactone 25 mg OD,Aldactone,Spironolactone
+37,Tab Moxon 0.2 mg OD,Tab Moxon 0.2 mg OD,Tab Moxon 0.2 mg OD,Moxon,Moxonidine
+38,Syp Ondem 5 ml SOS,Syp Ondem 5 ml SOS,Syp Ondem 5 ml SOS,Ondem,Ondansetron
+39,Inj. Ondem 2 ml IV STAT,Inj. Ondem 2 ml IV STAT,Inj. Ondem 2 ml IV STAT,Ondem,Ondansetron
+40,IVF RL @ 50 ml/hr,IVF RL @ 50 ml/hr,IVF RL @ 50 ml/hr,Ringer Lactate,Ringer Lactate
+41,Tab Telekast L 10 mg HS,Tab Telekast L 10 mg HS,Tab Telekast L 10 mg HS,Montelukast,Montelukast
+42,Tab Glycomet 500 mg BD,Tab Glycomet 500 mg BD,Tab Glycomet 500 mg BD,Metformin,Metformin
+43,Tab Amlong 5 mg OD,Tab Amlong 5 mg OD,Tab Amlong 5 mg OD,Amlodipine,Amlodipine
+44,Tab Ciplox 500 mg BD for 5 days,Tab Ciplox 500 mg BD for 5 days,Tab Ciplox 500 mg BD for 5 days,Ciprofloxacin,Ciprofloxacin
+45,Cap Omez D 20 mg OD,Cap Omez D 20 mg OD,Cap Omez D 20 mg OD,Omeprazole,Omeprazole
+46,Tab Crocin 650 mg SOS,Tab Crocin 650 mg SOS,Tab Crocin 650 mg SOS,Paracetamol,Paracetamol
+47,Inj. Meropenem 500 mg IV BD,Inj. Meropenem 500 mg IV BD,Inj. Meropenem 500 mg IV BD,Meropenem,Meropenem
+48,Inj. Pantocid 40 mg IV OD,Inj. Pantocid 40 mg IV OD,Inj. Pantocid 40 mg IV OD,Pantoprazole,Pantoprazole
+49,Inj. Emeset 8 mg IV SOS,Inj. Emeset 8 mg IV SOS,Inj. Emeset 8 mg IV SOS,Emeset,Ondansetron
+50,Tab Azithromycin 250 mg OD for 6 days,Tab Azithromycin 250 mg OD for 6 days,Tab Azithromycin 250 mg OD for 6 days,Azithromycin,Azithromycin
+51,TrOCR: Meropenem vs Paddle: Metformin,Meropenem 1 gm IV,Metformin 500 mg BD,Meropenem,Meropenem
+52,Tab Formulation Ambiguity X 20mg,Tab Formulation Ambiguity X 20mg,Tab Formulation Ambiguity X 20mg,Not confidently identified,

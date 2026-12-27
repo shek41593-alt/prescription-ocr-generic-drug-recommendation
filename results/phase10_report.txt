@@ -1,0 +1,1902 @@
+============================================================
+PRESCRIPTION OCR RESULT
+Generated: 2026-08-31 11:58:12
+Phase 10 — Structured Prescription Extraction
+============================================================
+
+IMAGE:
+prescription_01.jpg
+
+MEDICINE 1
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+2
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Flora Xosco Building Berivatives and Its Derivatives-5
+
+MEDICINE 2
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+3
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguard from Derivatives
+
+MEDICINE 3
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.931
+
+Status:
+MATCHED
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+4
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Neo mycin
+
+MEDICINE 4
+------------------------------------------------------------
+Medicine:
+Ciprofloxacin
+
+Confidence:
+0.3522
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+5
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+co op atcomad Uadald
+
+MEDICINE 5
+------------------------------------------------------------
+Medicine:
+Montelukast
+
+Confidence:
+0.4343
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+6
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab teriguard
+
+MEDICINE 6
+------------------------------------------------------------
+Medicine:
+Levocetirizine
+
+Confidence:
+0.3336
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+7
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Griseoceo nard di-5
+
+MEDICINE 7
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.3536
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+8
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguard
+
+MEDICINE 8
+------------------------------------------------------------
+Medicine:
+Cetirizine
+
+Confidence:
+0.5082
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+200mg
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+9
+Associated Regions: [10]
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguardine
+
+MEDICINE 9
+------------------------------------------------------------
+Medicine:
+Pantoprazole
+
+Confidence:
+0.5167
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+12
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atconate
+
+CONTEXT REGIONS (non-medicine)
+------------------------------------------------------------
+Region 1: Dr. Methyl–
+Region 11: Sunday holiday
+
+============================================================
+
+IMAGE:
+prescription_02.jpg
+
+MEDICINE 1
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+1
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Swarthi Health consultants
+
+MEDICINE 2
+------------------------------------------------------------
+Medicine:
+Ibuprofen
+
+Confidence:
+0.3109
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+2
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab urigu
+
+MEDICINE 3
+------------------------------------------------------------
+Medicine:
+Montelukast
+
+Confidence:
+0.3823
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+4
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Mr. Seltium 70
+
+MEDICINE 4
+------------------------------------------------------------
+Medicine:
+Metformin
+
+Confidence:
+0.2014
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+5
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+27f12f23
+
+MEDICINE 5
+------------------------------------------------------------
+Medicine:
+Diclofenac
+
+Confidence:
+0.4037
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+6
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab distal
+
+MEDICINE 6
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+7
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab propanone Dihydrocodeine
+
+MEDICINE 7
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.6043
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+8
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Mkambrazo
+
+MEDICINE 8
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.3405
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+9
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+labort 20
+
+MEDICINE 9
+------------------------------------------------------------
+Medicine:
+Paracetamol
+
+Confidence:
+0.4891
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+10
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab narcosyl D
+
+MEDICINE 10
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.3536
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+12
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguard
+
+CONTEXT REGIONS (non-medicine)
+------------------------------------------------------------
+Region 3: Consulate physician
+Region 11: Forapointment distalgesic
+
+============================================================
+
+IMAGE:
+prescription_03.jpg
+
+MEDICINE 1
+------------------------------------------------------------
+Medicine:
+Pantoprazole
+
+Confidence:
+0.5167
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+2
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atconate
+
+MEDICINE 2
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.6333
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+4
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+iso mycin-5
+
+MEDICINE 3
+------------------------------------------------------------
+Medicine:
+Pantoprazole
+
+Confidence:
+0.5048
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+5
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atconatef
+
+MEDICINE 4
+------------------------------------------------------------
+Medicine:
+Metformin
+
+Confidence:
+0.5153
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+6
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atcomid
+
+MEDICINE 5
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.3536
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+7
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguard
+
+MEDICINE 6
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+8
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanadihav Pediatric
+
+MEDICINE 7
+------------------------------------------------------------
+Medicine:
+Metformin
+
+Confidence:
+0.5153
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+9
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atcomid
+
+MEDICINE 8
+------------------------------------------------------------
+Medicine:
+Diclofenac
+
+Confidence:
+0.4703
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+10
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+minicope
+
+MEDICINE 9
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.3365
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+11
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab redid
+
+MEDICINE 10
+------------------------------------------------------------
+Medicine:
+Ondem
+
+Confidence:
+0.4828
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+12
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+nard
+
+CONTEXT REGIONS (non-medicine)
+------------------------------------------------------------
+Region 1: YENEPOYA MEDICAL COLLEGE HOSPITAL
+CLINICAL NOTESANDADVICE
+YENICAL NOTES AND ADVICE
+CLINVESTIGATIONS
+CLINEPOYA
+CL
+Region 3: Hb13485
+
+============================================================
+
+IMAGE:
+prescription_04.jpg
+
+MEDICINE 1
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.4763
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+2
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab nims dioxide
+
+MEDICINE 2
+------------------------------------------------------------
+Medicine:
+Omeprazole
+
+Confidence:
+0.3709
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+4
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+sozczczod
+
+MEDICINE 3
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.61
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+5
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanone
+
+MEDICINE 4
+------------------------------------------------------------
+Medicine:
+Rabeprazole
+
+Confidence:
+0.3536
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+6
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab uriguard
+
+MEDICINE 5
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.61
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+7
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanone
+
+MEDICINE 6
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+8
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dmithin Madhav Pediatric
+
+MEDICINE 7
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.8396
+
+Status:
+MATCHED_WITH_REVIEW
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+9
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Neo mycin-3
+
+MEDICINE 8
+------------------------------------------------------------
+Medicine:
+nan
+
+Confidence:
+0.0
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+10
+
+Dataset Agreement:
+0/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Icycliclasto and it’s Derivatives
+
+MEDICINE 9
+------------------------------------------------------------
+Medicine:
+Omeprazole
+
+Confidence:
+0.4272
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+11
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+nimsurgical
+
+CONTEXT REGIONS (non-medicine)
+------------------------------------------------------------
+Region 1: Outpatient Datasheet
+Region 3: HB1296
+
+============================================================
+
+IMAGE:
+prescription_05.jpg
+
+MEDICINE 1
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.61
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+1
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanone
+
+MEDICINE 2
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.61
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+2
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanone
+
+MEDICINE 3
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.8396
+
+Status:
+MATCHED_WITH_REVIEW
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+4
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Neo mycin-5
+
+MEDICINE 4
+------------------------------------------------------------
+Medicine:
+Neomycin
+
+Confidence:
+0.8396
+
+Status:
+MATCHED_WITH_REVIEW
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+5
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Neo mycin-5
+
+MEDICINE 5
+------------------------------------------------------------
+Medicine:
+Amlodipine
+
+Confidence:
+0.61
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+6
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Dipipanone
+
+MEDICINE 6
+------------------------------------------------------------
+Medicine:
+Paracetamol
+
+Confidence:
+0.5114
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+7
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Carbutamide
+
+MEDICINE 7
+------------------------------------------------------------
+Medicine:
+Metformin
+
+Confidence:
+0.5153
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+8
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+tab atcomid
+
+MEDICINE 8
+------------------------------------------------------------
+Medicine:
+Ciprofloxacin
+
+Confidence:
+0.4463
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+BD / twice_daily
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+9
+Associated Regions: [10]
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+countryloxone-5
+
+MEDICINE 9
+------------------------------------------------------------
+Medicine:
+Doxycycline
+
+Confidence:
+0.523
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+11
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Oxityl prodine-5
+
+MEDICINE 10
+------------------------------------------------------------
+Medicine:
+Omeprazole
+
+Confidence:
+0.4604
+
+Status:
+NO_CONFIDENT_MATCH
+
+Strength:
+Not detected
+
+Dosage:
+Not detected
+
+Frequency:
+Not detected
+
+Duration:
+Not detected
+
+Quantity:
+Not detected
+
+Source Region:
+12
+
+Dataset Agreement:
+1/3
+
+Matched Name Type:
+UNKNOWN
+
+Raw OCR:
+Orljnice(2
+
+CONTEXT REGIONS (non-medicine)
+------------------------------------------------------------
+Region 3: Outpatient Datasheet
+
+============================================================
+
+SUMMARY STATISTICS
+============================================================
+prescription_images_processed: 5
+total_ocr_regions: 59
+medicine_records_produced: 48
+strength_detected: 1
+dosage_detected: 0
+frequency_detected: 1
+duration_detected: 0
+quantity_detected: 0
+non_medicine_rejected: 9
+ambiguous_associations: 2
+matched_medicines: 1
+matched_with_review: 3
+no_confident_match: 44
+============================================================

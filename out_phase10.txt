@@ -1,0 +1,446 @@
+﻿============================================================
+PHASE 10 ù TEST SCRIPT
+============================================================
+
+[INFO] Protected test file exists but will NOT be accessed: E:\Trocr\data\indian_domain\splits\indian_test.csv
+
+[1/7] Running regex unit tests (Step 21)...
+
+--- STRENGTH TESTS ---
+  PASS: '500mg' -> 500 mg
+  PASS: '500 mg' -> 500 mg
+  PASS: '5ml' -> 5 ml
+  PASS: '5 ml' -> 5 ml
+  PASS: '250 mcg' -> 250 mcg
+  PASS: '250mcg' -> 250 mcg
+  PASS: '1 g' -> 1 g
+  PASS: '100 IU' -> 100 IU
+  PASS: '100IU' -> 100 IU
+  PASS: '2.5mg' -> 2.5 mg
+  PASS: '0.5%' -> 0.5 %
+  PASS: '200mg 200mg' -> 200 mg
+  PASS: 'Amoxicillin 500mg' -> 500 mg
+  PASS: 'Carbuting Time and It's 200mg 200mg 200rpm 7.0rpm' -> 200 mg
+  PASS: 'Neo mycin' -> NOT_DETECTED
+STRENGTH TESTS: PASS
+
+--- DOSAGE TESTS ---
+  PASS: '1 tablet' -> 1 tablet
+  PASS: '2 tablets' -> 2 tablets
+  PASS: '1 tab' -> 1 tablet
+  PASS: '2 tab' -> 2 tablet
+  PASS: '1 capsule' -> 1 capsule
+  PASS: '2 capsules' -> 2 capsules
+  PASS: '1 tsp' -> 1 teaspoon
+DOSAGE TESTS: PASS
+
+--- FREQUENCY TESTS ---
+  PASS: '1-0-0' -> raw=1-0-0, normalized=morning
+  PASS: '0-1-0' -> raw=0-1-0, normalized=afternoon
+  PASS: '0-0-1' -> raw=0-0-1, normalized=night
+  PASS: '1-1-1' -> raw=1-1-1, normalized=morning-afternoon-night
+  PASS: '1-0-1' -> raw=1-0-1, normalized=morning-night
+  PASS: '1-1-0' -> raw=1-1-0, normalized=morning-afternoon
+  PASS: '0-1-1' -> raw=0-1-1, normalized=afternoon-night
+  PASS: 'BD' -> raw=BD, normalized=twice_daily
+  PASS: 'TID' -> raw=TID, normalized=thrice_daily
+  PASS: 'SOS' -> raw=SOS, normalized=as_needed
+  PASS: 'OD' -> raw=OD, normalized=once_daily
+  PASS: 'QID' -> raw=QID, normalized=four_times_daily
+  PASS: 'HS' -> raw=HS, normalized=at_bedtime
+FREQUENCY TESTS: PASS
+
+--- DURATION TESTS ---
+  PASS: 'x 5d' -> 5 days
+  PASS: 'x 7d' -> 7 days
+  PASS: '5 days' -> 5 days
+  PASS: '7 days' -> 7 days
+  PASS: '10 days' -> 10 days
+  PASS: '2 weeks' -> 2 weeks
+  PASS: '1 week' -> 1 weeks
+  PASS: '1 month' -> 1 months
+  PASS: '2 months' -> 2 months
+  PASS: '1d' -> 1 days
+  PASS: '5d' -> 5 days
+  PASS: '2w' -> 2 weeks
+  PASS: '1m' -> 1 months
+DURATION TESTS: PASS
+
+--- QUANTITY TESTS ---
+  PASS: '10 tablets' -> 10 tablets
+  PASS: '10 tabs' -> 10 tabs
+  PASS: '15 tablets' -> 15 tablets
+  PASS: '1 bottle' -> 1 bottle
+  PASS: '100 ml' -> NOT_DETECTED (correct)
+  PASS: '500mg' -> NOT_DETECTED (correctly not quantity)
+QUANTITY TESTS: PASS
+
+--- NON-MEDICINE REGION TESTS ---
+  PASS: 'Sunday holiday' -> non_medicine=True
+  PASS: 'Dr. Methylû' -> non_medicine=True
+  PASS: 'YENEPOYA MEDICAL COLLEGE HOSPITAL' -> non_medicine=True
+  PASS: 'Outpatient Datasheet' -> non_medicine=True
+  PASS: 'Hb13485' -> non_medicine=True
+  PASS: 'HB1296' -> non_medicine=True
+  PASS: 'Swarthi Health consultants' -> non_medicine=True
+NON-MEDICINE TESTS: PASS
+
+============================================================
+ALL UNIT TESTS: PASS
+============================================================
+
+[2/7] Running specific OCR test cases (Step 20)...
+
+============================================================
+STEP 20 ù SPECIFIC OCR TEST CASES
+============================================================
+
+Medicine-like OCR texts (extraction should NOT invent data):
+
+  OCR: 'Neo mycin'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+  OCR: 'Neo mycin-3'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+  OCR: 'tab uriguard'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+  OCR: 'Griseoceo nard di-5'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+  OCR: 'Cocopenthiazide'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+  OCR: 'Recimeatharpen'
+    Strength: Not detected [NOT_DETECTED]
+    Dosage:   Not detected [NOT_DETECTED]
+    Frequency:Not detected [NOT_DETECTED]
+    Duration: Not detected [NOT_DETECTED]
+    Quantity: Not detected [NOT_DETECTED]
+
+
+Non-medicine OCR texts (should be classified as non-medicine):
+  [PASS] 'Hospital' -> NON_MEDICINE
+  [PASS] 'Sunday holiday' -> NON_MEDICINE
+  [PASS] 'Hb13485' -> NON_MEDICINE
+  [PASS] 'HB1296' -> NON_MEDICINE
+  [PASS] 'Dr. Methylû' -> NON_MEDICINE
+  [PASS] 'YENEPOYA MEDICAL COLLEGE HOSPITAL' -> NON_MEDICINE
+  [PASS] 'Outpatient Datasheet' -> NON_MEDICINE
+  [PASS] 'Swarthi Health consultants' -> NON_MEDICINE
+  [PASS] 'Consulate physician' -> NON_MEDICINE
+
+
+Combined OCR texts (medicine with embedded info):
+
+  OCR: 'Amoxicillin 500mg'
+    PASS: Strength = 500 mg
+
+  OCR: 'Neomycin 500mg 1-0-0 x 5d'
+    PASS: Strength = 500 mg
+    PASS: Frequency = 1-0-0 / morning
+    PASS: Duration = 5 days
+
+  OCR: 'Carbuting Time and It's 200mg 200mg 200rpm 7.0rpm'
+    PASS: Strength = 200 mg
+
+  OCR: 'Zohnt BD X acet-5'
+    PASS: Frequency = BD / twice_daily
+
+============================================================
+SPECIFIC OCR TESTS: PASS
+============================================================
+
+[3/7] Running Phase 10 main pipeline...
+============================================================
+PHASE 10 ù STRUCTURED PRESCRIPTION EXTRACTION
+============================================================
+
+STEP 1: Running regex unit tests...
+
+--- STRENGTH TESTS ---
+  PASS: '500mg' -> 500 mg
+  PASS: '500 mg' -> 500 mg
+  PASS: '5ml' -> 5 ml
+  PASS: '5 ml' -> 5 ml
+  PASS: '250 mcg' -> 250 mcg
+  PASS: '250mcg' -> 250 mcg
+  PASS: '1 g' -> 1 g
+  PASS: '100 IU' -> 100 IU
+  PASS: '100IU' -> 100 IU
+  PASS: '2.5mg' -> 2.5 mg
+  PASS: '0.5%' -> 0.5 %
+  PASS: '200mg 200mg' -> 200 mg
+  PASS: 'Amoxicillin 500mg' -> 500 mg
+  PASS: 'Carbuting Time and It's 200mg 200mg 200rpm 7.0rpm' -> 200 mg
+  PASS: 'Neo mycin' -> NOT_DETECTED
+STRENGTH TESTS: PASS
+
+--- DOSAGE TESTS ---
+  PASS: '1 tablet' -> 1 tablet
+  PASS: '2 tablets' -> 2 tablets
+  PASS: '1 tab' -> 1 tablet
+  PASS: '2 tab' -> 2 tablet
+  PASS: '1 capsule' -> 1 capsule
+  PASS: '2 capsules' -> 2 capsules
+  PASS: '1 tsp' -> 1 teaspoon
+DOSAGE TESTS: PASS
+
+--- FREQUENCY TESTS ---
+  PASS: '1-0-0' -> raw=1-0-0, normalized=morning
+  PASS: '0-1-0' -> raw=0-1-0, normalized=afternoon
+  PASS: '0-0-1' -> raw=0-0-1, normalized=night
+  PASS: '1-1-1' -> raw=1-1-1, normalized=morning-afternoon-night
+  PASS: '1-0-1' -> raw=1-0-1, normalized=morning-night
+  PASS: '1-1-0' -> raw=1-1-0, normalized=morning-afternoon
+  PASS: '0-1-1' -> raw=0-1-1, normalized=afternoon-night
+  PASS: 'BD' -> raw=BD, normalized=twice_daily
+  PASS: 'TID' -> raw=TID, normalized=thrice_daily
+  PASS: 'SOS' -> raw=SOS, normalized=as_needed
+  PASS: 'OD' -> raw=OD, normalized=once_daily
+  PASS: 'QID' -> raw=QID, normalized=four_times_daily
+  PASS: 'HS' -> raw=HS, normalized=at_bedtime
+FREQUENCY TESTS: PASS
+
+--- DURATION TESTS ---
+  PASS: 'x 5d' -> 5 days
+  PASS: 'x 7d' -> 7 days
+  PASS: '5 days' -> 5 days
+  PASS: '7 days' -> 7 days
+  PASS: '10 days' -> 10 days
+  PASS: '2 weeks' -> 2 weeks
+  PASS: '1 week' -> 1 weeks
+  PASS: '1 month' -> 1 months
+  PASS: '2 months' -> 2 months
+  PASS: '1d' -> 1 days
+  PASS: '5d' -> 5 days
+  PASS: '2w' -> 2 weeks
+  PASS: '1m' -> 1 months
+DURATION TESTS: PASS
+
+--- QUANTITY TESTS ---
+  PASS: '10 tablets' -> 10 tablets
+  PASS: '10 tabs' -> 10 tabs
+  PASS: '15 tablets' -> 15 tablets
+  PASS: '1 bottle' -> 1 bottle
+  PASS: '100 ml' -> NOT_DETECTED (correct)
+  PASS: '500mg' -> NOT_DETECTED (correctly not quantity)
+QUANTITY TESTS: PASS
+
+--- NON-MEDICINE REGION TESTS ---
+  PASS: 'Sunday holiday' -> non_medicine=True
+  PASS: 'Dr. Methylû' -> non_medicine=True
+  PASS: 'YENEPOYA MEDICAL COLLEGE HOSPITAL' -> non_medicine=True
+  PASS: 'Outpatient Datasheet' -> non_medicine=True
+  PASS: 'Hb13485' -> non_medicine=True
+  PASS: 'HB1296' -> non_medicine=True
+  PASS: 'Swarthi Health consultants' -> non_medicine=True
+NON-MEDICINE TESTS: PASS
+
+============================================================
+ALL UNIT TESTS: PASS
+============================================================
+
+All unit tests passed. Proceeding with extraction.
+
+STEP 2: Loading Phase 9C output...
+  Loaded 59 OCR regions from Phase 9C
+
+STEP 3: Loading medicine metadata for enrichment...
+  Loaded metadata for 18 medicines
+
+STEP 4: Processing images...
+  Found 5 prescription images
+
+  Processing: prescription_01.jpg (12 regions)
+    Region 2: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 3: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 4: Neomycin [MATCHED] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 5: Ciprofloxacin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 6: Montelukast [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 7: Levocetirizine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 8: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 9: Cetirizine [NO_CONFIDENT_MATCH] str=DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 12: Pantoprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+
+  Processing: prescription_02.jpg (12 regions)
+    Region 1: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 2: Ibuprofen [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 4: Montelukast [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 5: Metformin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 6: Diclofenac [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 7: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 8: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 9: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 10: Paracetamol [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 12: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+
+  Processing: prescription_03.jpg (12 regions)
+    Region 2: Pantoprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 4: Neomycin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 5: Pantoprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 6: Metformin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 7: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 8: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 9: Metformin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 10: Diclofenac [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 11: Neomycin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 12: Ondem [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+
+  Processing: prescription_04.jpg (11 regions)
+    Region 2: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 4: Omeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 5: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 6: Rabeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 7: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 8: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 9: Neomycin [MATCHED_WITH_REVIEW] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 10: nan [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 11: Omeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+
+  Processing: prescription_05.jpg (12 regions)
+    Region 1: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 2: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 4: Neomycin [MATCHED_WITH_REVIEW] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 5: Neomycin [MATCHED_WITH_REVIEW] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 6: Amlodipine [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 7: Paracetamol [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 8: Metformin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 9: Ciprofloxacin [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 11: Doxycycline [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+    Region 12: Omeprazole [NO_CONFIDENT_MATCH] str=NOT_DETECTED dos=NOT_DETECTED frq=NOT_DETECTED dur=NOT_DETECTED qty=NOT_DETECTED
+
+
+STEP 5: Writing outputs...
+  CSV: E:\Trocr\results\phase10_structured_prescription.csv
+  JSON: E:\Trocr\results\phase10_structured_prescription.json
+  Report: E:\Trocr\results\phase10_report.txt
+
+============================================================
+PHASE 10 ù FINAL STATISTICS
+============================================================
+  Prescription Images Processed: 5
+  Total Ocr Regions: 59
+  Medicine Records Produced: 48
+  Strength Detected: 1
+  Dosage Detected: 0
+  Frequency Detected: 1
+  Duration Detected: 0
+  Quantity Detected: 0
+  Non Medicine Rejected: 9
+  Ambiguous Associations: 2
+  Matched Medicines: 1
+  Matched With Review: 3
+  No Confident Match: 44
+
+============================================================
+OUTPUT FILES:
+  E:\Trocr\results\phase10_structured_prescription.csv
+  E:\Trocr\results\phase10_structured_prescription.json
+  E:\Trocr\results\phase10_report.txt
+============================================================
+
+[4/7] Validating output files...
+  CSV: EXISTS - E:\Trocr\results\phase10_structured_prescription.csv
+  JSON: EXISTS - E:\Trocr\results\phase10_structured_prescription.json
+  Report: EXISTS - E:\Trocr\results\phase10_report.txt
+
+[5/7] Validating CSV content...
+  PASS: All 35 required columns present
+  Records: 48
+  Raw OCR preserved: PASS
+  Only test images used: PASS
+
+[6/7] Validating JSON content...
+  Images in JSON: 5
+
+  Image: prescription_01.jpg
+    Prescription items: 9
+    Context regions: 2
+
+  Image: prescription_02.jpg
+    Prescription items: 10
+    Context regions: 2
+
+  Image: prescription_03.jpg
+    Prescription items: 10
+    Context regions: 2
+
+  Image: prescription_04.jpg
+    Prescription items: 9
+    Context regions: 2
+
+  Image: prescription_05.jpg
+    Prescription items: 10
+    Context regions: 1
+
+[7/7] Final checklist validation...
+
+============================================================
+PHASE 10 ù SUCCESS CRITERIA CHECKLIST
+============================================================
+  [X] Protected test untouched
+  [X] Unit tests passed
+  [X] Specific OCR tests passed
+  [X] Phase 9C output consumed
+  [X] CSV generated
+  [X] JSON generated
+  [X] Human-readable report generated
+  [X] Raw OCR preserved
+  [X] Five demo images only
+  [X] Strength extraction implemented
+  [X] Dosage extraction implemented
+  [X] Frequency extraction implemented
+  [X] Duration extraction implemented
+  [X] Quantity extraction implemented
+  [X] Evidence strings preserved
+  [X] Medicine association preserved
+  [X] Non-medicine regions not forcibly matched
+  [X] No medical values invented
+  [X] Existing medicine metadata reused
+  [X] TrOCR untouched
+  [X] PaddleOCR untouched
+  [X] No external AI/API
+  [X] Test script successful
+
+============================================================
+PHASE 10: PASS
+============================================================
+
+FINAL REPORT:
+  1. Prescription images processed: 5
+  2. OCR regions processed: 59
+  3. Medicine records produced: 48
+  4. Strength fields detected: 1
+  5. Dosage fields detected: 0
+  6. Frequency fields detected: 1
+  7. Duration fields detected: 0
+  8. Quantity fields detected: 0
+  9. Non-medicine regions rejected: 9
+  10. Ambiguous associations: 2
+
+  Output files:
+    E:\Trocr\results\phase10_structured_prescription.csv
+    E:\Trocr\results\phase10_structured_prescription.json
+    E:\Trocr\results\phase10_report.txt

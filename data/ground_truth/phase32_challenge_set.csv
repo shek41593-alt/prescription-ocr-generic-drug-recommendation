@@ -1,0 +1,3 @@
+challenge_id,source_type,field,ground_truth,difficulty,failure_mode,notes
+1,REAL,medicine,Meropenem,HIGH,HANDWRITING_AMBIGUITY,Indian handwriting cursive strain
+2,SYNTHETIC,frequency,1-0-1,MEDIUM,OCR_CHARACTER_CONFUSION,1-o-1 character confusion variant

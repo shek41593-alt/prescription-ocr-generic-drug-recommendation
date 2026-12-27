@@ -1,0 +1,17 @@
+============================================================
+PHASE 16 — INDEPENDENT REAL-WORLD VALIDATION REPORT
+============================================================
+
+Total Prescription Lines Evaluated: 23
+Mean CER: 0.0155
+Mean WER: 0.1442
+
+Medicine Exact Accuracy: 90%
+Strength Accuracy: 86%
+Route Accuracy: 57%
+Frequency Accuracy: 100%
+Full-Line Structured Accuracy: 85%
+Other Medical Order Accuracy: 100%
+Non-Medicine Rejection Accuracy: 100%
+False Medicine Identification Rate: 0%
+Human Review Rate: 40%

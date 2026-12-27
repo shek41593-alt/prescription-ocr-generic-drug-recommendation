@@ -1,0 +1,12 @@
+{
+  "total_regions": 85,
+  "max_region_width": 1049,
+  "max_region_height": 268,
+  "max_region_area": 281132,
+  "classifier_breakdown_on_v2": {
+    "HANDWRITTEN": 2,
+    "MIXED": 0,
+    "OTHER": 76,
+    "PRINTED": 7
+  }
+}

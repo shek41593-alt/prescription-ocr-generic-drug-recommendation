@@ -1,0 +1,41 @@
+===============================================================================
+PHASE 43B: FIVE-MODEL READINESS REPORT
+===============================================================================
+
+1. TrOCR
+   - Status: READY
+   - Path: E:\Trocr\best
+   - Framework: HuggingFace / PyTorch
+   - Inference Executable: YES
+   - Role: PRIMARY HANDWRITTEN TEXT RECOGNITION
+
+2. PaddleOCR / PP-OCRv5
+   - Status: READY
+   - Framework: PaddlePaddle / PaddleOCR v2.7.3
+   - Inference Executable: YES
+   - Role: TEXT DETECTION + COMPLEMENTARY OCR
+
+3. CRNN
+   - Status: BLOCKED
+   - Path: E:\Trocr\phase34_ocr_product\04_models\crnn_ctc
+   - Weight Files: ABSENT (.pth missing)
+   - Inference Executable: NO (Adapter returns BLOCKED)
+   - Role: CONVENTIONAL OCR BASELINE
+
+4. Donut
+   - Status: BLOCKED
+   - Path: E:\Trocr\phase34_ocr_product\04_models\donut
+   - Weight Files: ABSENT (.bin/.safetensors missing)
+   - Inference Executable: NO (Adapter returns BLOCKED)
+   - Role: DOCUMENT-LEVEL STRUCTURED UNDERSTANDING
+
+5. GLM
+   - Status: BLOCKED
+   - Path: E:\Trocr\phase34_ocr_product\04_models\glm_ocr
+   - Weight Files: ABSENT
+   - Inference Executable: NO (Adapter returns BLOCKED)
+   - Role: VISUAL INTERPRETATION AND AUXILIARY REASONING
+
+===============================================================================
+STATUS: AUDIT_COMPLETE
+===============================================================================

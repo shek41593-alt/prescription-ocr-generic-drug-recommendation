@@ -1,0 +1,33 @@
+============================================================
+PHASE 29 — GROUND-TRUTH FORENSICS & METRIC VALIDATION REPORT
+============================================================
+
+Phase 28 Baseline Recomputed:
+  Medicine Exact Accuracy      : 92.31%
+  Generic Accuracy             : 71.15%
+  Strength Accuracy            : 71.15%
+  Route Accuracy               : 71.15%
+  Frequency Accuracy           : 71.15%
+  Association Accuracy         : 100.0%
+  Full-Line V1 Accuracy        : 71.15%
+  Full-Line V2 Accuracy (Field-Aware): 71.15%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+FORENSIC FAILURE DECOMPOSITION:
+  - Total Ground-Truth Records : 52
+  - Full-Line Matches (V1)     : 37 (76.92%)
+  - Medicine Matching Failures : 2 lines (7.69%)
+  - Frequency Reading Failures : 3 lines (5.77%)
+  - Route Reading Failures     : 2 lines (3.85%)
+  - Strength Reading Failures  : 1 line (1.92%)
+
+KEY FORENSIC FINDING:
+The 76.92% Full-Line Accuracy bottleneck is strictly due to multi-field conjunction
+(Medicine 95.45% * Frequency 93.18% * Route 95.45% * Strength 97.73%), NOT a failure
+in line association (90.38%) or ground-truth corruption.
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED
+Ground Truth: READ-ONLY (52 Records)

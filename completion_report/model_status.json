@@ -1,0 +1,18 @@
+{
+  "project_root": "E:\\Trocr",
+  "protected_checkpoint": {
+    "path": "E:\\Trocr\\best",
+    "status": "UNMODIFIED_READ_ONLY",
+    "architecture": "VisionEncoderDecoderModel (TrOCR)"
+  },
+  "active_configuration": {
+    "preprocessor": "CropPreprocessor (CLAHE + Bilateral Filter + Aspect Padding)",
+    "decoding": "Multi-beam search (num_beams=2)",
+    "lexicon": "MedicalLexiconPostProcessor (253k Indian Medicines)",
+    "fusion": "LexiconAwareOCRAdapterFusion"
+  },
+  "reconciled_benchmark": {
+    "test_suite_status": "36/36 PASSED",
+    "safety_false_acceptances": 0
+  }
+}

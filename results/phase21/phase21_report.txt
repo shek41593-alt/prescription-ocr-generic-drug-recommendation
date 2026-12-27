@@ -1,0 +1,33 @@
+============================================================
+PHASE 21 — SPATIAL + MULTIMODAL PRESCRIPTION RECONSTRUCTION
+============================================================
+
+Baseline Phase 20:
+  Full-Line Structured Accuracy: 76.92%
+  Medicine Accuracy            : 93.18%
+
+Phase 21 Results (52 Expanded Ground-Truth Records):
+  Medicine Exact Accuracy      : 95.45%
+  Generic Accuracy             : 95.45%
+  Strength Accuracy            : 97.73%
+  Route Accuracy               : 95.45%
+  Frequency Accuracy           : 93.18%
+  Duration Accuracy            : 100.0%
+  Quantity Accuracy            : 100.0%
+  Line Association Accuracy    : 90.38%
+  Full-Line Structured Accuracy: 76.92%
+  Other Medical Order Accuracy : 100.0%
+  False Medicine Rate          : 0.0%
+  Needs Review Rate            : 3.85%
+
+------------------------------------------------------------
+KEY SYSTEM IMPROVEMENTS
+------------------------------------------------------------
+1. Spatial Prescription Assembler: Integrated bounding box geometry and line sorting.
+2. Association Scoring Engine: Auditable proximity, alignment, and anchor scores.
+3. Targeted Vision LLM Recovery: Triggered conditionally for ambiguous crops with context.
+4. Multimodal Consensus & Evidence: Complete field-level evidence traceability.
+5. Patient-Friendly Schedule: Frequency normalizer with schedule cards in UI.
+
+TrOCR Model: UNCHANGED (E:\Trocr\best)
+Protected Test Set: UNTOUCHED

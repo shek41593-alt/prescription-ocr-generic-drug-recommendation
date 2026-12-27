@@ -1,0 +1,36 @@
+PHASE 46D MEDICINE EVIDENCE DISCOVERY REPORT
+================================================================================
+Phase: Phase 46D — Medicine Evidence Discovery & Enrichment Audit
+Timestamp: 2026-10-08
+
+1. LOCAL REPOSITORY AUDIT SUMMARY
+--------------------------------------------------------------------------------
+- Repository Path            : `E:\Trocr`
+- Structured Files Searched  : 628 files (.csv, .json, .xlsx, .sqlite, .db)
+- Relevant Medicine Sources  : 1 (`data/medicine_lexicon.json`)
+- Additional Sources Found   : 0 explicit pharmaceutical databases (OCR datasets audited and classified as OCR_DATA_ONLY)
+
+2. CANONICAL MEDICINES FIELD-LEVEL ENRICHMENT
+--------------------------------------------------------------------------------
+- Canonical Targets          : 30 medicines
+- Medicines Enriched         : 0 (No local external dataset contained explicit strength/dosage/price data for these 30 medicines)
+- Strength Coverage          : 0.0% (0 / 30)
+- Dosage Form Coverage       : 0.0% (0 / 30)
+- Pack Size Coverage         : 0.0% (0 / 30)
+- Manufacturer Coverage      : 0.0% (0 / 30)
+- Price Coverage             : 0.0% (0 / 30)
+- Equivalence-Ready Records  : 0
+- Price-Comparison-Ready     : 0
+- Missing Fields             : strength, dosage_form, pack_size, manufacturer, price
+
+3. PROTECTED ASSET INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Path                     : `E:\Trocr\best`
+- SHA256 Directory Hash    : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9`
+- Status                   : 100% UNCHANGED & READ-ONLY INTACT.
+
+4. PHASE 46D FINAL STATUS & DECISION
+--------------------------------------------------------------------------------
+- Status: NO_LOCAL_MEDICINE_EVIDENCE_SOURCE
+- Decision: Strict non-fabrication rule enforced. Null fields preserved in `evidence_enriched_medicine_kb.csv`.
+================================================================================

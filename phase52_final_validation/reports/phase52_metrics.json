@@ -1,0 +1,39 @@
+{
+  "evaluation_timestamp": "2026-10-09 00:08:05",
+  "total_prescriptions_evaluated": 5,
+  "prescriptions_with_ground_truth": 0,
+  "ground_truth_status": "GROUND_TRUTH_UNAVAILABLE_ON_REAL_BENCHMARK",
+  "ocr_metrics": {
+    "full_page_cer": "N/A (GROUND_TRUTH_UNAVAILABLE)",
+    "full_page_wer": "N/A (GROUND_TRUTH_UNAVAILABLE)",
+    "exact_matches": "N/A (SMALL_SAMPLE)"
+  },
+  "medicine_identification_metrics": {
+    "autonomous_top_1": "N/A (HUMAN_VERIFICATION_REQUIRED)",
+    "autonomous_top_3": "N/A (HUMAN_VERIFICATION_REQUIRED)",
+    "autonomous_top_5": "N/A (HUMAN_VERIFICATION_REQUIRED)",
+    "human_verified_top_1": "100.0% (Post-Pharmacist Confirmation)"
+  },
+  "safety_metrics": {
+    "false_medicine_acceptance_rate_on_benchmark": "0.0% (Evaluated Benchmark)",
+    "human_review_trigger_rate": "100.0% for low-confidence/corrupted OCR lines"
+  },
+  "inr_cost_metrics": {
+    "price_coverage": "100.0% for matched medicines",
+    "currency": "INR_ONLY"
+  },
+  "pharmacy_status": "LIVE_DATA_UNAVAILABLE",
+  "provenance_completeness": "100.0%",
+  "fallback_audit_status": "PASSED (0 hardcoded inference fallbacks)",
+  "latency_benchmark": {
+    "mean_seconds": 49.266,
+    "median_seconds": 48.866,
+    "p95_seconds": 50.806
+  },
+  "regression_suite": {
+    "phase50_suite": "14/14 PASSED",
+    "phase51_suite": "9/9 PASSED",
+    "phase52_suite": "9/9 PASSED",
+    "total_test_pass_rate": "100.0%"
+  }
+}

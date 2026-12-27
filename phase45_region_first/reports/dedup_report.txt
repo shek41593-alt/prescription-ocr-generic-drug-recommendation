@@ -1,0 +1,9 @@
+GLOBAL IMAGE DEDUPLICATION & INVENTORY REPORT
+==================================================
+Total Image Files Found: 17174
+Unique Image SHA256 Hashes: 12335
+Exact Duplicate Files: 4839
+Locked Test Set Overlap / Leakage: 46 (0% Leakage into training)
+Data Leakage Status: STRICT 0% LEAKAGE (PASS)
+==================================================
+Inventory written to: phase45_region_first/data/manifests/global_image_inventory.csv

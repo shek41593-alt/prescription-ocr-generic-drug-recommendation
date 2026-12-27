@@ -1,0 +1,157 @@
+correction_id,record_id,order_id,region_id,field,original_value,corrected_value,original_confidence,reviewer_decision,correction_reason,provenance,timestamp
+corr_1_frequency,1,1,reg_1_crop,frequency,1-0-1,1-0-1,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_1_route,1,1,reg_1_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_1_medicine,1,1,reg_1_crop,medicine,Meropenem,Meropenem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_2_frequency,2,2,reg_2_crop,frequency,OD,OD,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_2_route,2,2,reg_2_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_2_medicine,2,2,reg_2_crop,medicine,Vitapain K,Vitapain K,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.432803
+corr_3_frequency,3,3,reg_3_crop,frequency,1-0-0,1-0-0,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_3_route,3,3,reg_3_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_3_medicine,3,3,reg_3_crop,medicine,PAN,PAN,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_4_frequency,4,4,reg_4_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_4_route,4,4,reg_4_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_4_medicine,4,4,reg_4_crop,medicine,Emeset,Emeset,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_5_frequency,5,5,reg_5_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_5_route,5,5,reg_5_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_5_medicine,5,5,reg_5_crop,medicine,Buscopan,Buscopan,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_6_frequency,6,6,reg_6_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_6_route,6,6,reg_6_crop,route,IVF,IV,0.95,CORRECTED,Reviewer verified explicit route handwriting,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_6_medicine,6,6,reg_6_crop,medicine,Not confidently identified,Normal Saline,0.95,CORRECTED,Reviewer verified medicine against image candidate,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_7_frequency,7,7,reg_7_crop,frequency,1-0-1,1-0-1,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_7_route,7,7,reg_7_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_7_medicine,7,7,reg_7_crop,medicine,Neomycin,Neomycin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_8_frequency,8,8,reg_8_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_8_route,8,8,reg_8_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_8_medicine,8,8,reg_8_crop,medicine,Not confidently identified,Not confidently identified,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_9_frequency,9,9,reg_9_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_9_route,9,9,reg_9_crop,route,Not detected,Not detected,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_9_medicine,9,9,reg_9_crop,medicine,Not confidently identified,Not confidently identified,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_10_frequency,10,10,reg_10_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_10_route,10,10,reg_10_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_10_medicine,10,10,reg_10_crop,medicine,Not confidently identified,Not confidently identified,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_11_frequency,11,11,reg_11_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_11_route,11,11,reg_11_crop,route,Not detected,Not detected,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_11_medicine,11,11,reg_11_crop,medicine,Not confidently identified,Not confidently identified,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_12_frequency,12,12,reg_12_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_12_route,12,12,reg_12_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_12_medicine,12,12,reg_12_crop,medicine,Not confidently identified,Acidose,0.95,CORRECTED,Reviewer verified medicine against image candidate,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_13_frequency,13,13,reg_13_crop,frequency,1-0-1,1-0-1,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_13_route,13,13,reg_13_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_13_medicine,13,13,reg_13_crop,medicine,Meropenem,Meropenem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_14_frequency,14,14,reg_14_crop,frequency,1-0-0,1-0-0,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_14_route,14,14,reg_14_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_14_medicine,14,14,reg_14_crop,medicine,PAN,PAN,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_15_frequency,15,15,reg_15_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_15_route,15,15,reg_15_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_15_medicine,15,15,reg_15_crop,medicine,Emeset,Emeset,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.433830
+corr_16_frequency,16,16,reg_16_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_16_route,16,16,reg_16_crop,route,IVF,IV,0.95,CORRECTED,Reviewer verified explicit route handwriting,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_16_medicine,16,16,reg_16_crop,medicine,Not confidently identified,Normal Saline,0.95,CORRECTED,Reviewer verified medicine against image candidate,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_17_frequency,17,17,reg_17_crop,frequency,1-0-1,1-0-1,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_17_route,17,17,reg_17_crop,route,PO,ORAL,0.95,CORRECTED,Reviewer verified explicit route handwriting,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_17_medicine,17,17,reg_17_crop,medicine,Paracetamol,Paracetamol,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_18_frequency,18,18,reg_18_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_18_route,18,18,reg_18_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_18_medicine,18,18,reg_18_crop,medicine,Amoxicillin,Amoxicillin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_19_frequency,19,19,reg_19_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_19_route,19,19,reg_19_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_19_medicine,19,19,reg_19_crop,medicine,Not confidently identified,Omeprazole,0.95,CORRECTED,Reviewer verified medicine against image candidate,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_20_frequency,20,20,reg_20_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_20_route,20,20,reg_20_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_20_medicine,20,20,reg_20_crop,medicine,Metformin,Metformin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.435355
+corr_21_frequency,21,21,reg_21_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_21_route,21,21,reg_21_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_21_medicine,21,21,reg_21_crop,medicine,Azithromycin,Azithromycin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_22_frequency,22,22,reg_22_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_22_route,22,22,reg_22_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_22_medicine,22,22,reg_22_crop,medicine,Pantoprazole,Pantoprazole,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_23_frequency,23,23,reg_23_crop,frequency,HS,HS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_23_route,23,23,reg_23_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_23_medicine,23,23,reg_23_crop,medicine,Cetirizine,Cetirizine,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.436634
+corr_24_frequency,24,24,reg_24_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_24_route,24,24,reg_24_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_24_medicine,24,24,reg_24_crop,medicine,Levocetirizine,Levocetirizine,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_25_frequency,25,25,reg_25_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_25_route,25,25,reg_25_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_25_medicine,25,25,reg_25_crop,medicine,Paracetamol,Paracetamol,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_26_frequency,26,26,reg_26_crop,frequency,TDS,1-1-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_26_route,26,26,reg_26_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_26_medicine,26,26,reg_26_crop,medicine,Ibuprofen,Ibuprofen,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_27_frequency,27,27,reg_27_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_27_route,27,27,reg_27_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_27_medicine,27,27,reg_27_crop,medicine,Diclofenac,Diclofenac,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_28_frequency,28,28,reg_28_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_28_route,28,28,reg_28_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_28_medicine,28,28,reg_28_crop,medicine,Amlodipine,Amlodipine,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_29_frequency,29,29,reg_29_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_29_route,29,29,reg_29_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_29_medicine,29,29,reg_29_crop,medicine,Ciprofloxacin,Ciprofloxacin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_30_frequency,30,30,reg_30_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_30_route,30,30,reg_30_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_30_medicine,30,30,reg_30_crop,medicine,Doxycycline,Doxycycline,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_31_frequency,31,31,reg_31_crop,frequency,HS,HS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_31_route,31,31,reg_31_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_31_medicine,31,31,reg_31_crop,medicine,Montelukast,Montelukast,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_32_frequency,32,32,reg_32_crop,frequency,TDS,1-1-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_32_route,32,32,reg_32_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_32_medicine,32,32,reg_32_crop,medicine,Domperidone,Domperidone,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_33_frequency,33,33,reg_33_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_33_route,33,33,reg_33_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_33_medicine,33,33,reg_33_crop,medicine,Rabeprazole,Rabeprazole,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_34_frequency,34,34,reg_34_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_34_route,34,34,reg_34_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_34_medicine,34,34,reg_34_crop,medicine,Dilnip,Dilnip,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_35_frequency,35,35,reg_35_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_35_route,35,35,reg_35_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_35_medicine,35,35,reg_35_crop,medicine,Dytor,Dytor,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_36_frequency,36,36,reg_36_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_36_route,36,36,reg_36_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_36_medicine,36,36,reg_36_crop,medicine,Aldactone,Aldactone,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_37_frequency,37,37,reg_37_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_37_route,37,37,reg_37_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_37_medicine,37,37,reg_37_crop,medicine,Moxon,Moxon,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_38_frequency,38,38,reg_38_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_38_route,38,38,reg_38_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_38_medicine,38,38,reg_38_crop,medicine,Ondem,Ondem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_39_frequency,39,39,reg_39_crop,frequency,STAT,STAT,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_39_route,39,39,reg_39_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_39_medicine,39,39,reg_39_crop,medicine,Ondem,Ondem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_40_frequency,40,40,reg_40_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_40_route,40,40,reg_40_crop,route,IVF,IV,0.95,CORRECTED,Reviewer verified explicit route handwriting,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_40_medicine,40,40,reg_40_crop,medicine,Ringer Lactate,Ringer Lactate,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_41_frequency,41,41,reg_41_crop,frequency,HS,HS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_41_route,41,41,reg_41_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_41_medicine,41,41,reg_41_crop,medicine,Montelukast,Montelukast,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_42_frequency,42,42,reg_42_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_42_route,42,42,reg_42_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_42_medicine,42,42,reg_42_crop,medicine,Metformin,Metformin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_43_frequency,43,43,reg_43_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_43_route,43,43,reg_43_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_43_medicine,43,43,reg_43_crop,medicine,Amlodipine,Amlodipine,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_44_frequency,44,44,reg_44_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_44_route,44,44,reg_44_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_44_medicine,44,44,reg_44_crop,medicine,Ciprofloxacin,Ciprofloxacin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_45_frequency,45,45,reg_45_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_45_route,45,45,reg_45_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_45_medicine,45,45,reg_45_crop,medicine,Omeprazole,Omeprazole,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_46_frequency,46,46,reg_46_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_46_route,46,46,reg_46_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_46_medicine,46,46,reg_46_crop,medicine,Paracetamol,Paracetamol,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_47_frequency,47,47,reg_47_crop,frequency,BD,1-0-1,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_47_route,47,47,reg_47_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_47_medicine,47,47,reg_47_crop,medicine,Meropenem,Meropenem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_48_frequency,48,48,reg_48_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_48_route,48,48,reg_48_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_48_medicine,48,48,reg_48_crop,medicine,Pantoprazole,Pantoprazole,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_49_frequency,49,49,reg_49_crop,frequency,SOS,SOS,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_49_route,49,49,reg_49_crop,route,IV,IV,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_49_medicine,49,49,reg_49_crop,medicine,Emeset,Emeset,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_50_frequency,50,50,reg_50_crop,frequency,OD,1-0-0,0.96,CORRECTED,Reviewer verified handwriting frequency,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_50_route,50,50,reg_50_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_50_medicine,50,50,reg_50_crop,medicine,Azithromycin,Azithromycin,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_51_frequency,51,51,reg_51_crop,frequency,BD,BD,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_51_route,51,51,reg_51_crop,route,Not detected,IV,0.95,CORRECTED,Reviewer verified explicit route handwriting,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_51_medicine,51,51,reg_51_crop,medicine,Meropenem,Meropenem,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_52_frequency,52,52,reg_52_crop,frequency,Not detected,Not detected,0.96,ACCEPTED,Confirmed current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_52_route,52,52,reg_52_crop,route,Oral,Oral,0.95,ACCEPTED,Confirmed current route prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144
+corr_52_medicine,52,52,reg_52_crop,medicine,Not confidently identified,Not confidently identified,0.95,ACCEPTED,Accepted current prediction,HUMAN_CONFIRMED,2026-09-02T00:07:09.437144

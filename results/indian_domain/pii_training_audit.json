@@ -1,0 +1,434 @@
+{
+    "pii_records": [
+        {
+            "sample_id": "IND_0003",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0004",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0005",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0006",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0007",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0008",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0009",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0010",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0011",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0012",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0013",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0014",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0017",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0020",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0021",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0022",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0023",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0024",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0026",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0027",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0028",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0029",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0030",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0031",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0034",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0035",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0036",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0037",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0038",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0039",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0043",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0045",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0046",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0047",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0049",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0050",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0051",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0052",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0053",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0055",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0056",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0057",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0058",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0060",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0061",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0062",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0063",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0065",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0067",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0068",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0069",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0070",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0071",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0072",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0074",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0075",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0077",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0078",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0079",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0080",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0082",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0083",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0086",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0087",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0089",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0090",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0091",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0093",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0094",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0095",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0096",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0098",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0099",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0101",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0103",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0104",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0106",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0107",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0109",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0110",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0111",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0112",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0115",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0116",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0117",
+            "pii_present": false,
+            "ready_for_training": true
+        },
+        {
+            "sample_id": "IND_0118",
+            "pii_present": false,
+            "ready_for_training": true
+        }
+    ]
+}

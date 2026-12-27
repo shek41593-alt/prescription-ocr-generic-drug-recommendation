@@ -1,0 +1,51 @@
+PHASE 46E INDIAN MEDICINE DATASET ACQUISITION & INTEGRATION REPORT
+================================================================================
+Phase: Phase 46E — Indian Medicine Dataset Acquisition, Loading, Normalization & Integration
+Timestamp: 2026-10-08
+
+1. DATASET ACQUISITION & HASH VERIFICATION
+--------------------------------------------------------------------------------
+- Source URL              : https://github.com/junioralive/Indian-Medicine-Dataset
+- Downloaded Source File  : `E:\Trocr\data\external\Indian_Medicine_Dataset\raw\updated_indian_medicine_data.csv`
+- File Size               : 44,953,149 bytes (44.95 MB)
+- SHA256 Hash             : `1032846aa3e96db07631d1229ec3ec364e03cd505c1dcbd094f1ecd3f3fe75f5`
+- Source Hash Manifest    : `phase45_region_first/phase46e/data/manifests/indian_medicine_source_hashes.csv`
+
+2. QUANTITATIVE INVENTORY & COVERAGE METRICS
+--------------------------------------------------------------------------------
+- Total Raw Records       : 253,973
+- Total Valid Records     : 253,973
+- Unique Products         : 249,345
+- Duplicate Product IDs   : 0
+- Brand Name Coverage     : 100.0% (253,973 / 253,973)
+- Generic/Composition     : 100.0% (253,973 / 253,973)
+- Strength Coverage       : 92.38% (234,620 / 253,973)
+- Dosage Form Coverage    : 95.31% (242,061 / 253,973)
+- Pack Size Coverage      : 100.0% (253,973 / 253,973)
+- Manufacturer Coverage   : 100.0% (253,973 / 253,973)
+- INR Price Coverage      : 100.0% (253,973 / 253,973, All prices in INR)
+- Foreign Currency Records: 0 (Strict INR-only enforcement)
+
+3. CANONICAL 30 MEDICINE SEED MATCHING
+--------------------------------------------------------------------------------
+- Canonical Seed File     : `data/medicine_lexicon.json`
+- Match Rate              : 86.67% (26 / 30 medicines matched to high-confidence Indian products)
+- Output Manifest         : `phase45_region_first/phase46e/data/manifests/canonical_30_match_results.csv`
+
+4. EQUIVALENCE & PRICE READINESS
+--------------------------------------------------------------------------------
+- Equivalence-Ready Records : 230,254 records (90.66%)
+- Price-Comparison-Ready    : 253,969 records (99.99%)
+
+5. PROTECTED ASSET INTEGRITY AUDIT
+--------------------------------------------------------------------------------
+- Model Path              : `E:\Trocr\best`
+- SHA256 Directory Hash    : `1230826b3b2243664a1f4d50ddd1bcef7b05545e9a92d6414a8ed941993cbfe9`
+- Status                   : 100% UNCHANGED & READ-ONLY INTACT.
+- Ground Truth File       : `data/ground_truth/ground_truth.csv` (Verified unmodified).
+
+6. REGRESSION TEST SUITE EXECUTION
+--------------------------------------------------------------------------------
+- Phase 46E Tests         : 4 / 4 PASSED
+- Total Project Tests      : 39 / 39 PASSED (0.41s - 4.08s execution time across sub-suites)
+================================================================================

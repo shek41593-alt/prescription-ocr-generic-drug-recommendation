@@ -1,0 +1,676 @@
+[
+    {
+        "image": "prescription_01.jpg",
+        "results": [
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 1,
+                "raw_ocr": "Dr. Methyl\u2013",
+                "medicine_candidate": "Methyl\u2013",
+                "normalized_candidate": "methyl",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4615,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 2,
+                "raw_ocr": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "medicine_candidate": "Flora Xosco Building Berivatives and Its Derivatives-5",
+                "normalized_candidate": "flora xosco building berivatives and its derivatives5",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.2188,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 3,
+                "raw_ocr": "tab uriguard from Derivatives",
+                "medicine_candidate": "uriguard from Derivatives",
+                "normalized_candidate": "uriguard from derivatives",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3889,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 4,
+                "raw_ocr": "Neo mycin",
+                "medicine_candidate": "Neo mycin",
+                "normalized_candidate": "neo mycin",
+                "matched_medicine": "Neomycin",
+                "generic_name": "Neomycin",
+                "similarity_score": 1.0,
+                "status": "MATCHED"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 5,
+                "raw_ocr": "co op atcomad Uadald",
+                "medicine_candidate": "co op atcomad Uadald",
+                "normalized_candidate": "co op atcomad uadald",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3125,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 6,
+                "raw_ocr": "tab teriguard",
+                "medicine_candidate": "teriguard",
+                "normalized_candidate": "teriguard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 7,
+                "raw_ocr": "Griseoceo nard di-5",
+                "medicine_candidate": "Griseoceo nard di-5",
+                "normalized_candidate": "griseoceo nard di5",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.32,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 8,
+                "raw_ocr": "tab uriguard",
+                "medicine_candidate": "uriguard",
+                "normalized_candidate": "uriguard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3158,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 9,
+                "raw_ocr": "tab uriguardine",
+                "medicine_candidate": "uriguardine",
+                "normalized_candidate": "uriguardine",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4762,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 10,
+                "raw_ocr": "Carbuting Time and It\u2019s 200mg 200mg 200rpm 7.0rpm",
+                "medicine_candidate": "Carbuting Time and It\u2019s",
+                "normalized_candidate": "carbuting time and its",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3125,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 11,
+                "raw_ocr": "Sunday holiday",
+                "medicine_candidate": "Sunday holiday",
+                "normalized_candidate": "sunday holiday",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.381,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_01.jpg",
+                "region_id": 12,
+                "raw_ocr": "tab atconate",
+                "medicine_candidate": "atconate",
+                "normalized_candidate": "atconate",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.5,
+                "status": "NO_MEDICINE_MATCH"
+            }
+        ]
+    },
+    {
+        "image": "prescription_02.jpg",
+        "results": [
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 1,
+                "raw_ocr": "Swarthi Health consultants",
+                "medicine_candidate": "Swarthi Health consultants",
+                "normalized_candidate": "swarthi health consultants",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.2703,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 2,
+                "raw_ocr": "tab urigu",
+                "medicine_candidate": "urigu",
+                "normalized_candidate": "urigu",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3333,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 3,
+                "raw_ocr": "Consulate physician",
+                "medicine_candidate": "Consulate physician",
+                "normalized_candidate": "consulate physician",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4286,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 4,
+                "raw_ocr": "Mr. Seltium 70",
+                "medicine_candidate": "Mr. Seltium 70",
+                "normalized_candidate": "mr seltium 70",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3333,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 5,
+                "raw_ocr": "27f12f23",
+                "medicine_candidate": "27f12f23",
+                "normalized_candidate": "27f12f23",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.1429,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 6,
+                "raw_ocr": "tab distal",
+                "medicine_candidate": "distal",
+                "normalized_candidate": "distal",
+                "matched_medicine": "Domperidone",
+                "generic_name": "Domperidone",
+                "similarity_score": 0.7692,
+                "status": "MATCHED_WITH_REVIEW"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 7,
+                "raw_ocr": "tab propanone Dihydrocodeine",
+                "medicine_candidate": "propanone Dihydrocodeine",
+                "normalized_candidate": "propanone dihydrocodeine",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4242,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 8,
+                "raw_ocr": "Mkambrazo",
+                "medicine_candidate": "Mkambrazo",
+                "normalized_candidate": "mkambrazo",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 9,
+                "raw_ocr": "labort 20",
+                "medicine_candidate": "labort 20",
+                "normalized_candidate": "labort 20",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.375,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 10,
+                "raw_ocr": "tab narcosyl D",
+                "medicine_candidate": "narcosyl D",
+                "normalized_candidate": "narcosyl d",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.5,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 11,
+                "raw_ocr": "Forapointment distalgesic",
+                "medicine_candidate": "Forapointment distalgesic",
+                "normalized_candidate": "forapointment distalgesic",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.375,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_02.jpg",
+                "region_id": 12,
+                "raw_ocr": "tab uriguard",
+                "medicine_candidate": "uriguard",
+                "normalized_candidate": "uriguard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3158,
+                "status": "NO_MEDICINE_MATCH"
+            }
+        ]
+    },
+    {
+        "image": "prescription_03.jpg",
+        "results": [
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 1,
+                "raw_ocr": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYA\nCL",
+                "medicine_candidate": "YENEPOYA MEDICAL COLLEGE HOSPITAL\nCLINICAL NOTESANDADVICE\nYENICAL NOTES AND ADVICE\nCLINVESTIGATIONS\nCLINEPOYA\nCL",
+                "normalized_candidate": "yenepoya medical college hospital clinical notesandadvice yenical notes and advice clinvestigations clinepoya cl",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.1746,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 2,
+                "raw_ocr": "tab atconate",
+                "medicine_candidate": "atconate",
+                "normalized_candidate": "atconate",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.5,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 3,
+                "raw_ocr": "Hb13485",
+                "medicine_candidate": "Hb13485",
+                "normalized_candidate": "hb13485",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.1538,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 4,
+                "raw_ocr": "iso mycin-5",
+                "medicine_candidate": "iso mycin-5",
+                "normalized_candidate": "iso mycin5",
+                "matched_medicine": "Neomycin",
+                "generic_name": "Neomycin",
+                "similarity_score": 0.7368,
+                "status": "MATCHED_WITH_REVIEW"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 5,
+                "raw_ocr": "tab atconatef",
+                "medicine_candidate": "atconatef",
+                "normalized_candidate": "atconatef",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4762,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 6,
+                "raw_ocr": "tab atcomid",
+                "medicine_candidate": "atcomid",
+                "normalized_candidate": "atcomid",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6667,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 7,
+                "raw_ocr": "tab uriguard",
+                "medicine_candidate": "uriguard",
+                "normalized_candidate": "uriguard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3158,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 8,
+                "raw_ocr": "Dipipanadihav Pediatric",
+                "medicine_candidate": "Dipipanadihav Pediatric",
+                "normalized_candidate": "dipipanadihav pediatric",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3636,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 9,
+                "raw_ocr": "tab atcomid",
+                "medicine_candidate": "atcomid",
+                "normalized_candidate": "atcomid",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6667,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 10,
+                "raw_ocr": "minicope",
+                "medicine_candidate": "minicope",
+                "normalized_candidate": "minicope",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4444,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 11,
+                "raw_ocr": "tab redid",
+                "medicine_candidate": "redid",
+                "normalized_candidate": "redid",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.375,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_03.jpg",
+                "region_id": 12,
+                "raw_ocr": "nard",
+                "medicine_candidate": "nard",
+                "normalized_candidate": "nard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.5455,
+                "status": "NO_MEDICINE_MATCH"
+            }
+        ]
+    },
+    {
+        "image": "prescription_04.jpg",
+        "results": [
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 1,
+                "raw_ocr": "Outpatient Datasheet",
+                "medicine_candidate": "Outpatient Datasheet",
+                "normalized_candidate": "outpatient datasheet",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4516,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 2,
+                "raw_ocr": "tab nims dioxide",
+                "medicine_candidate": "nims dioxide",
+                "normalized_candidate": "nims dioxide",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4545,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 3,
+                "raw_ocr": "HB1296",
+                "medicine_candidate": "HB1296",
+                "normalized_candidate": "hb1296",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.1667,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 4,
+                "raw_ocr": "sozczczod",
+                "medicine_candidate": "sozczczod",
+                "normalized_candidate": "sozczczod",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3529,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 5,
+                "raw_ocr": "Dipipanone",
+                "medicine_candidate": "Dipipanone",
+                "normalized_candidate": "dipipanone",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 6,
+                "raw_ocr": "tab uriguard",
+                "medicine_candidate": "uriguard",
+                "normalized_candidate": "uriguard",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3158,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 7,
+                "raw_ocr": "Dipipanone",
+                "medicine_candidate": "Dipipanone",
+                "normalized_candidate": "dipipanone",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 8,
+                "raw_ocr": "Dmithin Madhav Pediatric",
+                "medicine_candidate": "Dmithin Madhav Pediatric",
+                "normalized_candidate": "dmithin madhav pediatric",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3429,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 9,
+                "raw_ocr": "Neo mycin-3",
+                "medicine_candidate": "Neo mycin-3",
+                "normalized_candidate": "neo mycin3",
+                "matched_medicine": "Neomycin",
+                "generic_name": "Neomycin",
+                "similarity_score": 0.9474,
+                "status": "MATCHED"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 10,
+                "raw_ocr": "Icycliclasto and it\u2019s Derivatives",
+                "medicine_candidate": "Icycliclasto and it\u2019s Derivatives",
+                "normalized_candidate": "icycliclasto and its derivatives",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.3256,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_04.jpg",
+                "region_id": 11,
+                "raw_ocr": "nimsurgical",
+                "medicine_candidate": "nimsurgical",
+                "normalized_candidate": "nimsurgical",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4444,
+                "status": "NO_MEDICINE_MATCH"
+            }
+        ]
+    },
+    {
+        "image": "prescription_05.jpg",
+        "results": [
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 1,
+                "raw_ocr": "Dipipanone",
+                "medicine_candidate": "Dipipanone",
+                "normalized_candidate": "dipipanone",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 2,
+                "raw_ocr": "Dipipanone",
+                "medicine_candidate": "Dipipanone",
+                "normalized_candidate": "dipipanone",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 3,
+                "raw_ocr": "Outpatient Datasheet",
+                "medicine_candidate": "Outpatient Datasheet",
+                "normalized_candidate": "outpatient datasheet",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4516,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 4,
+                "raw_ocr": "Neo mycin-5",
+                "medicine_candidate": "Neo mycin-5",
+                "normalized_candidate": "neo mycin5",
+                "matched_medicine": "Neomycin",
+                "generic_name": "Neomycin",
+                "similarity_score": 0.9474,
+                "status": "MATCHED"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 5,
+                "raw_ocr": "Neo mycin-5",
+                "medicine_candidate": "Neo mycin-5",
+                "normalized_candidate": "neo mycin5",
+                "matched_medicine": "Neomycin",
+                "generic_name": "Neomycin",
+                "similarity_score": 0.9474,
+                "status": "MATCHED"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 6,
+                "raw_ocr": "Dipipanone",
+                "medicine_candidate": "Dipipanone",
+                "normalized_candidate": "dipipanone",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 7,
+                "raw_ocr": "Carbutamide",
+                "medicine_candidate": "Carbutamide",
+                "normalized_candidate": "carbutamide",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4545,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 8,
+                "raw_ocr": "tab atcomid",
+                "medicine_candidate": "atcomid",
+                "normalized_candidate": "atcomid",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.6667,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 9,
+                "raw_ocr": "countryloxone-5",
+                "medicine_candidate": "countryloxone-5",
+                "normalized_candidate": "countryloxone5",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.48,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 10,
+                "raw_ocr": "Zohnt BD X acet-5",
+                "medicine_candidate": "Zohnt BD X acet-5",
+                "normalized_candidate": "zohnt bd x acet5",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4444,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 11,
+                "raw_ocr": "Oxityl prodine-5",
+                "medicine_candidate": "Oxityl prodine-5",
+                "normalized_candidate": "oxityl prodine5",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.5385,
+                "status": "NO_MEDICINE_MATCH"
+            },
+            {
+                "source_image": "prescription_05.jpg",
+                "region_id": 12,
+                "raw_ocr": "Orljnice(2",
+                "medicine_candidate": "Orljnice(2",
+                "normalized_candidate": "orljnice2",
+                "matched_medicine": null,
+                "generic_name": "Not available",
+                "similarity_score": 0.4286,
+                "status": "NO_MEDICINE_MATCH"
+            }
+        ]
+    }
+]

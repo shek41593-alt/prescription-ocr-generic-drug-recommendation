@@ -1,0 +1,2 @@
+image,region_id,ocr_text,system_medicine,system_generic,system_strength,system_route,system_frequency,user_medicine,user_generic,user_strength,user_route,user_frequency,timestamp
+IND_002.jpg,8,tab dioxip 10mg 150mg,Not confidently identified,,10 mg,Not detected,Not detected,Diclofenac,Diclofenac,10 mg,Oral,1-0-1,2026-08-31T23:45:00Z

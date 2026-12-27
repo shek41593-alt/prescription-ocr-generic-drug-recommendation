@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+datasets
+tokenizers
+Pillow
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+evaluate
+accelerate
+sentencepiece

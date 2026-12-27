@@ -1,0 +1,13 @@
+{
+    "verified_writers": 0,
+    "target_writers": 200,
+    "verified_prescriptions": 0,
+    "target_prescriptions": 1000,
+    "approved_sources": 0,
+    "pending_sources": 0,
+    "rejected_sources": 0,
+    "review_required_sources": 0,
+    "auxiliary_datasets": 1,
+    "writer_progress_percentage": 0,
+    "prescription_progress_percentage": 0
+}

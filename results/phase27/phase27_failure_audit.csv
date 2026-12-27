@@ -1,0 +1,53 @@
+record_id,ground_truth,prediction,medicine_correct,strength_correct,route_correct,frequency_correct,full_line_correct,error_type,recoverable,recovery_strategy
+1,Meropenem,Meropenem,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+2,Vitapain K,Vitapain K,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+3,PAN,PAN,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+4,Emeset,Emeset,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+5,Buscopan,Buscopan,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+6,Normal Saline,Not confidently identified,False,True,False,True,False,MEDICINE_MATCHING,True,ADAPTIVE_MEDICINE_MATCHING
+7,Neomycin,Neomycin,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+8,Not confidently identified,Not confidently identified,True,True,True,True,False,LINE_ASSOCIATION,True,ADAPTIVE_LINE_ASSOCIATION
+9,Not confidently identified,Not confidently identified,True,True,True,True,False,LINE_ASSOCIATION,True,ADAPTIVE_LINE_ASSOCIATION
+10,Not confidently identified,Not confidently identified,True,True,True,True,False,LINE_ASSOCIATION,True,ADAPTIVE_LINE_ASSOCIATION
+11,Not confidently identified,Not confidently identified,True,True,True,True,False,LINE_ASSOCIATION,True,ADAPTIVE_LINE_ASSOCIATION
+12,Acidose,Not confidently identified,False,True,True,True,False,MEDICINE_MATCHING,True,ADAPTIVE_MEDICINE_MATCHING
+13,Meropenem,Meropenem,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+14,PAN,PAN,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+15,Emeset,Emeset,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+16,Normal Saline,Not confidently identified,False,True,False,True,False,MEDICINE_MATCHING,True,ADAPTIVE_MEDICINE_MATCHING
+17,Paracetamol,Paracetamol,True,True,False,True,False,ROUTE_READING,True,ADAPTIVE_ROUTE_READING
+18,Amoxicillin,Amoxicillin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+19,Omeprazole,Not confidently identified,False,True,True,False,False,MEDICINE_MATCHING,True,ADAPTIVE_MEDICINE_MATCHING
+20,Metformin,Metformin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+21,Azithromycin,Azithromycin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+22,Pantoprazole,Pantoprazole,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+23,Cetirizine,Cetirizine,True,True,True,False,False,FREQUENCY_READING,True,ADAPTIVE_FREQUENCY_READING
+24,Levocetirizine,Levocetirizine,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+25,Paracetamol,Paracetamol,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+26,Ibuprofen,Ibuprofen,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+27,Diclofenac,Diclofenac,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+28,Amlodipine,Amlodipine,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+29,Ciprofloxacin,Ciprofloxacin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+30,Doxycycline,Doxycycline,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+31,Montelukast,Montelukast,True,True,True,False,False,FREQUENCY_READING,True,ADAPTIVE_FREQUENCY_READING
+32,Domperidone,Domperidone,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+33,Rabeprazole,Rabeprazole,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+34,Dilnip,Dilnip,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+35,Dytor,Dytor,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+36,Aldactone,Aldactone,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+37,Moxon,Moxon,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+38,Ondem,Ondem,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+39,Ondem,Ondem,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+40,Ringer Lactate,Ringer Lactate,True,True,False,True,False,ROUTE_READING,True,ADAPTIVE_ROUTE_READING
+41,Montelukast,Montelukast,True,True,True,False,False,FREQUENCY_READING,True,ADAPTIVE_FREQUENCY_READING
+42,Metformin,Metformin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+43,Amlodipine,Amlodipine,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+44,Ciprofloxacin,Ciprofloxacin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+45,Omeprazole,Omeprazole,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+46,Paracetamol,Paracetamol,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+47,Meropenem,Meropenem,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+48,Pantoprazole,Pantoprazole,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+49,Emeset,Emeset,True,True,True,True,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+50,Azithromycin,Azithromycin,True,True,True,False,True,NO_ERROR,True,ADAPTIVE_NO_ERROR
+51,Meropenem,Meropenem,True,False,False,True,False,ROUTE_READING,True,ADAPTIVE_ROUTE_READING
+52,Not confidently identified,Not confidently identified,True,True,True,True,False,LINE_ASSOCIATION,True,ADAPTIVE_LINE_ASSOCIATION

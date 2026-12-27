@@ -1,0 +1,22 @@
+model:
+  name: "microsoft/trocr-base-handwritten"
+  max_length: 128
+  image_size: [384, 384]
+
+data:
+  train_manifest: "data/processed/trocr/combined_train.csv"
+  validation_manifest: "data/processed/trocr/combined_validation.csv"
+
+training:
+  output_directory: "outputs/trocr/indian_domain_v1_gpu"
+  learning_rate: 5e-5
+  epochs: 10
+  batch_size: 4
+  gradient_accumulation: 4
+  seed: 42
+  mixed_precision: true
+  evaluation_strategy: "epoch"
+  save_strategy: "epoch"
+  load_best_model_at_end: true
+  metric_for_best_model: "cer"
+  greater_is_better: false

@@ -1,0 +1,5 @@
+dataset,role,image_count,unique_count,gt_count,group_count,indian_status,trocr,paddleocr,crnn,donut,glm,notes
+Extended Dataset,AUXILIARY,0,0,0,0,NON_INDIAN,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,Unextracted raw zip archives. Requires unpacking before model training.
+Handwriting224,GENERAL_HANDWRITING,5914,5910,0,0,NON_INDIAN,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,AUXILIARY_TRAINING,No transcription GT available. Class labels (gender/writer) suitable only for GLM vision auxiliary pre-training.
+MNIST_LAYOUTS,AUXILIARY,0,0,0,0,NON_INDIAN,NOT_SUITABLE,DETECTION_ONLY,NOT_SUITABLE,STRUCTURED_DOCUMENT_TRAINING,AUXILIARY_TRAINING,Pre-processed npy layout arrays. Auxiliary for layout detection & structured document models.
+dataset,STUDENT_HANDWRITING,1169,1158,0,109,NON_INDIAN,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,NOT_SUITABLE,AUXILIARY_TRAINING,No transcription GT available. Class labels (gender/writer) suitable only for GLM vision auxiliary pre-training.

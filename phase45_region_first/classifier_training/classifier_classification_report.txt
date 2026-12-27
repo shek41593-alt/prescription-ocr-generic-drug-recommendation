@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+ HANDWRITTEN       0.87      0.92      0.89       160
+       MIXED       0.00      0.00      0.00         0
+       OTHER       0.96      0.93      0.94       206
+     PRINTED       0.99      0.88      0.93       144
+
+    accuracy                           0.91       510
+   macro avg       0.71      0.68      0.69       510
+weighted avg       0.94      0.91      0.93       510

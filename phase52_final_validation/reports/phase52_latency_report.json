@@ -1,0 +1,15 @@
+{
+  "benchmark_prescriptions_evaluated": 5,
+  "repeated_runs_performed": 10,
+  "mean_latency_seconds": 49.266,
+  "median_latency_seconds": 48.866,
+  "p95_latency_seconds": 50.806,
+  "cold_start_latency_seconds": 166.75326657295227,
+  "historical_progression": {
+    "phase48_mean_latency": 0.891,
+    "phase50_mean_latency": 73.91,
+    "phase51_mean_latency": 26.96,
+    "phase52_mean_latency": 49.266
+  },
+  "hardware_environment": "CPU Inference (Selective Engine Routing Active)"
+}

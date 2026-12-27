@@ -1,0 +1,223 @@
+image_id,region_id,crop_path,region_type,prediction,confidence,status
+IND_0001,IND_0001_r002,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r002.png,HANDWRITTEN,GRBE shet,0.6279284954071045,READY
+IND_0001,IND_0001_r003,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r003.png,HANDWRITTEN,ROPINOY,0.8630296587944031,READY
+IND_0001,IND_0001_r004,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r004.png,HANDWRITTEN,,0.0,READY
+IND_0001,IND_0001_r005,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r005.png,HANDWRITTEN,,0.0,READY
+IND_0001,IND_0001_r006,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r006.png,HANDWRITTEN,rom ROPINOY,0.6953402161598206,READY
+IND_0001,IND_0001_r009,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r009.png,HANDWRITTEN,BUDECONY,0.8891307711601257,READY
+IND_0001,IND_0001_r010,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r010.png,HANDWRITTEN,,0.0,READY
+IND_0001,IND_0001_r011,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r011.png,HANDWRITTEN,DUOLINt,0.8089661002159119,READY
+IND_0001,IND_0001_r013,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r013.png,HANDWRITTEN,eon,0.7004353404045105,READY
+IND_0001,IND_0001_r014,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r014.png,HANDWRITTEN,WF,0.8312463164329529,READY
+IND_0001,IND_0001_r015,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r015.png,HANDWRITTEN,Adv,0.7887938022613525,READY
+IND_0001,IND_0001_r016,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r016.png,HANDWRITTEN,ELVrMG FN R,0.7558167974154154,READY
+IND_0001,IND_0001_r018,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r018.png,HANDWRITTEN,,0.0,READY
+IND_0001,IND_0001_r019,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r019.png,HANDWRITTEN,CHx+9bpm bp130mm D.ELVM,0.7257511218388876,READY
+IND_0001,IND_0001_r020,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r020.png,HANDWRITTEN,BLAEG,0.7012951970100403,READY
+IND_0001,IND_0001_r021,phase45_region_first/evaluation/phase45e\IND_0001\crops\IND_0001_r021.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r000,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r000.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r002,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r002.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r003,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r003.png,HANDWRITTEN,INVES,0.9967762231826782,READY
+IND_0002,IND_0002_r004,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r004.png,HANDWRITTEN,unntnn,0.5231876969337463,READY
+IND_0002,IND_0002_r005,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r005.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r006,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r006.png,HANDWRITTEN,PlaceLab DATE/TIME 2318/26 613 F.o0 Snner INVES,0.8054678780691964,READY
+IND_0002,IND_0002_r008,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r008.png,HANDWRITTEN,"atte,Mangalore-57",0.9307558536529541,READY
+IND_0002,IND_0002_r010,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r010.png,PRINTED,edited by NAAC with A+Grade Ph.0824,0.9611826241016388,READY
+IND_0002,IND_0002_r011,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r011.png,PRINTED,HOSPITAL ofthe UGC AcL185,0.8781203627586365,READY
+IND_0002,IND_0002_r012,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r012.png,PRINTED,L COLLEGE HOSP EYENEPOTA DEEMSDTOSE Uniy,0.9083124200503031,READY
+IND_0002,IND_0002_r013,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r013.png,PRINTED,MEDICALCOLLEGE,0.96516352891922,READY
+IND_0002,IND_0002_r017,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r017.png,HANDWRITTEN,Medical YLNEPOYA College Hospit,0.9399514595667521,READY
+IND_0002,IND_0002_r025,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r025.png,HANDWRITTEN,reh,0.6707714200019836,READY
+IND_0002,IND_0002_r027,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r027.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r028,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r028.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r030,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r030.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r031,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r031.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r032,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r032.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r035,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r035.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r036,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r036.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r041,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r041.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r043,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r043.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r044,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r044.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r045,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r045.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r049,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r049.png,HANDWRITTEN,-APO,0.7657068371772766,READY
+IND_0002,IND_0002_r050,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r050.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r053,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r053.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r057,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r057.png,HANDWRITTEN,CpymoneL,0.5944173336029053,READY
+IND_0002,IND_0002_r060,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r060.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r063,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r063.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r065,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r065.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r067,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r067.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r068,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r068.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r069,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r069.png,HANDWRITTEN,,0.0,READY
+IND_0002,IND_0002_r071,phase45_region_first/evaluation/phase45e\IND_0002\crops\IND_0002_r071.png,HANDWRITTEN,,0.0,READY
+IND_0003,IND_0003_r000,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r000.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r001,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r001.png,PRINTED,:0824-220466822046692204670,0.9438655376434326,READY
+IND_0003,IND_0003_r002,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r002.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r003,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r003.png,PRINTED,College Hospita,0.9701324105262756,READY
+IND_0003,IND_0003_r004,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r004.png,PRINTED,Accroaitodby NAAc wth'A+ Grade,0.7891958951950073,READY
+IND_0003,IND_0003_r005,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r005.png,PRINTED,JAUH,0.6680828332901001,READY
+IND_0003,IND_0003_r006,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r006.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r007,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r007.png,PRINTED,Medlical,0.9362809658050537,READY
+IND_0003,IND_0003_r008,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r008.png,PRINTED,YMCH/MR/011.2,0.907604455947876,READY
+IND_0003,IND_0003_r009,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r009.png,PRINTED,HOSPITAL,0.9910910129547119,READY
+IND_0003,IND_0003_r010,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r010.png,PRINTED,YENEPOYA,0.9044075012207031,READY
+IND_0003,IND_0003_r011,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r011.png,PRINTED,COLLEGE,0.9963520765304565,READY
+IND_0003,IND_0003_r012,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r012.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r014,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r014.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r016,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r016.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r017,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r017.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r019,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r019.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r020,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r020.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r021,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r021.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r022,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r022.png,PRINTED,5585090/M219,0.9317624568939209,READY
+IND_0003,IND_0003_r023,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r023.png,PRINTED,10-08-202612:43AM,0.98322993516922,READY
+IND_0003,IND_0003_r024,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r024.png,HANDWRITTEN,63Y 3M 16D/Female,0.9438871741294861,READY
+IND_0003,IND_0003_r025,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r025.png,PRINTED,NOTES,0.9952605366706848,READY
+IND_0003,IND_0003_r027,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r027.png,PRINTED,ROGRESS,0.9514839053153992,READY
+IND_0003,IND_0003_r028,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r028.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r029,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r029.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r030,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r030.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r031,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r031.png,PRINTED,Mrs.LAKSHMI,0.9677000641822815,READY
+IND_0003,IND_0003_r032,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r032.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r033,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r033.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r034,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r034.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r036,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r036.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r037,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r037.png,PRINTED,veni,0.7909450531005859,READY
+IND_0003,IND_0003_r039,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r039.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r040,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r040.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r041,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r041.png,PRINTED,kmi,0.6606258749961853,READY
+IND_0003,IND_0003_r042,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r042.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r044,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r044.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r045,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r045.png,PRINTED,Hma,0.7600924968719482,READY
+IND_0003,IND_0003_r046,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r046.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r047,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r047.png,PRINTED,&,0.8753295540809631,READY
+IND_0003,IND_0003_r049,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r049.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r052,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r052.png,PRINTED,pravent,0.926839292049408,READY
+IND_0003,IND_0003_r053,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r053.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r054,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r054.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r057,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r057.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r058,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r058.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r060,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r060.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r062,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r062.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r064,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r064.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r073,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r073.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r078,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r078.png,PRINTED,00n,0.692410409450531,READY
+IND_0003,IND_0003_r080,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r080.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r081,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r081.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r082,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r082.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r083,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r083.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r088,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r088.png,PRINTED,HCT,0.9564477801322937,READY
+IND_0003,IND_0003_r090,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r090.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r091,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r091.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r094,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r094.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r096,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r096.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r099,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r099.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r100,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r100.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r114,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r114.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r115,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r115.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r120,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r120.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r127,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r127.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r128,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r128.png,PRINTED,,0.0,READY
+IND_0003,IND_0003_r132,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r132.png,PRINTED,ounselling,0.9834273457527161,READY
+IND_0003,IND_0003_r133,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r133.png,PRINTED,Record,0.9542703628540039,READY
+IND_0003,IND_0003_r134,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r134.png,PRINTED,relating,0.9962356090545654,READY
+IND_0003,IND_0003_r135,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r135.png,PRINTED,an,0.9111543297767639,READY
+IND_0003,IND_0003_r136,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r136.png,PRINTED,toCare,0.897227942943573,READY
+IND_0003,IND_0003_r137,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r137.png,PRINTED,Care,0.9980669021606445,READY
+IND_0003,IND_0003_r138,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r138.png,PRINTED,an,0.9877631664276123,READY
+IND_0003,IND_0003_r139,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r139.png,PRINTED,Changes,0.9976248145103455,READY
+IND_0003,IND_0003_r140,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r140.png,PRINTED,Before&AfterSurgery,0.9713866710662842,READY
+IND_0003,IND_0003_r141,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r141.png,PRINTED,General,0.9949551820755005,READY
+IND_0003,IND_0003_r142,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r142.png,PRINTED,Medicine,0.9976406097412109,READY
+IND_0003,IND_0003_r143,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r143.png,PRINTED,1167KTK,0.9909895062446594,READY
+IND_0003,IND_0003_r145,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r145.png,PRINTED,edure/Medication/immunization7 PainMpnagement,0.9477870464324951,READY
+IND_0003,IND_0003_r146,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r146.png,PRINTED,Name,0.9971284866333008,READY
+IND_0003,IND_0003_r147,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r147.png,PRINTED,Signature of Doctor,0.9369696378707886,READY
+IND_0003,IND_0003_r148,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r148.png,PRINTED,nterpreter Name & Signature,0.957935094833374,READY
+IND_0003,IND_0003_r149,phase45_region_first/evaluation/phase45e\IND_0003\crops\IND_0003_r149.png,PRINTED,Name & Signature of Doctor Name & Signature of Patient/Patient Party Interpreter Name & Signature,0.9527508417765299,READY
+IND_0004,IND_0004_r000,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r000.png,HANDWRITTEN,h.0624-2204668/2204669/2204570,0.9422473907470703,READY
+IND_0004,IND_0004_r001,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r001.png,HANDWRITTEN,"University Road,Deralakatte,Mangal 575018",0.949305534362793,READY
+IND_0004,IND_0004_r002,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r002.png,HANDWRITTEN,byNAC wKAC,0.5286308526992798,READY
+IND_0004,IND_0004_r003,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r003.png,PRINTED,,0.0,READY
+IND_0004,IND_0004_r005,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r005.png,HANDWRITTEN,,0.0,READY
+IND_0004,IND_0004_r006,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r006.png,PRINTED,Medical,0.9921160936355591,READY
+IND_0004,IND_0004_r007,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r007.png,PRINTED,MEDICAL COLLEGE HOSP,0.9435132741928101,READY
+IND_0004,IND_0004_r008,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r008.png,PRINTED,,0.0,READY
+IND_0004,IND_0004_r009,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r009.png,PRINTED,5593675/M237,0.9848781228065491,READY
+IND_0004,IND_0004_r010,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r010.png,PRINTED,/M237 KHADAF,0.8683834075927734,READY
+IND_0004,IND_0004_r011,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r011.png,PRINTED,,0.0,READY
+IND_0004,IND_0004_r012,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r012.png,PRINTED,INVESTGATO,0.8628695607185364,READY
+IND_0004,IND_0004_r013,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r013.png,HANDWRITTEN,E/TIME 3-08-20262:56PM CLINICAL NOTES AND ADVICE CslB-Cardiolngy INVESTIGATION seand,0.8802606960137686,READY
+IND_0004,IND_0004_r014,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r014.png,HANDWRITTEN,CBCRT,0.88664710521698,READY
+IND_0004,IND_0004_r015,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r015.png,HANDWRITTEN,Aovice:,0.9475823640823364,READY
+IND_0004,IND_0004_r017,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r017.png,HANDWRITTEN,Tob.Ecospirin+5,0.9254065155982971,READY
+IND_0004,IND_0004_r018,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r018.png,HANDWRITTEN,Seaology.,0.726915180683136,READY
+IND_0004,IND_0004_r021,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r021.png,HANDWRITTEN,Tob,0.8579921126365662,READY
+IND_0004,IND_0004_r022,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r022.png,HANDWRITTEN,licallog0,0.7869042754173279,READY
+IND_0004,IND_0004_r023,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r023.png,HANDWRITTEN,,0.0,READY
+IND_0004,IND_0004_r025,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r025.png,HANDWRITTEN,See,0.5502459406852722,READY
+IND_0004,IND_0004_r029,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r029.png,HANDWRITTEN,TabStrovasyo,0.7776034474372864,READY
+IND_0004,IND_0004_r031,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r031.png,HANDWRITTEN,,0.0,READY
+IND_0004,IND_0004_r032,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r032.png,HANDWRITTEN,seog,0.5407947301864624,READY
+IND_0004,IND_0004_r033,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r033.png,HANDWRITTEN,Inj.Fondaylo.5s,0.7586363554000854,READY
+IND_0004,IND_0004_r036,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r036.png,HANDWRITTEN,hNitrocontind6,0.737325131893158,READY
+IND_0004,IND_0004_r039,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r039.png,HANDWRITTEN,PlancAy,0.8134570717811584,READY
+IND_0004,IND_0004_r042,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r042.png,PRINTED,llcable):At admission relating to Care Plan/Care Plan Changes/Betore & After S Me,0.8442048728466034,READY
+IND_0004,IND_0004_r044,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r044.png,HANDWRITTEN,,0.0,READY
+IND_0004,IND_0004_r045,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r045.png,HANDWRITTEN,,0.0,READY
+IND_0004,IND_0004_r046,phase45_region_first/evaluation/phase45e\IND_0004\crops\IND_0004_r046.png,HANDWRITTEN,Signature of Doctor Name & Signature of Patient/Patient Party Interpreter Name & Sign,0.9184708197911581,READY
+IND_0005,IND_0005_r000,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r000.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r002,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r002.png,PRINTED,YENEPOYA Medical,0.9918515086174011,READY
+IND_0005,IND_0005_r004,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r004.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r006,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r006.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r008,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r008.png,PRINTED,5582932,0.9921612739562988,READY
+IND_0005,IND_0005_r010,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r010.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r011,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r011.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r012,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r012.png,PRINTED,ICU-DOCTOR'S RECORD & PROGRESS NOTES,0.9317677617073059,READY
+IND_0005,IND_0005_r013,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r013.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r015,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r015.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r017,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r017.png,HANDWRITTEN,oyt,0.5907730460166931,READY
+IND_0005,IND_0005_r018,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r018.png,PRINTED,DATE/TIME CLINICAL NOTES AND ADVICE INV 2ri26 poyt ey od,0.8487275004386902,READY
+IND_0005,IND_0005_r019,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r019.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r020,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r020.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r022,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r022.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r027,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r027.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r030,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r030.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r031,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r031.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r032,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r032.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r038,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r038.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r039,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r039.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r042,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r042.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r043,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r043.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r045,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r045.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r049,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r049.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r055,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r055.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r057,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r057.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r060,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r060.png,HANDWRITTEN,Mero,0.6218939423561096,READY
+IND_0005,IND_0005_r061,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r061.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r062,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r062.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r064,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r064.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r065,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r065.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r073,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r073.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r074,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r074.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r081,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r081.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r082,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r082.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r083,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r083.png,HANDWRITTEN,Dxa,0.7732453346252441,READY
+IND_0005,IND_0005_r084,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r084.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r085,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r085.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r087,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r087.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r090,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r090.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r096,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r096.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r097,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r097.png,HANDWRITTEN,NeS,0.5794135928153992,READY
+IND_0005,IND_0005_r098,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r098.png,HANDWRITTEN,Budent,0.8642711639404297,READY
+IND_0005,IND_0005_r099,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r099.png,HANDWRITTEN,Nohowli,0.7706475257873535,READY
+IND_0005,IND_0005_r100,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r100.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r107,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r107.png,PRINTED,,0.0,READY
+IND_0005,IND_0005_r108,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r108.png,HANDWRITTEN,DN,0.6652360558509827,READY
+IND_0005,IND_0005_r110,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r110.png,HANDWRITTEN,VC,0.5557759404182434,READY
+IND_0005,IND_0005_r113,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r113.png,PRINTED,Medication/Immunzation./Pain.Manaaem,0.8989771604537964,READY
+IND_0005,IND_0005_r114,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r114.png,PRINTED,rd (lf Applicable):At admission relating to Care Plan /Care Plan Changes/Be,0.9376792311668396,READY
+IND_0005,IND_0005_r115,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r115.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r118,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r118.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r119,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r119.png,HANDWRITTEN,,0.0,READY
+IND_0005,IND_0005_r121,phase45_region_first/evaluation/phase45e\IND_0005\crops\IND_0005_r121.png,PRINTED,,0.0,READY

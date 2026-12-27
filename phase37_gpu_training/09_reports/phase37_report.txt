@@ -1,0 +1,19 @@
+Dataset source: Phase 36
+Original TRAIN count: 1892
+Augmented TRAIN count: 1892
+Final TRAIN count: 3784
+TEST count: 551
+Physical integrity: VERIFIED
+GPU environment: BLOCKED
+TrOCR readiness/training/evaluation: BLOCKED (NO CUDA/RESOURCES)
+GLM-OCR readiness/training/evaluation: NOT_SUPPORTED_IN_CURRENT_ENVIRONMENT
+PP-OCRv5 readiness/training/evaluation: BLOCKED_MISSING_REQUIRED_LABELS
+Donut readiness/training/evaluation: BLOCKED_MISSING_STRUCTURED_TARGETS
+CRNN+CTC readiness/training/evaluation: PRETRAINED_INFERENCE_ONLY (or BLOCKED due to CUDA)
+Test metrics: N/A
+Unseen validation status: NOT_AVAILABLE
+Comparison summary: Models blocked or pretrained
+Limitations: Limited environment
+Any blocked models: All
+Any failed training runs: 0
+Exact configurations used: None

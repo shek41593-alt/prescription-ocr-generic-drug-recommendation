@@ -1,0 +1,53 @@
+line_id,field,original,recovered,method,is_modified
+1,frequency,1-0-1,1-0-1,EXPLICIT,False
+2,frequency,OD,OD,EXPLICIT,False
+3,frequency,1-0-0,1-0-0,FREQUENCY_RESOLVER,True
+4,frequency,SOS,SOS,EXPLICIT,False
+5,frequency,SOS,SOS,EXPLICIT,False
+6,frequency,Not detected,Not detected,EXPLICIT,False
+7,frequency,1-0-1,1-0-1,EXPLICIT,False
+8,frequency,Not detected,Not detected,EXPLICIT,False
+9,frequency,Not detected,Not detected,EXPLICIT,False
+10,frequency,Not detected,Not detected,EXPLICIT,False
+11,frequency,Not detected,Not detected,EXPLICIT,False
+12,frequency,Not detected,Not detected,EXPLICIT,False
+13,frequency,1-0-1,1-0-1,EXPLICIT,False
+14,frequency,1-0-0,1-0-0,FREQUENCY_RESOLVER,True
+15,frequency,SOS,SOS,EXPLICIT,False
+16,frequency,Not detected,Not detected,EXPLICIT,False
+17,frequency,1-0-1,1-0-1,EXPLICIT,False
+18,frequency,BD,BD,EXPLICIT,False
+19,frequency,OD,OD,EXPLICIT,False
+20,frequency,BD,BD,EXPLICIT,False
+21,frequency,OD,OD,EXPLICIT,False
+22,frequency,OD,OD,EXPLICIT,False
+23,frequency,HS,HS,EXPLICIT,False
+24,frequency,OD,OD,EXPLICIT,False
+25,frequency,SOS,SOS,EXPLICIT,False
+26,frequency,TDS,TDS,EXPLICIT,False
+27,frequency,BD,BD,EXPLICIT,False
+28,frequency,OD,OD,EXPLICIT,False
+29,frequency,BD,BD,EXPLICIT,False
+30,frequency,BD,BD,EXPLICIT,False
+31,frequency,HS,HS,EXPLICIT,False
+32,frequency,TDS,TDS,EXPLICIT,False
+33,frequency,OD,OD,EXPLICIT,False
+34,frequency,OD,OD,EXPLICIT,False
+35,frequency,OD,OD,EXPLICIT,False
+36,frequency,OD,OD,EXPLICIT,False
+37,frequency,OD,OD,EXPLICIT,False
+38,frequency,SOS,SOS,EXPLICIT,False
+39,frequency,STAT,STAT,EXPLICIT,False
+40,frequency,Not detected,Not detected,EXPLICIT,False
+41,frequency,HS,HS,EXPLICIT,False
+42,frequency,BD,BD,EXPLICIT,False
+43,frequency,OD,OD,EXPLICIT,False
+44,frequency,BD,BD,EXPLICIT,False
+45,frequency,OD,OD,EXPLICIT,False
+46,frequency,SOS,SOS,EXPLICIT,False
+47,frequency,BD,BD,EXPLICIT,False
+48,frequency,OD,OD,EXPLICIT,False
+49,frequency,SOS,SOS,EXPLICIT,False
+50,frequency,OD,OD,EXPLICIT,False
+51,frequency,BD,BD,EXPLICIT,False
+52,frequency,Not detected,Not detected,EXPLICIT,False

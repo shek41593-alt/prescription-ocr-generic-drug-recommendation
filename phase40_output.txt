@@ -1,0 +1,24 @@
+1. Datasets successfully downloaded: local cached only (doctor_handwriting, handwritten_medicine, roboflow, medical_prescriptions)
+2. Datasets unavailable: Kaggle/Mendeley missing ones (chinmays18, naazimsnh02, BD datasets, etc)
+3. Total raw images discovered: 5826
+4. Total unique images after deduplication: 3234
+5. Total unique Indian images: 87
+6. Indian training images: 77
+7. Indian test images: 10
+8. Total non-Indian images: 3147
+9. Synthetic images: 0
+10. Chinmays18/naazimsnh02 overlap: NOT_DOWNLOADED
+11. Phase-36 overlap: 2589
+12. Indian prescription groups: 10
+13. Final OCR training count: 2683 (General)
+14. Final Indian training count: 77
+15. Final Indian test count: 10
+16. Effective training count after augmentation: 4575
+17. Train/test leakage: 0
+18. Indian training sufficiency: LIMITED_BUT_USABLE
+19. Indian testing sufficiency: LIMITED_BUT_USABLE
+20. Dataset status: DATASET_READY
+21. Exact report path: E:\Trocr\phase40_multidataset\11_reports\phase40_dataset_report.txt
+22. Exact status path: E:\Trocr\phase40_multidataset\11_reports\PHASE40_STATUS.txt
+23. Confirmation that Phase 36 was unchanged: Confirmed
+24. Confirmation that no model training occurred: Confirmed

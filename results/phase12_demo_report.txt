@@ -1,0 +1,441 @@
+============================================================
+PHASE 12 — END-TO-END PRESCRIPTION OCR VALIDATION REPORT
+============================================================
+Date: 2026-08-31 12:24:53
+Device: cpu
+------------------------------------------------------------
+
+IMAGE: prescription_01.jpg
+STATUS: SUCCESS
+Processing time: 153.19 sec
+Regions detected: 19
+Medications:
+  1. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Flora Xosco Building Berivatives and Its Derivatives-5
+  2. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab uriguard from Derivatives
+  3. Medicine: Neomycin
+     Confidence: 93% (LOCAL_MATCH)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Neo mycin
+  4. Medicine: Pantoprazole
+     Confidence: 46% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atwood Ucalid
+  5. Medicine: Montelukast
+     Confidence: 43% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab teriguard
+  6. Medicine: Levocetirizine
+     Confidence: 33% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Griseoceo nard di-5
+  7. Medicine: Rabeprazole
+     Confidence: 35% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab uriguard
+  8. Medicine: Cetirizine
+     Confidence: 50% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab uriguardine
+  9. Medicine: Cyclopenthiazide
+     Confidence: 28% (HUMAN_REVIEW_REQUIRED)
+     Strength: 200mg
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Carbuting Time and It’s 200mg 200mg 200rpm 7.0rpm
+  10. Medicine: Pantoprazole
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atconate
+------------------------------------------------------------
+
+IMAGE: prescription_02.jpg
+STATUS: SUCCESS
+Processing time: 94.16 sec
+Regions detected: 14
+Medications:
+  1. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Swasthi Health Consultants
+  2. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: At Road Kasaragod Methyloxide
+  3. Medicine: Ibuprofen
+     Confidence: 31% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab urigu
+  4. Medicine: Montelukast
+     Confidence: 38% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Mr. Seltium 70
+  5. Medicine: Diclofenac
+     Confidence: 40% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab distal
+  6. Medicine: Ciprofloxacin
+     Confidence: 43% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab provas dihyd
+  7. Medicine: Rabeprazole
+     Confidence: 60% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Mkambrazo
+  8. Medicine: Rabeprazole
+     Confidence: 34% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: labort 20
+  9. Medicine: Paracetamol
+     Confidence: 48% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Narcodol-5
+  10. Medicine: Rabeprazole
+     Confidence: 35% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab uriguard
+------------------------------------------------------------
+
+IMAGE: prescription_03.jpg
+STATUS: SUCCESS
+Processing time: 142.09 sec
+Regions detected: 15
+Medications:
+  1. Medicine: Pantoprazole
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atconate
+  2. Medicine: Neomycin
+     Confidence: 63% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: iso mycin-5
+  3. Medicine: Pantoprazole
+     Confidence: 50% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atconatef
+  4. Medicine: Metformin
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atcomid
+  5. Medicine: Rabeprazole
+     Confidence: 35% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab uriguard
+  6. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanadihav Pediatric
+  7. Medicine: Amlodipine
+     Confidence: 57% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: fampiget
+  8. Medicine: Metformin
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atcomid
+  9. Medicine: Diclofenac
+     Confidence: 47% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: minicope
+  10. Medicine: Neomycin
+     Confidence: 33% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab redid
+------------------------------------------------------------
+
+IMAGE: prescription_04.jpg
+STATUS: SUCCESS
+Processing time: 95.61 sec
+Regions detected: 13
+Medications:
+  1. Medicine: Amlodipine
+     Confidence: 47% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab nims dioxide
+  2. Medicine: Omeprazole
+     Confidence: 37% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: sozczczod
+  3. Medicine: Amlodipine
+     Confidence: 61% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanone
+  4. Medicine: Ibuprofen
+     Confidence: 31% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab urigu
+  5. Medicine: Amlodipine
+     Confidence: 61% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanone
+  6. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dmithin Madhav Pediatric
+  7. Medicine: 
+     Confidence: 0% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Icycliclasto and it’s Derivatives
+  8. Medicine: Omeprazole
+     Confidence: 42% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: nimsurgical
+  9. Medicine: Ondem
+     Confidence: 41% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: nizetz
+------------------------------------------------------------
+
+IMAGE: prescription_05.jpg
+STATUS: SUCCESS
+Processing time: 109.04 sec
+Regions detected: 17
+Medications:
+  1. Medicine: Amlodipine
+     Confidence: 61% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanone
+  2. Medicine: Amlodipine
+     Confidence: 61% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanone
+  3. Medicine: Neomycin
+     Confidence: 83% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Neo mycin-5
+  4. Medicine: Neomycin
+     Confidence: 83% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Neo mycin-5
+  5. Medicine: Amlodipine
+     Confidence: 61% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Dipipanone
+  6. Medicine: Paracetamol
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Carbutamide
+  7. Medicine: Metformin
+     Confidence: 51% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: tab atcomid
+  8. Medicine: Azithromycin
+     Confidence: 47% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Vanityl xline-5
+  9. Medicine: Montelukast
+     Confidence: 40% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: BD
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Zohnt BD X acet-5
+  10. Medicine: Doxycycline
+     Confidence: 52% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Oxityl prodine-5
+  11. Medicine: Omeprazole
+     Confidence: 46% (HUMAN_REVIEW_REQUIRED)
+     Strength: Not detected
+     Dosage: Not detected
+     Frequency: Not detected
+     Duration: Not detected
+     Quantity: Not detected
+     Original OCR: Orljnice(2
+------------------------------------------------------------

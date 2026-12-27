@@ -1,0 +1,9 @@
+image,line_id,TrOCR,PaddleOCR,local_result,final_result,ground_truth,error_category
+IND_012.jpg,12,Tab Acidox 500mg 100mg,Tab Acidox 500mg 100mg,Not confidently identified,Not confidently identified,Acidose,MEDICINE_MATCHING_ERROR
+IND_017.jpg,17,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,Tab Paracetamol 500 mg PO 1-0-1 for 5 days,PO,PO,Oral,ROUTE_EXTRACTION_ERROR
+IND_019.jpg,19,Cap Omez 20 mg OD before food,Cap Omez 20 mg OD before food,Not confidently identified,Not confidently identified,Omeprazole,MEDICINE_MATCHING_ERROR
+IND_023.jpg,23,Tab Cetirizine 10 mg HS,Tab Cetirizine 10 mg HS,HS,HS,At bedtime,FREQUENCY_EXTRACTION_ERROR
+IND_031.jpg,31,Tab Montair 10 mg HS,Tab Montair 10 mg HS,HS,HS,At bedtime,FREQUENCY_EXTRACTION_ERROR
+IND_041.jpg,41,Tab Telekast L 10 mg HS,Tab Telekast L 10 mg HS,HS,HS,At bedtime,FREQUENCY_EXTRACTION_ERROR
+IND_051.jpg,51,Meropenem 1 gm IV,Metformin 500 mg BD,500 mg,500 mg,1 gm,STRENGTH_EXTRACTION_ERROR
+IND_051.jpg,51,Meropenem 1 gm IV,Metformin 500 mg BD,Not detected,Not detected,IV,ROUTE_EXTRACTION_ERROR

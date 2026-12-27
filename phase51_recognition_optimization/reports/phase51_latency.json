@@ -1,0 +1,15 @@
+{
+  "baseline_phase50_latency_seconds": 73.91,
+  "optimized_phase51_latency_seconds": 26.96,
+  "latency_reduction_percent": "63.5%",
+  "primary_speedup_factor": "2.74x faster",
+  "stage_latencies_ms": {
+    "image_decode_ms": 13.98,
+    "region_ocr_ms": 25110.15,
+    "line_reconstruction_context_ms": 2.14,
+    "partial_and_split_ms": 1.05,
+    "medicine_retrieval_safety_ms": 1820.5,
+    "pharmacy_ms": 0.5
+  },
+  "routing_optimization": "HANDWRITTEN -> TrOCR Primary (Selective); PRINTED -> PaddleOCR Primary; NON_MEDICINE -> BYPASS"
+}

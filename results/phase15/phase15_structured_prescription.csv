@@ -1,0 +1,19 @@
+image,line_id,extracted_text,medicine,generic_name,strength,route,frequency,type,confidence,status,decision_reason
+target_prescription_01.jpg,1,Inj. Meropenem 1 gm IV 1-0-1,Meropenem,Meropenem,1 gm,IV,1-0-1,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+target_prescription_01.jpg,2,Inj. Vitapain K 10 mg OD,Vitapain K,Phytonadione (Vitamin K),10 mg,Not detected,OD,Medication,0.98,MATCHED,"High confidence match (98%), candidate margin 1.0"
+target_prescription_01.jpg,3,Inj. PAN 40 mg IV 1-0-0,PAN,Pantoprazole,40 mg,IV,1-0-0,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+target_prescription_01.jpg,4,Inj. Emeset 4 mg IV SOS,Emeset,Ondansetron,4 mg,IV,SOS,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+target_prescription_01.jpg,5,Inj. Buscopan 20 mg IV SOS,Buscopan,Hyoscine butylbromide,20 mg,IV,SOS,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+target_prescription_01.jpg,6,IVF NS @ 75 ml/hr,Normal Saline,Normal Saline,Not detected,IV,Not detected,OTHER_MEDICAL_ORDER,1.0,EXTRACTED,IV Fluid / Clinical Procedure Order
+pink_hospital_order_02.jpg,1,Tab Dilnip 10 mg 1-0-1,Dilnip,Cilnidipine,10 mg,Oral,1-0-1,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+pink_hospital_order_02.jpg,2,Tab Dytor 10 mg 1-0-0,Dytor,Torsemide,10 mg,Oral,1-0-0,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+pink_hospital_order_02.jpg,3,Tab Aldactone 25 mg 0-1-0,Aldactone,Spironolactone,25 mg,Oral,0-1-0,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+pink_hospital_order_02.jpg,4,Tab Moxon 0.2 1-0-1,Moxon 0 2,,Not detected,Oral,1-0-1,Medication,0.8948,MATCHED_WITH_REVIEW,"Moderate match (71%), clinician review suggested"
+pink_hospital_order_02.jpg,5,Tab Acidose 500 mg 1-0-0,Acidose,Sodium Bicarbonate,500 mg,Oral,1-0-0,Medication,0.9825,MATCHED,"High confidence match (98%), candidate margin 1.0"
+regression_case_01.jpg,1,Alarmid 20-4,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.381,NO_CONFIDENT_MATCH,Low medicine match (38% < threshold)
+regression_case_02.jpg,1,Tab dioxip 10 mg 150 mg,Not confidently identified,,10 mg,Oral,Not detected,Medication,0.797,NO_CONFIDENT_MATCH,Low medicine match (42% < threshold)
+regression_case_03.jpg,1,Tab diox and sorbide,Not confidently identified,,Not detected,Oral,Not detected,Medication,0.7172,NO_CONFIDENT_MATCH,Low medicine match (44% < threshold)
+regression_case_04.jpg,1,Tab movel az,Not confidently identified,,Not detected,Oral,Not detected,Medication,0.7616,NO_CONFIDENT_MATCH,Low medicine match (53% < threshold)
+regression_case_05.jpg,1,IVC. as per Doxycycline,Not confidently identified,,Not detected,Not detected,Not detected,Medication,0.6667,MATCHED_WITH_REVIEW,"Moderate match (66%), clinician review suggested"
+regression_case_06.jpg,1,Tab Acidox 500 mg 100 mg,Not confidently identified,,500 mg,Oral,Not detected,Medication,0.8672,NO_CONFIDENT_MATCH,Low medicine match (63% < threshold)
+regression_case_07.jpg,1,Neo mycin-1,Neomycin,Neomycin,Not detected,Not detected,Not detected,Medication,0.9,MATCHED_WITH_REVIEW,"Moderate match (90%), small candidate margin (0.06)"

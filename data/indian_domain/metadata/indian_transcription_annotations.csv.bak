@@ -1,0 +1,8392 @@
+sample_id,image_path,ocr_suggestion,human_corrected_transcription,final_transcription,transcription_status,medicine_text_present,dosage_text,frequency_text,pii_in_target,reviewer_verified,ocr_engine,ocr_confidence,review_timestamp
+IND_0003,data/indian_domain/clean/IND_0003.jpg,"YENEPOYA
+Medical
+College Hospita!
+Accreditod by NAAC withA+Grade
+University RoadDeralakatte, Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y 3M 16D/Female
+10-08-202612:43 AM
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+8+9+
+M9804
+IV1-11
+.INT
+HCTF
+50m
+Phyiatnuapy
+BAmmone
+-CPtomomow
+Pr.SAANKALAIMANI
+Rego.1167KTK
+Assistant Srotesdor, General Medicine
+yenegoya Medical College
+ounselling Record lf ApplicableAt admssion relating to Care Plan/Care Plan Changes/Before &After Surgery
+rocedure/Medication/immunization/Pain Management
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature
+Name & Signature of Doctor","Neb Ipravent & Budecort stat & q15mins x 2 times
+Neb Ipravent 1-1-1-1-1-1
+Inj. MgSO4 2gm in 100ml NS stat
+Inj. HCT 50mg IV 1-1-1
+Speech therapy
+Neurology opinion
+Physiotherapy
+CPK tomorrow","Neb Ipravent & Budecort stat & q15mins x 2 times
+Neb Ipravent 1-1-1-1-1-1
+Inj. MgSO4 2gm in 100ml NS stat
+Inj. HCT 50mg IV 1-1-1
+Speech therapy
+Neurology opinion
+Physiotherapy
+CPK tomorrow",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.89,2026-08-27T15:47:54.494162
+IND_0004,data/indian_domain/clean/IND_0004.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YENEPOYA
+YMCHA
+University RoadDeralakatteMangalore-575 018
+Acereded by NAAC whAGrade
+Ph.:0824-2204668/2204669/2204670
+DOCTOR'SRECORD & PROGRESS NOTES
+5593675/M237
+Mr.ABDULA KHADAR
+S4Y2M 22D/Male
+23-08-20262:56PM
+TTIEE
+CLINICALNOTES AND ADVICE
+slB.Cardiolngy
+INVESTIGATION
+poosop
+Advice:
+CBCRT
+Tob.Ecospirin+50-1-
+Tab.Ticaflog0
+Lipid matle
+uRe.
+Tab.storovasuo 0-o
+Inj.Fondaflog.5sc1-00
+pecoge
+T0b.Nitrocon+ina.61-0.
+PlancAg
+ng Record (lf Applicable At admission relating to Care Plan/Care Plan Changes/Betore &Atter S
+Medication/Irnmunization/Pain Management.
+ Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Sigr","C/S B. Cardiology
+
+Advice:
+Tab. Ecosprin 75 0-1-0
+Tab. Ticaglo 90 1-0-1
+Tab. Stomovas 40 0-0-1
+Inj. Fondaflo 2.5 S/C 1-0-0
+Tab. Nitrocontin 2.6 1-1-0
+
+Plan CAG","C/S B. Cardiology
+
+Advice:
+Tab. Ecosprin 75 0-1-0
+Tab. Ticaglo 90 1-0-1
+Tab. Stomovas 40 0-0-1
+Inj. Fondaflo 2.5 S/C 1-0-0
+Tab. Nitrocontin 2.6 1-1-0
+
+Plan CAG",VERIFIED,YES,,,NO,YES,PaddleOCR local,0.87,2026-08-27T15:48:21.972892
+IND_0005,data/indian_domain/clean/IND_0005.jpg,"YENEPOYA
+Medical
+College Hospita
+Ph.:0824-2204668/2204669/2204670
+5582932/
+Mrs.RENUKA
+59Y3M/Fem
+11-08-20261
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+INV
+2ri2
+por+ ep od
+NO h 
+pnpps up
+H nlt m lft se
+wf soaheye
+9i1u umi17
+Hjfon 4yi
+177
+M
+Ti
+Nobowti
+710
+NCS Budent
+ILL
+C
+<ecord (lf Applicable)At admission relating to Care Plan /Care Plan Changes/Be
+Medication/Immunization/Pain Management.
+ne Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter","Post op orders
+NPO till further orders
+IVF NS at 80 ml/hr
+Inj. ZONE 1g IV ...
+Inj. P... 40mg IV ...
+Inj. PCT 1g IV ...
+Inj. Lev... IV ...
+Inj. Mannitol 100ml IV ...","Post op orders
+NPO till further orders
+IVF NS at 80 ml/hr
+Inj. ZONE 1g IV ...
+Inj. P... 40mg IV ...
+Inj. PCT 1g IV ...
+Inj. Lev... IV ...
+Inj. Mannitol 100ml IV ...",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T15:48:59.112804
+IND_0006,data/indian_domain/clean/IND_0006.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+5572590
+DRUG ADMINISTRATION CHART
+Mr.MAHA
+71Y9M2
+19-08-20
+MEDICATION NAME
+GENERIC (BRANO)
+Time
+MDate
+mus2
+DOSE
+ROUTE
+FREQUENCY
+6m
+NPO
+CHANGEINACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE&NAME/
+MEDICATION NAME
+Date &
+GENERIC (BRAND)
+Date
+Date  Dat
+Time
+Da
+Time
+22K93K
+7.98+3
+DOSE
+ROUTE
+FREQUENCY
+NPO
+DOCTORS NAME,SIGNATURE & REGISTRATION NO
+SHANGE INACTUAL ADMINISTRATION (IF ANY)
+NURSE'S SIGNATURE &N
+Date &
+MEDICATION NAME
+Date
+Date
+GENERIC (BRAND)
+Time
+Time
+8A
+Nw
+)
+CERAZOUW
+14.
+DOSE
+ROUTE
+FREQUENCY
+Ly
+TO-l
+A
+8T-
+DOCTOR'S NAME.SIGNATY
+EXREGISTRATIONNO
+CHANGE INACTUAL ADMINISTRATION (IF ANY)",MOCKED PERSISTENCE TEST 4H-I,MOCKED PERSISTENCE TEST 4H-I,UNREADABLE,UNCLEAR,,,NO,NO,PaddleOCR local,0.88,2026-08-27T17:46:13.461522
+IND_0007,data/indian_domain/clean/IND_0007.jpg,"EEEEEEYY
+Medical
+Ph.0824-2204668/2204669/2204670
+5585051
+Mr.ANAND
+39Y 7M 8D
+09-08-2026
+ATE/TIME
+CLINICAL NOTES AND ADVICE
+82
+INV
+BSAHSO
+Ote Pu op odu
+IVFNs at8omR
+INJ
+CN
+IV00
+LN
+INJ LvPIL igv)
+IN MANNITOOOMIV
+Shel to +onnol
+ure of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name","C/S B Neurosurgery
+Dx: B/L SAH, ? SDH
+
+Pre op orders
+NPO till further orders
+IVF NS at 80 ml/hr
+Inj. XONE 1g IV ...
+Inj. PAN 40mg IV 0-0-0
+Inj. PCT 1g IV 1-1-1
+Inj. LEVIPIL 1g IV 1-1-1
+Inj. MANNITOL 100ml IV ...","C/S B Neurosurgery
+Dx: B/L SAH, ? SDH
+
+Pre op orders
+NPO till further orders
+IVF NS at 80 ml/hr
+Inj. XONE 1g IV ...
+Inj. PAN 40mg IV 0-0-0
+Inj. PCT 1g IV 1-1-1
+Inj. LEVIPIL 1g IV 1-1-1
+Inj. MANNITOL 100ml IV ...",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.82,2026-08-27T15:50:06.080079
+IND_0008,data/indian_domain/clean/IND_0008.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+TENEPOYA
+Medical
+University Road,Deralakatte, Mangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CH
+NURSE'S SIGNA
+Date &
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Time
+qu
+T-WRA-D
+DOSE
+ROUTE
+FREQUENCY
+HCoollapey
+2030)mpo+00
+POOJASB
+172178
+DOCTOR'S NAME STGNATURE &REGISTRATIONNO
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+NURSE'S SIGN
+Date &
+MEDICATION NAME
+GENERIC (BRAND
+Time
+Date
+Time
+L
+Homu
+6
+DOSE
+ROUTE
+109
+FREQUENCY
+Ong
+c4
+W
+9ow
+DOJAS
+1727/8
+CP
+Date &
+MEDICATION NAME
+NURSE'S SIGN
+Time
+GENERIC (SRAND)
+Date 
+Date
+Time
+DOSE
+ROUTE
+FREQUENCY","T. CYRA-D
+T. Amlo...","T. CYRA-D
+T. Amlo...",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.89,2026-08-27T15:50:36.572447
+IND_0009,data/indian_domain/clean/IND_0009.jpg,"Medica
+University Road.DeralakatteMangalore-575 01
+Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVEST
+ATE/TIME
+-
+C.BECOSULESP/OO-I-O
+TROOMET25Mg0-0W
+T-ORANP51--
+T-PAN40-0-0
+Iny Caluiim CiluconATE lor.
+Bw querlonin
+13
+Mel.ASTAIn411-
+HA
+K-BINp suet 1-0-1
+nselling Record (lf Applicahle
+cedure/Medicatio
+InterpreterN
+Mame & Signature of Patient/Patient Party","T. Ecosprin-AV (75/10) 0-0-1
+T. Amiodarone 100mg 1-0-1
+T. Folvite MB 5mg 1-0-0
+T. Shelcal-C 0-1-0
+Cap. Becosules 0-1-0
+T. Prolomet 25mg 1-0-0 (with)
+T. Koranidil 5mg 1-0-1
+T. Pan 40mg 1-0-0
+Inj. Calcium Gluconate 10%
+10ml over 10 min
+Neb. Asthalin 4mg 1-1-1
+25% Dextrose + 8 units","T. Ecosprin-AV (75/10) 0-0-1
+T. Amiodarone 100mg 1-0-1
+T. Folvite MB 5mg 1-0-0
+T. Shelcal-C 0-1-0
+Cap. Becosules 0-1-0
+T. Prolomet 25mg 1-0-0 (with)
+T. Koranidil 5mg 1-0-1
+T. Pan 40mg 1-0-0
+Inj. Calcium Gluconate 10%
+10ml over 10 min
+Neb. Asthalin 4mg 1-1-1
+25% Dextrose + 8 units",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.83,2026-08-27T15:56:40.213501
+IND_0010,data/indian_domain/clean/IND_0010.jpg,"YENEPOYA MEDICAL
+Piace Label Here
+ENENOYYA
+Medical
+Ph.0824-2204668/2204669/2204670
+INV
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTES AND ADVICE
+TIME
+Tab TAmPACE D O01
+10
+Tab
+NEFROSAVE
+(StILOZ)
+La 0 n
+-7ab
+-TabTRENTAL40Om1
+-8x opinio (s-1v unt)
+-Tah THAuE OOm1
+mRl braun+Wss report Blood ds
+CamgPoyncotSHlipidprohleSloopr
+Psmearuic acid.Ddemer hop 1ckmB
+-Decho
+Cdoppli bomono
+usu Aodtpeins
+No.107
+Assistant
+Yeneno
+Yenepqya","Tab. Piptaz 2.25gm IV 1-1-1
+Tab. Noc... 500mg 1-0-0
+Tab. Nefrosave 1-0-1
+Tab. Dast... 100mg 1-0-1
+Tab. T... 400mg 1-1
+Tab. Pramipex 0.25mg 1/2-0-1/2
+Sx opinion (CS-IV unit)
+Tab. Thiamine 100mg 1-1-1
+Review brain + WCC report, Blood DS
+Send - LFT, RBS, HbA1c, Serology, PT, aPTT, INR,
+Ca, Mg, PO4, HCO3, TSH, lipid profile,
+...
+2D Echo
+CXR/Chest tomorrow
+USG abdomen","Tab. Piptaz 2.25gm IV 1-1-1
+Tab. Noc... 500mg 1-0-0
+Tab. Nefrosave 1-0-1
+Tab. Dast... 100mg 1-0-1
+Tab. T... 400mg 1-1
+Tab. Pramipex 0.25mg 1/2-0-1/2
+Sx opinion (CS-IV unit)
+Tab. Thiamine 100mg 1-1-1
+Review brain + WCC report, Blood DS
+Send - LFT, RBS, HbA1c, Serology, PT, aPTT, INR,
+Ca, Mg, PO4, HCO3, TSH, lipid profile,
+...
+2D Echo
+CXR/Chest tomorrow
+USG abdomen",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.84,2026-08-27T15:56:59.566171
+IND_0011,data/indian_domain/clean/IND_0011.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+NEPOYA
+edical
+Accredited by NAAC with AGiade
+S A)  ts UGG A 195
+University Road, Deralakatte, Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5592920/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.SHEEBA
+SSY/Female
+21-08-202
+ME
+CLINICAL NOTES ANDADVICE
+INV
+ypBDi.Khamar
+PTAPT
+Stolag
+S0pM
+Adv-Ij.MEROPENEM1gm IV 1-0-1
+HU
+9vF Ns @15 mLhr
+Medicine
+ege
+Of.
+ency
+Regior","Adv -
+1) Inj. Meropenem 1gm IV 1-0-1
+2) Inj. Vitamin K 10mg OD
+3) Inj. PAN 40mg IV 1-0-0
+4) Inj. Emeset 4mg IV SOS
+5) Inj. Buscopan 20mg IV SOS
+6) IVF NS @ 15 ml/hr","Adv -
+1) Inj. Meropenem 1gm IV 1-0-1
+2) Inj. Vitamin K 10mg OD
+3) Inj. PAN 40mg IV 1-0-0
+4) Inj. Emeset 4mg IV SOS
+5) Inj. Buscopan 20mg IV SOS
+6) IVF NS @ 15 ml/hr",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.87,2026-08-27T15:57:21.277861
+IND_0012,data/indian_domain/clean/IND_0012.jpg,"edical
+YM
+ge Hosp
+Accredited by NAAC with AGrade
+University Road, Deralakatte, Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+4936063/M
+DOCTOR'S RECORD &PROGRESS NOTES
+Mr.DARSHAN R
+20Y10M 17D/M
+23-08-20269:10
+E/TIME
+CLINICAL NOTES AND ADVICE
+INVESTIGA
+Advice
+Donb sinl
+Imet RT
+plan MRE
+Lay.
+REVIPIL 500mg
+STOAS
+i-v
+M
+lehre dntnbation
+planr fe
+catRete Tnserh
+T1588
+tO sond CRcRFr.cleCFT,URe SyCOg
+12
+ECy2DEbtO FTSHT3TyDr,APITCINRCTpfSF
+Pundnu erannh+oo popilkedmy
+P
+esplanp-atn MRI
+Le
+Counselling Record (lf Applicable)At admission relating to Care Plan/Care Plan Changes/Before &Af
+Procedure/Medication/Immunization/Pain Management.
+Name & Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name &","Advice
+1) Monitor vitals
+2) Insert RFT
+3) Plan MRI
+4) Inj. XONE 2gm IV 1-0-1 (A-T-I-B)
+5) Inj. Vancomycin 1gm IV 1-0-1
+6) Inj. Revipil 500mg IV 1-0-1
+7) Inj. Thiamine 400mg IV 1-1-1
+8) Plan for elective intubation
+9) Catheter insertion
+10) Shift to elective
+11) GRBS 1-1-1
+12) To send CBC, RFT, C/E, CFT, URE, electrolytes,
+    F... Hb, T3, T4, PT, aPTT, INR, ...
+13) Puncture examination to rule out papilledema
+14) C4 plane AP - with MRI","Advice
+1) Monitor vitals
+2) Insert RFT
+3) Plan MRI
+4) Inj. XONE 2gm IV 1-0-1 (A-T-I-B)
+5) Inj. Vancomycin 1gm IV 1-0-1
+6) Inj. Revipil 500mg IV 1-0-1
+7) Inj. Thiamine 400mg IV 1-1-1
+8) Plan for elective intubation
+9) Catheter insertion
+10) Shift to elective
+11) GRBS 1-1-1
+12) To send CBC, RFT, C/E, CFT, URE, electrolytes,
+    F... Hb, T3, T4, PT, aPTT, INR, ...
+13) Puncture examination to rule out papilledema
+14) C4 plane AP - with MRI",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.84,2026-08-27T15:57:42.701337
+IND_0013,data/indian_domain/clean/IND_0013.jpg,"YENEPOYAMEDICALCOLLEGE HOSPITAL
+YMO
+YENEPOYA
+Medical
+College Hospita
+University RoadDeralakatte Mangalore-575 018
+Ph0824-2204668/2204669/2204670
+Place Labe Here
+CU-DOCTOR'S RECORD & PROGRESS NOTES
+PROTOOO
+CLINICAL NOTESANDADVICEE
+INVESTIGAT
+Q0N
+montut
+Bnf sos","Tab. Nefrosave 500mg
+Tab. ... 100mg
+Tab. Zenvac 400mg
+Tab. Thiamine 100mg
+Inj. Ceftriaxone 1gm S/C/IV? 
+...
+RBS SOS
+GRBS during ...","Tab. Nefrosave 500mg
+Tab. ... 100mg
+Tab. Zenvac 400mg
+Tab. Thiamine 100mg
+Inj. Ceftriaxone 1gm S/C/IV? 
+...
+RBS SOS
+GRBS during ...",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T15:58:13.126894
+IND_0014,data/indian_domain/clean/IND_0014.jpg,"POYA
+dical
+ge Hospital
+Accredited by NAAC withA+Grad
+University RoadDeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+lace Labei Her
+DOCTOR'S RECORD & PROGRESS NOTES
+HOTOCO
+CLINICAL NOTES AND ADVICE
+Adwci-
+INVESTIGATIO
+troprd ypogton
+o Clar+iyy
+-qResmoutoruy
+-Mowtor uitay.
+Jy
+ABq stut.
+CorsidrBlood trushyion
+ignature of Doctor
+nterpr","Advice:
+Propped up position
+I/O charting
+GRBS monitoring
+Monitor vitals
+IVF NS/RL at 100 ml/hr
+Inj. XONE 2gm IV 1-0-1
+Inj. PAN 40mg (IV) 1-0-0
+Inj. PCT 1gm (IV) 1-1-1
+Inj. Fentanyl 500mcg +
+Inj. Midazolam 20mg at 5ml/hr
+ABG stat
+Consider blood transfusion","Advice:
+Propped up position
+I/O charting
+GRBS monitoring
+Monitor vitals
+IVF NS/RL at 100 ml/hr
+Inj. XONE 2gm IV 1-0-1
+Inj. PAN 40mg (IV) 1-0-0
+Inj. PCT 1gm (IV) 1-1-1
+Inj. Fentanyl 500mcg +
+Inj. Midazolam 20mg at 5ml/hr
+ABG stat
+Consider blood transfusion",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.83,2026-08-27T16:09:45.625728
+IND_0017,data/indian_domain/clean/IND_0017.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITA
+YENEPOYA
+Medical
+College Hospita
+University Road,DeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Pisce Labe
+STEPDOWN ICU
+DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+CLINICAL NOTESANDADVICE
+101
+syplac+ulose10 1-0-1
+Wi.
+hiy.
+RAROQOy
+.LASCA
+.SpIAANOLACJONE
+1-00
+plera Tapping.
+40FFP40 PRBC
+Inturprete
+&Signature of Doctor","T. Rifaxcut 550mg 1-0-1
+Syp. Lactulose 10ml 1-0-1
+Inj. Vit K 10ml 1-0-0
+Inj. Ceftriaxone 1gm IV 1-0-1
+Inj. Razo 20mg 1-0-0
+Inj. Lasix 20mg IV 1-0-0
+T. Spironolactone 50mg 1-0-0
+Surgery for UGI scopy
+Pleural tapping
+AFP & 10 PRBC","T. Rifaxcut 550mg 1-0-1
+Syp. Lactulose 10ml 1-0-1
+Inj. Vit K 10ml 1-0-0
+Inj. Ceftriaxone 1gm IV 1-0-1
+Inj. Razo 20mg 1-0-0
+Inj. Lasix 20mg IV 1-0-0
+T. Spironolactone 50mg 1-0-0
+Surgery for UGI scopy
+Pleural tapping
+AFP & 10 PRBC",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T16:10:00.794263
+IND_0020,data/indian_domain/clean/IND_0020.jpg,"M
+Care Unit Chart
+ufe,
+LR.CEP
+ale_M
+Date
+Day in ICu
+UHID NO.
+Day
+Blood G
+Diagnosis:
+Post Op.Diagnosis
+5
+7an
+Time
+k 3omG  aer t n-n 
+Dactor's Order
+ 0ro1m-
++540
+H101-
+540.
+-4m1008m
+Ly
+.TEPN 4 14
+mRPNEm m 3m-
+8LEPL 50omG108Amgm
+6.Am aomG Cm-3
+ AcR 400m 11m-3pm-pm
+B spRFmG0m
+THB-ZABRsMG109m-qpm
+TAB-TOLP SmG00 
+Frequency ot Recordings
+AM
+Noo
+1011
+12
+G
+None
+Eyes
+To pain
+2
+open
+To Speech
+3
+Spontaneously
+4
+None
+W
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+3
+response
+Confused
+4
+Oriented
+5
+None
+1
+Extension to pain
+2
+G. Total
+Best
+Flexion to pain
+3
+C
+molr
+response
+Withdrawal response
+4
+-
+Locallzes pain
+5
+Obey commands
+6
+Total Score
+Size
+RIGHT
+Reaction
+X
+Size
+LEFT
+Reaction
+AnalgesiaFenta
+Feeds:ORAL
+Kcal
+Proteins
+RT
+Sedation
+Thromboprophylaxis(DVT)Heparin  LMwHMechanical  Others
+Wound:clean/infected HOB+/-
+BedbathBedsoreY/N f ys then Degee
+Day
+Dialysis Line
+TTuha.size","T. [unclear] 30mg
+T. Bis... 20mg
+T. Thiamine 200mg
+T. [unclear] 40mg
+T. Tazop... 400mg IV
+Inj. Meropenem 2gm IV
+Tab. Levipil 500mg
+Tab. [unclear] 20mg
+Tab. Ultram... 200mg
+Tab. Levoflox 750mg
+Tab. Act... 400mg
+Tab. Ecosprin 75mg
+Tab. [unclear] 5mg
+Tab. Tolvaptan 15mg","T. [unclear] 30mg
+T. Bis... 20mg
+T. Thiamine 200mg
+T. [unclear] 40mg
+T. Tazop... 400mg IV
+Inj. Meropenem 2gm IV
+Tab. Levipil 500mg
+Tab. [unclear] 20mg
+Tab. Ultram... 200mg
+Tab. Levoflox 750mg
+Tab. Act... 400mg
+Tab. Ecosprin 75mg
+Tab. [unclear] 5mg
+Tab. Tolvaptan 15mg",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T16:10:14.721356
+IND_0021,data/indian_domain/clean/IND_0021.jpg,"University RoadDeralakatteMangalore-575 018
+Ph.0824-2204668/2204669/2204670
+DOCTOR'S RECORD &PROGRESS NOTES
+INVESTIGATION
+CLINICAL NOTESAND ADVICE
+ATETTIME
+sere
+j.ImAy foomyn 1oom Ns
+r.AMIODARoNE om 1-0
+T.SHELCAL-CTD-O
+0-1-nsog 
+D
+TPAN9Omg10-0
+NCb.MTHALIN4amp 11-1
+DEXTROSE+uniHA
+114
+FBINSACHCT
+T0-1
+Snj
+PIPTSUSHAN9-1-
+dure/Medication/mmunizaton/Pain Mageen
+CHe
+e & Signature of Doctor
+Name& Srgnalure of PatienVPatient Party
+InterpreterNe","Advice:
+1. Inj. Eposis 4000 S/C S/P HD 3/week
+2. Inj. IMAY 1000mg in 100ml NS every 15 days post HD
+3. T. Ecosprin AV (75/10) 0-0-1
+4. T. Amiodarone 100mg P/O 1-0-1
+5. T. Folvite MB 5mg P/O 0-0-1
+6. T. Shelcal-C 0-1-0
+7. Cap. Becosules P/O 0-1-0
+8. T. Prolomet 25mg 1-0-0
+9. T. Koranil 5mg 1-0-1
+10. T. PAN 40mg 1-0-0
+11. Inj. Calcium Gluconate 10 x 10ml over 10 min
+12. Neb. Asthalin 4 amp 1-1-1
+13. 25% Dextrose + 8 units of HA
+14. K-Bind sachet 1-0-1
+15. Inj. Pip... 2.25gm 1-1-1","Advice:
+1. Inj. Eposis 4000 S/C S/P HD 3/week
+2. Inj. IMAY 1000mg in 100ml NS every 15 days post HD
+3. T. Ecosprin AV (75/10) 0-0-1
+4. T. Amiodarone 100mg P/O 1-0-1
+5. T. Folvite MB 5mg P/O 0-0-1
+6. T. Shelcal-C 0-1-0
+7. Cap. Becosules P/O 0-1-0
+8. T. Prolomet 25mg 1-0-0
+9. T. Koranil 5mg 1-0-1
+10. T. PAN 40mg 1-0-0
+11. Inj. Calcium Gluconate 10 x 10ml over 10 min
+12. Neb. Asthalin 4 amp 1-1-1
+13. 25% Dextrose + 8 units of HA
+14. K-Bind sachet 1-0-1
+15. Inj. Pip... 2.25gm 1-1-1",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.75,2026-08-27T16:10:26.862398
+IND_0022,data/indian_domain/clean/IND_0022.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+Accredited by NAAC with A.Grade
+University Road,Deralakatte Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Hare
+RAZAK
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+DATE/TIME
+clsiBswugeuy
+PD
+218026
+AM
+8157
+caseor Uubilical Heruia
+KCLO HTN
+JUn CSip PTCA
+Shenting)
+in20u9202
+CSIR RORP+BILPLND
+ommah ronmm
+Ranedthool
+de: Pulreztobmm
+BPzno180n
+(
+Om9
+(ems.1)
+expoile copinnulk+
+tendeinen
+neinlilicl.
+-TAB PANUOgRO(I)
+tAB BusoGAsT PusCIto)
+-Syp CRemAFfiN (gm40-)
+DE.MADUUSUDHAN RAOK.
+124064
+Assistant Profe
+Medical College
+Yenepoya","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+Accredited by NAAC with A.Grade
+University Road,Deralakatte Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Hare
+RAZAK
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+DATE/TIME
+clsiBswugeuy
+PD
+218026
+AM
+8157
+caseor Uubilical Heruia
+KCLO HTN
+JUn CSip PTCA
+Shenting)
+in20u9202
+CSIR RORP+BILPLND
+ommah ronmm
+Ranedthool
+de: Pulreztobmm
+BPzno180n
+(
+Om9
+(ems.1)
+expoile copinnulk+
+tendeinen
+neinlilicl.
+-TAB PANUOgRO(I)
+tAB BusoGAsT PusCIto)
+-Syp CRemAFfiN (gm40-)
+DE.MADUUSUDHAN RAOK.
+124064
+Assistant Profe
+Medical College
+Yenepoya","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+Accredited by NAAC with A.Grade
+University Road,Deralakatte Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Hare
+RAZAK
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+DATE/TIME
+clsiBswugeuy
+PD
+218026
+AM
+8157
+caseor Uubilical Heruia
+KCLO HTN
+JUn CSip PTCA
+Shenting)
+in20u9202
+CSIR RORP+BILPLND
+ommah ronmm
+Ranedthool
+de: Pulreztobmm
+BPzno180n
+(
+Om9
+(ems.1)
+expoile copinnulk+
+tendeinen
+neinlilicl.
+-TAB PANUOgRO(I)
+tAB BusoGAsT PusCIto)
+-Syp CRemAFfiN (gm40-)
+DE.MADUUSUDHAN RAOK.
+124064
+Assistant Profe
+Medical College
+Yenepoya",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:48:42.784565
+IND_0023,data/indian_domain/clean/IND_0023.jpg,"VAO
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+ical
+YMCH/MR/011.1
+e Hospital
+Accrted by KAAC withAC
+University Road,Deralakatte,Mangalore -575 018
+Pn.:0824-2204668/2204669/2204670
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y3M 11D/Female
+10-08-202612:43AM
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+D3 4lnHeoren
+DOtO
+V
+loong
+IV1-0
+D3cTTorfl
+1-0-1
+8n
+Patoy.
+9SAT+S
+10Npa
+11.ny
+2.V
+IV1-0
+30smW
+oh/Pain Management
+Doc
+Name & Signature of Paten/Patient Party
+Interpreter Name &Signature","Inj. Meropenem 2gm IV
+Inj. Doxy 100mg IV 1-0-1
+T. Tamiflu 75mg 1-0-1
+T. Thyroxine 100mcg 1-0-0
+Inj. Pantop 40mg IV 1-0-0
+Inj. Methylpred 40mg IV 1-0-0
+Neb. Ipravent 1-1-1
+Neb. Budecort 1-0-1
+Neb. Mucomix 1-1-1
+Inj. Methy... 40mg IV 1-0-0
+IVF NS @ 30? ml/hr","Inj. Meropenem 2gm IV
+Inj. Doxy 100mg IV 1-0-1
+T. Tamiflu 75mg 1-0-1
+T. Thyroxine 100mcg 1-0-0
+Inj. Pantop 40mg IV 1-0-0
+Inj. Methylpred 40mg IV 1-0-0
+Neb. Ipravent 1-1-1
+Neb. Budecort 1-0-1
+Neb. Mucomix 1-1-1
+Inj. Methy... 40mg IV 1-0-0
+IVF NS @ 30? ml/hr",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:48:46.201342
+IND_0024,data/indian_domain/clean/IND_0024.jpg,"YENEPOYA
+Medical
+College Hospital
+University Road,Deralakatte, Mangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 16D/Female
+10-08-202612:43AM
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+Adi
+Hontovitl
+3CB
+1-1-1-1
+Doxd
+N--
+7hlapy
+D8n1+goco
+MOSS
+10-
+ro.T.Thyoron
+Voom
+1.T8Wlc1
+S0-
+iicaton/immunzation/F
+ure of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","Advice:
+1. Monitor vitals
+2. I/O charting
+3. GRBS 1-1-1-1
+4. Inj. Meropenem 2gm IV 1-0-1
+5. T. Doxy 100mg 1-0-1
+6. T. Tamiflu 75mg 1-0-1
+7. Inj. Pantop 40mg IV 1-0-0
+8. Inj. Hydrocort 50mg IV 1-0-1
+9. Inj. Lasix 20mg IV 1-0-1
+10. T. Thyroxine 100mcg 1-0-0
+11. T. Shelcal 500 0-1-0
+12. T. Ivabrad 2.5mg 1-0-1","Advice:
+1. Monitor vitals
+2. I/O charting
+3. GRBS 1-1-1-1
+4. Inj. Meropenem 2gm IV 1-0-1
+5. T. Doxy 100mg 1-0-1
+6. T. Tamiflu 75mg 1-0-1
+7. Inj. Pantop 40mg IV 1-0-0
+8. Inj. Hydrocort 50mg IV 1-0-1
+9. Inj. Lasix 20mg IV 1-0-1
+10. T. Thyroxine 100mcg 1-0-0
+11. T. Shelcal 500 0-1-0
+12. T. Ivabrad 2.5mg 1-0-1",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:48:48.321243
+IND_0026,data/indian_domain/clean/IND_0026.jpg,"YMCH/MR/011.1
+NEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+edical
+lege Hospita
+University RoadDeralakatteMangalore-575 016
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 11D/Female
+-DOCTOR'S RECORD & PROGRESS NOTES
+10-08-2026 12:43 AM
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+3.CnR1-111
+L.ln.neornn
+DB
+loong
+1-0-
+7.ln naton
+D4.n Mhgpne
+9Nbpank-1=
+Nb BLnt
+Meb pconix
+1-1-1
+N30esmlh
+g Record  ApplicableAl admission reiating to CarPlan/Care Plan Changes/Before & After Surgery or
+Ons
+10-1
+Name
+VenPatienPex
+yareSignature
+o~op1","GRBS 1-1-1-1
+Inj. Meropenem 2gm IV 1-0-1
+Inj. Doxy 100mg IV 1-0-1
+T. Tamiflu 75mg 1-0-1
+Inj. Pantop 40mg IV 1-0-0
+Inj. Methylpred 40mg 1-0-0
+Neb. Ipravent 1-1-1
+Neb. Budecort 1-0-1
+Neb. Mucomix 1-1-1
+T. Ivabrad 2.5mg 1-0-1
+IVF NS 30... ml/hr","GRBS 1-1-1-1
+Inj. Meropenem 2gm IV 1-0-1
+Inj. Doxy 100mg IV 1-0-1
+T. Tamiflu 75mg 1-0-1
+Inj. Pantop 40mg IV 1-0-0
+Inj. Methylpred 40mg 1-0-0
+Neb. Ipravent 1-1-1
+Neb. Budecort 1-0-1
+Neb. Mucomix 1-1-1
+T. Ivabrad 2.5mg 1-0-1
+IVF NS 30... ml/hr",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:48:48.814867
+IND_0027,data/indian_domain/clean/IND_0027.jpg,"Y
+Medica!
+ollege Hospita
+cmN 
+Ph.:0824-2204668/2204669/2204670
+Pince LabelHere
+U-DOCTOR'S RECORD & PROGRESS NOTES
+ROTOOO
+CLINICAL NOTESANDADVICE
+INVESTI
+NEB
+Epoavent
+177
+OSA
+NEB
+Bude cort
+11
+9
+conmie 31Ns t m/h
+y/E
+8on hrly
+Rapeqt 8r.Nq
+SKt
+Dr.NIkyn
+1m
+bncloolyo
+low
+Na
+a861
+4
+over
+IVF
+3/slinlooml
+SiNa
+99H
+ECS
+sfa+ECho
+MANI","Y
+Medica!
+ollege Hospita
+cmN 
+Ph.:0824-2204668/2204669/2204670
+Pince LabelHere
+U-DOCTOR'S RECORD & PROGRESS NOTES
+ROTOOO
+CLINICAL NOTESANDADVICE
+INVESTI
+NEB
+Epoavent
+177
+OSA
+NEB
+Bude cort
+11
+9
+conmie 31Ns t m/h
+y/E
+8on hrly
+Rapeqt 8r.Nq
+SKt
+Dr.NIkyn
+1m
+bncloolyo
+low
+Na
+a861
+4
+over
+IVF
+3/slinlooml
+SiNa
+99H
+ECS
+sfa+ECho
+MANI","Y
+Medica!
+ollege Hospita
+cmN 
+Ph.:0824-2204668/2204669/2204670
+Pince LabelHere
+U-DOCTOR'S RECORD & PROGRESS NOTES
+ROTOOO
+CLINICAL NOTESANDADVICE
+INVESTI
+NEB
+Epoavent
+177
+OSA
+NEB
+Bude cort
+11
+9
+conmie 31Ns t m/h
+y/E
+8on hrly
+Rapeqt 8r.Nq
+SKt
+Dr.NIkyn
+1m
+bncloolyo
+low
+Na
+a861
+4
+over
+IVF
+3/slinlooml
+SiNa
+99H
+ECS
+sfa+ECho
+MANI",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:48:51.361430
+IND_0028,data/indian_domain/clean/IND_0028.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011.2
+ENEPOYA
+Medical
+ollege Hospital
+Ka ty C eO
+University Road.DeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5123629/M23554
+STEPDOWN ICU
+Mr.SHARATH
+DOCTOR'S RECORD & PROGRESS NOTES
+58Y 1M/Male
+21-08-20269:28PM
+CLINICALNOTESANDADVICE
+INVESTIGATIONS
+Adeuia!
+ECOcppr CoD 7s1Suo0-1
+e
+PAN Loy IUI-OD
+soyif
+rolo
+Hom
+-1
+e
+Pw
+to Cdd TELMA
+6
+Po
+Royer.
+sendHN
+Os (ntp)
+Shftto
+fntunArs
+prom
+mego.hr
+NDUOLN
+1-0-1
+Wedicabon/immynizaton/Pain Management
+anature or Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Nane & Signature","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011.2
+ENEPOYA
+Medical
+ollege Hospital
+Ka ty C eO
+University Road.DeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5123629/M23554
+STEPDOWN ICU
+Mr.SHARATH
+DOCTOR'S RECORD & PROGRESS NOTES
+58Y 1M/Male
+21-08-20269:28PM
+CLINICALNOTESANDADVICE
+INVESTIGATIONS
+Adeuia!
+ECOcppr CoD 7s1Suo0-1
+e
+PAN Loy IUI-OD
+soyif
+rolo
+Hom
+-1
+e
+Pw
+to Cdd TELMA
+6
+Po
+Royer.
+sendHN
+Os (ntp)
+Shftto
+fntunArs
+prom
+mego.hr
+NDUOLN
+1-0-1
+Wedicabon/immynizaton/Pain Management
+anature or Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Nane & Signature","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011.2
+ENEPOYA
+Medical
+ollege Hospital
+Ka ty C eO
+University Road.DeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5123629/M23554
+STEPDOWN ICU
+Mr.SHARATH
+DOCTOR'S RECORD & PROGRESS NOTES
+58Y 1M/Male
+21-08-20269:28PM
+CLINICALNOTESANDADVICE
+INVESTIGATIONS
+Adeuia!
+ECOcppr CoD 7s1Suo0-1
+e
+PAN Loy IUI-OD
+soyif
+rolo
+Hom
+-1
+e
+Pw
+to Cdd TELMA
+6
+Po
+Royer.
+sendHN
+Os (ntp)
+Shftto
+fntunArs
+prom
+mego.hr
+NDUOLN
+1-0-1
+Wedicabon/immynizaton/Pain Management
+anature or Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Nane & Signature",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:48:54.842960
+IND_0029,data/indian_domain/clean/IND_0029.jpg,"Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5
+Mr
+72
+20-
+CLINICAL NOTESAND ADVICE
+DATE/TIME
+S1BDn Mahe1DHa
+2011/20
+6r
+coopernh
+pA gof+
+p-x
+Bp-80160my151h
+8-94.
+Nel
+NYO
+mpdpil
+P7
+Mi
+MevoNnan 1gnv1
+R
+L1 n nmng
+tnl
+DNS
+NS
+RL
+c(m
+SC
+ng Record (lf Applicable:At admission relating to Care Plan /Care Plan Changes/Before &
+eluo
+Med.cation/immunization/Pain Management.
+gnature of Doctor
+onsi
+Name & Signature of PatientPatient Party
+Interpreter Name","Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5
+Mr
+72
+20-
+CLINICAL NOTESAND ADVICE
+DATE/TIME
+S1BDn Mahe1DHa
+2011/20
+6r
+coopernh
+pA gof+
+p-x
+Bp-80160my151h
+8-94.
+Nel
+NYO
+mpdpil
+P7
+Mi
+MevoNnan 1gnv1
+R
+L1 n nmng
+tnl
+DNS
+NS
+RL
+c(m
+SC
+ng Record (lf Applicable:At admission relating to Care Plan /Care Plan Changes/Before &
+eluo
+Med.cation/immunization/Pain Management.
+gnature of Doctor
+onsi
+Name & Signature of PatientPatient Party
+Interpreter Name","Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5
+Mr
+72
+20-
+CLINICAL NOTESAND ADVICE
+DATE/TIME
+S1BDn Mahe1DHa
+2011/20
+6r
+coopernh
+pA gof+
+p-x
+Bp-80160my151h
+8-94.
+Nel
+NYO
+mpdpil
+P7
+Mi
+MevoNnan 1gnv1
+R
+L1 n nmng
+tnl
+DNS
+NS
+RL
+c(m
+SC
+ng Record (lf Applicable:At admission relating to Care Plan /Care Plan Changes/Before &
+eluo
+Med.cation/immunization/Pain Management.
+gnature of Doctor
+onsi
+Name & Signature of PatientPatient Party
+Interpreter Name",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T17:48:58.968270
+IND_0030,data/indian_domain/clean/IND_0030.jpg,"YENEPOYA MEDICAL COLLEGE HOSPIT
+YENEPOIA
+Medical
+Accrdd by NAC wth A Grade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5592920/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.SHEEBAK
+55Y/Female
+21-08-20263
+DATE/TIME
+CLINICAL NOTESANDADVICE
+TAB
+DILNIP
+lomg
+-
+6-
+0
+8
+TAO
+DYTOR
+remg
+-0-0
+TAB
+ALOACTONE
+Q5mg
+0--0
+TAB
+MLOXON
+01-0-
+TAB
+ACIDOSE
+5oomg
+1-0-0
+WE
+NseL
+lomhr
+HEPADRO
+POWDEY
+1-1-
+ALBUmIN.).4W
+S2AQE
+Soe","YENEPOYA MEDICAL COLLEGE HOSPIT
+YENEPOIA
+Medical
+Accrdd by NAC wth A Grade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5592920/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.SHEEBAK
+55Y/Female
+21-08-20263
+DATE/TIME
+CLINICAL NOTESANDADVICE
+TAB
+DILNIP
+lomg
+-
+6-
+0
+8
+TAO
+DYTOR
+remg
+-0-0
+TAB
+ALOACTONE
+Q5mg
+0--0
+TAB
+MLOXON
+01-0-
+TAB
+ACIDOSE
+5oomg
+1-0-0
+WE
+NseL
+lomhr
+HEPADRO
+POWDEY
+1-1-
+ALBUmIN.).4W
+S2AQE
+Soe","YENEPOYA MEDICAL COLLEGE HOSPIT
+YENEPOIA
+Medical
+Accrdd by NAC wth A Grade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5592920/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.SHEEBAK
+55Y/Female
+21-08-20263
+DATE/TIME
+CLINICAL NOTESANDADVICE
+TAB
+DILNIP
+lomg
+-
+6-
+0
+8
+TAO
+DYTOR
+remg
+-0-0
+TAB
+ALOACTONE
+Q5mg
+0--0
+TAB
+MLOXON
+01-0-
+TAB
+ACIDOSE
+5oomg
+1-0-0
+WE
+NseL
+lomhr
+HEPADRO
+POWDEY
+1-1-
+ALBUmIN.).4W
+S2AQE
+Soe",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.82,2026-08-27T17:49:02.992572
+IND_0031,data/indian_domain/clean/IND_0031.jpg,"AL University RoadDeralakatte Mangaluru-575018
+YMCH/FORM/O
+Recognised Under Sec.3(A of the UGC Act.1956.)
+hA+'Grade
+Jnit Chart
+l.
+UHID No.20Blood Group
+Time
+Doctor's Order
+gN Flutonogole 9oony J lo Cam
+7HK E(0spRiN A+570 0-01/8pm
+JAnh6pC 16mR10+a-3pm
+IN3
+7A1 ppnnRn90 0.95mg12-0-12fum-7pm
+et
+N
+n0 FORINEx7010Cm
+GURISS
+As Nopos1 6m 0tS=am-qpm
+IV
+DHisiN
+qHn NeFRosnve1-oa-7pm
+JAB5HERnLCT00fCm
+INJ IdyDROCORT
+50mg
+1sam-qpm-1pm
+Frequency ot Recordings
+AM
+Noor
+10
+11
+None
+12
+Eyes
+To pain
+2
+open
+To Speech
+Spontaneously
+None
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+response
+Confused
+Oriented
+None
+Best
+Extension to pain
+2
+motor
+Flexion to pain
+3
+esponse
+Withdrawal response
+4
+Localizes pain
+5
+Obey commands
+6
+Total Score
+HT
+Size
+Reaction
+Size
+Reaction
+ORAL
+Kcal
+Proteins
+Analgesia:Fenta
+RT
+Paracetemol
+prophylaxis(DVT)HeparinLMWHMechanicalOthers 
+SedationMidaz
+Oth","AL University RoadDeralakatte Mangaluru-575018
+YMCH/FORM/O
+Recognised Under Sec.3(A of the UGC Act.1956.)
+hA+'Grade
+Jnit Chart
+l.
+UHID No.20Blood Group
+Time
+Doctor's Order
+gN Flutonogole 9oony J lo Cam
+7HK E(0spRiN A+570 0-01/8pm
+JAnh6pC 16mR10+a-3pm
+IN3
+7A1 ppnnRn90 0.95mg12-0-12fum-7pm
+et
+N
+n0 FORINEx7010Cm
+GURISS
+As Nopos1 6m 0tS=am-qpm
+IV
+DHisiN
+qHn NeFRosnve1-oa-7pm
+JAB5HERnLCT00fCm
+INJ IdyDROCORT
+50mg
+1sam-qpm-1pm
+Frequency ot Recordings
+AM
+Noor
+10
+11
+None
+12
+Eyes
+To pain
+2
+open
+To Speech
+Spontaneously
+None
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+response
+Confused
+Oriented
+None
+Best
+Extension to pain
+2
+motor
+Flexion to pain
+3
+esponse
+Withdrawal response
+4
+Localizes pain
+5
+Obey commands
+6
+Total Score
+HT
+Size
+Reaction
+Size
+Reaction
+ORAL
+Kcal
+Proteins
+Analgesia:Fenta
+RT
+Paracetemol
+prophylaxis(DVT)HeparinLMWHMechanicalOthers 
+SedationMidaz
+Oth","AL University RoadDeralakatte Mangaluru-575018
+YMCH/FORM/O
+Recognised Under Sec.3(A of the UGC Act.1956.)
+hA+'Grade
+Jnit Chart
+l.
+UHID No.20Blood Group
+Time
+Doctor's Order
+gN Flutonogole 9oony J lo Cam
+7HK E(0spRiN A+570 0-01/8pm
+JAnh6pC 16mR10+a-3pm
+IN3
+7A1 ppnnRn90 0.95mg12-0-12fum-7pm
+et
+N
+n0 FORINEx7010Cm
+GURISS
+As Nopos1 6m 0tS=am-qpm
+IV
+DHisiN
+qHn NeFRosnve1-oa-7pm
+JAB5HERnLCT00fCm
+INJ IdyDROCORT
+50mg
+1sam-qpm-1pm
+Frequency ot Recordings
+AM
+Noor
+10
+11
+None
+12
+Eyes
+To pain
+2
+open
+To Speech
+Spontaneously
+None
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+response
+Confused
+Oriented
+None
+Best
+Extension to pain
+2
+motor
+Flexion to pain
+3
+esponse
+Withdrawal response
+4
+Localizes pain
+5
+Obey commands
+6
+Total Score
+HT
+Size
+Reaction
+Size
+Reaction
+ORAL
+Kcal
+Proteins
+Analgesia:Fenta
+RT
+Paracetemol
+prophylaxis(DVT)HeparinLMWHMechanicalOthers 
+SedationMidaz
+Oth",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.89,2026-08-27T17:49:07.589440
+IND_0034,data/indian_domain/clean/IND_0034.jpg,"Medical
+ollege Hospita
+Accredited by NAAC with AsGrade
+ S3A  UGC
+Ph.:0824-2204668/2204669/2204670
+TIME
+CLINICAL NOTES AND ADVICE
+126
+yB Nwwguy
+=51SOtSA4
+Aelv
+O
+ty thu ord
+IVF
+NS t 80m/
+N
+AN 40my 100
+INJ
+LN)
+INT
+100m|V
+INJ
+XONE g(V(-1(AT0
+Resrain thu patient phye col
+ure of Doctor
+Name & Signature of Patien/Patient Party
+Interprete","Medical
+ollege Hospita
+Accredited by NAAC with AsGrade
+ S3A  UGC
+Ph.:0824-2204668/2204669/2204670
+TIME
+CLINICAL NOTES AND ADVICE
+126
+yB Nwwguy
+=51SOtSA4
+Aelv
+O
+ty thu ord
+IVF
+NS t 80m/
+N
+AN 40my 100
+INJ
+LN)
+INT
+100m|V
+INJ
+XONE g(V(-1(AT0
+Resrain thu patient phye col
+ure of Doctor
+Name & Signature of Patien/Patient Party
+Interprete","Medical
+ollege Hospita
+Accredited by NAAC with AsGrade
+ S3A  UGC
+Ph.:0824-2204668/2204669/2204670
+TIME
+CLINICAL NOTES AND ADVICE
+126
+yB Nwwguy
+=51SOtSA4
+Aelv
+O
+ty thu ord
+IVF
+NS t 80m/
+N
+AN 40my 100
+INJ
+LN)
+INT
+100m|V
+INJ
+XONE g(V(-1(AT0
+Resrain thu patient phye col
+ure of Doctor
+Name & Signature of Patien/Patient Party
+Interprete",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:49:09.692233
+IND_0035,data/indian_domain/clean/IND_0035.jpg,"lical
+A+Grae
+e Hospital
+Ph.:0824-2204668/2204669/2204670
+558
+Mr.Al
+39Y7
+09-08
+CLINICAL NOTES ANDADVICE
+fosl oporeu
+rpsommt1t
+NPO
+1VFNS lO0R
+aNay 
+PT
+CN
+LN
+CEREBROL4SIN 1OmIVI
+ARAVON ZONII
+DNI
+Taantur lOPRBc postop","lical
+A+Grae
+e Hospital
+Ph.:0824-2204668/2204669/2204670
+558
+Mr.Al
+39Y7
+09-08
+CLINICAL NOTES ANDADVICE
+fosl oporeu
+rpsommt1t
+NPO
+1VFNS lO0R
+aNay 
+PT
+CN
+LN
+CEREBROL4SIN 1OmIVI
+ARAVON ZONII
+DNI
+Taantur lOPRBc postop","lical
+A+Grae
+e Hospital
+Ph.:0824-2204668/2204669/2204670
+558
+Mr.Al
+39Y7
+09-08
+CLINICAL NOTES ANDADVICE
+fosl oporeu
+rpsommt1t
+NPO
+1VFNS lO0R
+aNay 
+PT
+CN
+LN
+CEREBROL4SIN 1OmIVI
+ARAVON ZONII
+DNI
+Taantur lOPRBc postop",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:49:11.492662
+IND_0036,data/indian_domain/clean/IND_0036.jpg,"DOCTOR'S RECORD & PROGRESSNOTES
+CLINICAL NOTESANDADVICE
+DATE/TIME
+s/ns
+heiono
+<pope wbili
+e
+1Op-2
+10/40731991.
+poptley
+7pA108 xory0
+Z7.peI1g11-/
+TCHynewAFon7DS1-1-1
+7.Mf50+
+nonte.oitl","DOCTOR'S RECORD & PROGRESSNOTES
+CLINICAL NOTESANDADVICE
+DATE/TIME
+s/ns
+heiono
+<pope wbili
+e
+1Op-2
+10/40731991.
+poptley
+7pA108 xory0
+Z7.peI1g11-/
+TCHynewAFon7DS1-1-1
+7.Mf50+
+nonte.oitl","DOCTOR'S RECORD & PROGRESSNOTES
+CLINICAL NOTESANDADVICE
+DATE/TIME
+s/ns
+heiono
+<pope wbili
+e
+1Op-2
+10/40731991.
+poptley
+7pA108 xory0
+Z7.peI1g11-/
+TCHynewAFon7DS1-1-1
+7.Mf50+
+nonte.oitl",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.69,2026-08-27T17:49:15.530692
+IND_0037,data/indian_domain/clean/IND_0037.jpg,"(A CONSTITUENT COLLEGE O
+YENEPOYA
+Accredited by NAAC with'A+Grad
+YMCH/MR/011.1
+Medical
+University Road,DeralakatteMangalore-575 018
+College Hospital
+Ph.0824-2204668/2204669/2204670
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+DATE/TIME
+200m
+INy.LACOSAMIDE
+9)
+bwoo
+SueeCAL
+u9TAB
+1OM9
+CLOBA2eM
+12)A8.
+KMGReg
+Assistant ProfessorGeneral Me
+ions.Cross sig","(A CONSTITUENT COLLEGE O
+YENEPOYA
+Accredited by NAAC with'A+Grad
+YMCH/MR/011.1
+Medical
+University Road,DeralakatteMangalore-575 018
+College Hospital
+Ph.0824-2204668/2204669/2204670
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+DATE/TIME
+200m
+INy.LACOSAMIDE
+9)
+bwoo
+SueeCAL
+u9TAB
+1OM9
+CLOBA2eM
+12)A8.
+KMGReg
+Assistant ProfessorGeneral Me
+ions.Cross sig","(A CONSTITUENT COLLEGE O
+YENEPOYA
+Accredited by NAAC with'A+Grad
+YMCH/MR/011.1
+Medical
+University Road,DeralakatteMangalore-575 018
+College Hospital
+Ph.0824-2204668/2204669/2204670
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+DATE/TIME
+200m
+INy.LACOSAMIDE
+9)
+bwoo
+SueeCAL
+u9TAB
+1OM9
+CLOBA2eM
+12)A8.
+KMGReg
+Assistant ProfessorGeneral Me
+ions.Cross sig",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.86,2026-08-27T17:49:18.755165
+IND_0038,data/indian_domain/clean/IND_0038.jpg,"DOCTOR'SK
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+ts1n
+Mbd
+21197
+Ad
+100100
+pvaiqan
+Ta.
+00
+)
+10
+863
+Pro","DOCTOR'SK
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+ts1n
+Mbd
+21197
+Ad
+100100
+pvaiqan
+Ta.
+00
+)
+10
+863
+Pro","DOCTOR'SK
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+ts1n
+Mbd
+21197
+Ad
+100100
+pvaiqan
+Ta.
+00
+)
+10
+863
+Pro",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.75,2026-08-27T17:49:21.293706
+IND_0039,data/indian_domain/clean/IND_0039.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medics
+University Road,DeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+NURSE'SSIGNATURE &NAM
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Datea
+Date
+TE
+TDOXOLIN
+DOSE
+ROUTE
+FREQUENCY
+0-
+4oon
+AMB
+CHANGE INACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE8
+MEDICATION NAME
+Date &
+Date
+Date Dat
+GENERIC (BRAND)
+Time
+Time
+T.DyNAGLIpT-M
+Spm
+DOSE
+ROUTE
+FREQUENCY
+Spmyror
+500ngp0-01
+CHANGEINACTALADMSYRATION (IFANY
+NURSE'SSIGNATU
+Date &
+MEDICATION NAME
+DateDate
+Time
+GENERIC (BRAND)
+Time
+12
+T.DAPAGLYN-M
+X
+DOSE
+ROUTE
+FREQUENCY
+LOX
+too
+10
+moa
+Dr.POOJASB
+Every drug entry must include the name / employee iD No.and Signature of the
+Note.
+LDate and time of prescription along with name and sign of the prescriber needs to be include
+i.Do not use error prone abbreviations ikeHShs.ODIUUcc HCTMTXE/DMgSO
+v.Do not write dosage with a trailing zero (Eg1.0mg)","YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medics
+University Road,DeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+NURSE'SSIGNATURE &NAM
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Datea
+Date
+TE
+TDOXOLIN
+DOSE
+ROUTE
+FREQUENCY
+0-
+4oon
+AMB
+CHANGE INACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE8
+MEDICATION NAME
+Date &
+Date
+Date Dat
+GENERIC (BRAND)
+Time
+Time
+T.DyNAGLIpT-M
+Spm
+DOSE
+ROUTE
+FREQUENCY
+Spmyror
+500ngp0-01
+CHANGEINACTALADMSYRATION (IFANY
+NURSE'SSIGNATU
+Date &
+MEDICATION NAME
+DateDate
+Time
+GENERIC (BRAND)
+Time
+12
+T.DAPAGLYN-M
+X
+DOSE
+ROUTE
+FREQUENCY
+LOX
+too
+10
+moa
+Dr.POOJASB
+Every drug entry must include the name / employee iD No.and Signature of the
+Note.
+LDate and time of prescription along with name and sign of the prescriber needs to be include
+i.Do not use error prone abbreviations ikeHShs.ODIUUcc HCTMTXE/DMgSO
+v.Do not write dosage with a trailing zero (Eg1.0mg)","YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medics
+University Road,DeralakatteMangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+NURSE'SSIGNATURE &NAM
+MEDICATION NAME
+GENERIC (BRAND)
+Time
+Datea
+Date
+TE
+TDOXOLIN
+DOSE
+ROUTE
+FREQUENCY
+0-
+4oon
+AMB
+CHANGE INACTUALADMINISTRATION (IFANY)
+NURSE'SSIGNATURE8
+MEDICATION NAME
+Date &
+Date
+Date Dat
+GENERIC (BRAND)
+Time
+Time
+T.DyNAGLIpT-M
+Spm
+DOSE
+ROUTE
+FREQUENCY
+Spmyror
+500ngp0-01
+CHANGEINACTALADMSYRATION (IFANY
+NURSE'SSIGNATU
+Date &
+MEDICATION NAME
+DateDate
+Time
+GENERIC (BRAND)
+Time
+12
+T.DAPAGLYN-M
+X
+DOSE
+ROUTE
+FREQUENCY
+LOX
+too
+10
+moa
+Dr.POOJASB
+Every drug entry must include the name / employee iD No.and Signature of the
+Note.
+LDate and time of prescription along with name and sign of the prescriber needs to be include
+i.Do not use error prone abbreviations ikeHShs.ODIUUcc HCTMTXE/DMgSO
+v.Do not write dosage with a trailing zero (Eg1.0mg)",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T17:49:25.339318
+IND_0043,data/indian_domain/clean/IND_0043.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte.Mangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+NURSE'S SIGNATURE &NA
+GENERIC (BRAND)
+Time
+Date
+OCUJVEB.IPRAVENT
+cam
+DOSE
+ROUTE FREQUENCY
+ELOM
+CHANGENACTUALADMINISTRATION (IFANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date
+Date .Da
+Time
+GENERIC (BRAND)
+Time
+NEB.BUDELORT
+Dieall
+Ram
+DOSE
+ROUTE
+FREQUENCY
+JASB
+$Pmp
+DOCTORSNAMEGREGISTRATIONNO
+CHANGEUALADMINISTRATIONIFANY)
+NURSE'S SIGNATU
+Date &
+MEDICATION NAME
+GENERIC (BRAND)
+Date
+Date
+Time
+Time
+026
+Pr
+DOSE
+ROUTE
+FREQUENCY
+Loowy
+Dr.1
+Resident
+KMC-17271
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Every drug entry must include the name /employee D No.and Signature of the
+NoteL Date and time of prescription along with nsme and sign of the prescriber needs to be incude
+v.Do not write dosage with a trailing zero (Eg-1.0mg","YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte.Mangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+NURSE'S SIGNATURE &NA
+GENERIC (BRAND)
+Time
+Date
+OCUJVEB.IPRAVENT
+cam
+DOSE
+ROUTE FREQUENCY
+ELOM
+CHANGENACTUALADMINISTRATION (IFANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date
+Date .Da
+Time
+GENERIC (BRAND)
+Time
+NEB.BUDELORT
+Dieall
+Ram
+DOSE
+ROUTE
+FREQUENCY
+JASB
+$Pmp
+DOCTORSNAMEGREGISTRATIONNO
+CHANGEUALADMINISTRATIONIFANY)
+NURSE'S SIGNATU
+Date &
+MEDICATION NAME
+GENERIC (BRAND)
+Date
+Date
+Time
+Time
+026
+Pr
+DOSE
+ROUTE
+FREQUENCY
+Loowy
+Dr.1
+Resident
+KMC-17271
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Every drug entry must include the name /employee D No.and Signature of the
+NoteL Date and time of prescription along with nsme and sign of the prescriber needs to be incude
+v.Do not write dosage with a trailing zero (Eg-1.0mg","YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte.Mangalore -575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+NURSE'S SIGNATURE &NA
+GENERIC (BRAND)
+Time
+Date
+OCUJVEB.IPRAVENT
+cam
+DOSE
+ROUTE FREQUENCY
+ELOM
+CHANGENACTUALADMINISTRATION (IFANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date
+Date .Da
+Time
+GENERIC (BRAND)
+Time
+NEB.BUDELORT
+Dieall
+Ram
+DOSE
+ROUTE
+FREQUENCY
+JASB
+$Pmp
+DOCTORSNAMEGREGISTRATIONNO
+CHANGEUALADMINISTRATIONIFANY)
+NURSE'S SIGNATU
+Date &
+MEDICATION NAME
+GENERIC (BRAND)
+Date
+Date
+Time
+Time
+026
+Pr
+DOSE
+ROUTE
+FREQUENCY
+Loowy
+Dr.1
+Resident
+KMC-17271
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Every drug entry must include the name /employee D No.and Signature of the
+NoteL Date and time of prescription along with nsme and sign of the prescriber needs to be incude
+v.Do not write dosage with a trailing zero (Eg-1.0mg",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.91,2026-08-27T17:49:28.542406
+IND_0045,data/indian_domain/clean/IND_0045.jpg,"YMCH/MR/01
+YENEPOYA
+Medical
+Callege Hospital
+.
+Ph.0824-2204668/220 4669/2204670
+Place Label Here
+ 
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICEE
+Iup.:
+CBAL c-kcicpsiea MDR
+slp cardiac
+amrest
+Radata
+nlnpnary
+Ennsolem
+4)Acul non-Mass
+5Mnc E retostena Glenson
+6LDr
+Aduy:
+19[n.
+MEROPLNAM
+(D3)
+2)NJ.
+RAL0
+1--
+3)
+INy.
+EMESEr
+(n
+Iny.
+ENOXAPARIN
+0-6n1
+57
+Heyeord
+C143
+ECOSPRIN
+AV
+Laa onlre","YMCH/MR/01
+YENEPOYA
+Medical
+Callege Hospital
+.
+Ph.0824-2204668/220 4669/2204670
+Place Label Here
+ 
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICEE
+Iup.:
+CBAL c-kcicpsiea MDR
+slp cardiac
+amrest
+Radata
+nlnpnary
+Ennsolem
+4)Acul non-Mass
+5Mnc E retostena Glenson
+6LDr
+Aduy:
+19[n.
+MEROPLNAM
+(D3)
+2)NJ.
+RAL0
+1--
+3)
+INy.
+EMESEr
+(n
+Iny.
+ENOXAPARIN
+0-6n1
+57
+Heyeord
+C143
+ECOSPRIN
+AV
+Laa onlre","YMCH/MR/01
+YENEPOYA
+Medical
+Callege Hospital
+.
+Ph.0824-2204668/220 4669/2204670
+Place Label Here
+ 
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICEE
+Iup.:
+CBAL c-kcicpsiea MDR
+slp cardiac
+amrest
+Radata
+nlnpnary
+Ennsolem
+4)Acul non-Mass
+5Mnc E retostena Glenson
+6LDr
+Aduy:
+19[n.
+MEROPLNAM
+(D3)
+2)NJ.
+RAL0
+1--
+3)
+INy.
+EMESEr
+(n
+Iny.
+ENOXAPARIN
+0-6n1
+57
+Heyeord
+C143
+ECOSPRIN
+AV
+Laa onlre",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T17:49:31.842293
+IND_0046,data/indian_domain/clean/IND_0046.jpg,"EPOYA
+Medical
+(ACONSTITUERT COLLEGECP YENEFOTA IDER
+Accredited by NAAC withAGrado
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+557
+Mr.N
+71Y
+19-
+CLINICAL NOTES ANDADVICE
+DATELTIME
+C1sk aafeg
+bilil aein
+1100898m
+AUL
+SjabctditSRs
+1~0
+7PAN4Ony
+T.gyntassoohoo
+bhishek S Padil
+NO
+176616
+Sur
+ofGe
+n
+Depa","EPOYA
+Medical
+(ACONSTITUERT COLLEGECP YENEFOTA IDER
+Accredited by NAAC withAGrado
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+557
+Mr.N
+71Y
+19-
+CLINICAL NOTES ANDADVICE
+DATELTIME
+C1sk aafeg
+bilil aein
+1100898m
+AUL
+SjabctditSRs
+1~0
+7PAN4Ony
+T.gyntassoohoo
+bhishek S Padil
+NO
+176616
+Sur
+ofGe
+n
+Depa","EPOYA
+Medical
+(ACONSTITUERT COLLEGECP YENEFOTA IDER
+Accredited by NAAC withAGrado
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+557
+Mr.N
+71Y
+19-
+CLINICAL NOTES ANDADVICE
+DATELTIME
+C1sk aafeg
+bilil aein
+1100898m
+AUL
+SjabctditSRs
+1~0
+7PAN4Ony
+T.gyntassoohoo
+bhishek S Padil
+NO
+176616
+Sur
+ofGe
+n
+Depa",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.84,2026-08-27T17:49:34.683545
+IND_0047,data/indian_domain/clean/IND_0047.jpg,"YMCH
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+ice Laber Horg
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATION
+DATEFTME
+CLINICAL NOTES AND ADVICE
+KOOL nemncfat
+To
+TOsend CBCRFTE.KFTUREPFAptNR
+72
+HPSAICRBC CYP
+lwjviT-lowq1-vl-03da
+ceyrb Coqu
+ADAGIS AFBCS
+syp.kACost 1 
+rd f AppcableAtad
+nission relating to Care Plan/Care Plan Changes/ Before sA
+enuPatienlPart
+Interproter Name5","YMCH
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+ice Laber Horg
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATION
+DATEFTME
+CLINICAL NOTES AND ADVICE
+KOOL nemncfat
+To
+TOsend CBCRFTE.KFTUREPFAptNR
+72
+HPSAICRBC CYP
+lwjviT-lowq1-vl-03da
+ceyrb Coqu
+ADAGIS AFBCS
+syp.kACost 1 
+rd f AppcableAtad
+nission relating to Care Plan/Care Plan Changes/ Before sA
+enuPatienlPart
+Interproter Name5","YMCH
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+University Road Deralakatte Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+ice Laber Horg
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATION
+DATEFTME
+CLINICAL NOTES AND ADVICE
+KOOL nemncfat
+To
+TOsend CBCRFTE.KFTUREPFAptNR
+72
+HPSAICRBC CYP
+lwjviT-lowq1-vl-03da
+ceyrb Coqu
+ADAGIS AFBCS
+syp.kACost 1 
+rd f AppcableAtad
+nission relating to Care Plan/Care Plan Changes/ Before sA
+enuPatienlPart
+Interproter Name5",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:49:37.097936
+IND_0049,data/indian_domain/clean/IND_0049.jpg,"YMCH/FORM/O59
+Iniversity Road,Deralakatte, Mangaluru-575 018
+d Under Sec.3(A) of the UGC Act.1956.)
+hart
+UHID No.5588023
+Blood Group
+Diagnosis:-
+AFI
+Post Op.Diagnosis
+Time
+h20
+Doctor's Order
+JN3 1evIPIL 1gm 1V 10-16aw-6pm)
+jNJ RA20 N0mg1V 1-0-b7am
+SYe
+AcTU0sE15m1-1-17am-1pm-pm
+TAR
+wde0-1- b00s 1uns
+TN3
+PoIYmYxIN-B
+10b mq -0-Dxh2am-3pm
+L002
+eNcmA1-0-11am-7pm
+INI
+emseTymqiv i-0-0am
+1qpm 5ampw
+AB 1uYRONORM 150mg 1-0-0 RF +am
+samnaco16-eam-1m
+Josy
+hwong  ay
+am4nw
+/2N550mh
+TAB CORAzAM lO-Oam-PW
+Frequency of Recordings
+AM
+1011
+12
+None
+Eyes
+To pain
+open
+To Speech
+Spontaneously
+None
+Best
+incomprehensible sounds
+verbal
+Inappropriate words
+esponse
+Confused
+Oriented
+None
+-
+-
+Extension to pain
+Best
+Flexion to pain
+motor
+response
+Withdrawal response
+Localizes pain
+5
+Obey commands
+6.
+Total Score
+UIGHT
+Size
+Reaction
+ot
+LEFT
+Sae","YMCH/FORM/O59
+Iniversity Road,Deralakatte, Mangaluru-575 018
+d Under Sec.3(A) of the UGC Act.1956.)
+hart
+UHID No.5588023
+Blood Group
+Diagnosis:-
+AFI
+Post Op.Diagnosis
+Time
+h20
+Doctor's Order
+JN3 1evIPIL 1gm 1V 10-16aw-6pm)
+jNJ RA20 N0mg1V 1-0-b7am
+SYe
+AcTU0sE15m1-1-17am-1pm-pm
+TAR
+wde0-1- b00s 1uns
+TN3
+PoIYmYxIN-B
+10b mq -0-Dxh2am-3pm
+L002
+eNcmA1-0-11am-7pm
+INI
+emseTymqiv i-0-0am
+1qpm 5ampw
+AB 1uYRONORM 150mg 1-0-0 RF +am
+samnaco16-eam-1m
+Josy
+hwong  ay
+am4nw
+/2N550mh
+TAB CORAzAM lO-Oam-PW
+Frequency of Recordings
+AM
+1011
+12
+None
+Eyes
+To pain
+open
+To Speech
+Spontaneously
+None
+Best
+incomprehensible sounds
+verbal
+Inappropriate words
+esponse
+Confused
+Oriented
+None
+-
+-
+Extension to pain
+Best
+Flexion to pain
+motor
+response
+Withdrawal response
+Localizes pain
+5
+Obey commands
+6.
+Total Score
+UIGHT
+Size
+Reaction
+ot
+LEFT
+Sae","YMCH/FORM/O59
+Iniversity Road,Deralakatte, Mangaluru-575 018
+d Under Sec.3(A) of the UGC Act.1956.)
+hart
+UHID No.5588023
+Blood Group
+Diagnosis:-
+AFI
+Post Op.Diagnosis
+Time
+h20
+Doctor's Order
+JN3 1evIPIL 1gm 1V 10-16aw-6pm)
+jNJ RA20 N0mg1V 1-0-b7am
+SYe
+AcTU0sE15m1-1-17am-1pm-pm
+TAR
+wde0-1- b00s 1uns
+TN3
+PoIYmYxIN-B
+10b mq -0-Dxh2am-3pm
+L002
+eNcmA1-0-11am-7pm
+INI
+emseTymqiv i-0-0am
+1qpm 5ampw
+AB 1uYRONORM 150mg 1-0-0 RF +am
+samnaco16-eam-1m
+Josy
+hwong  ay
+am4nw
+/2N550mh
+TAB CORAzAM lO-Oam-PW
+Frequency of Recordings
+AM
+1011
+12
+None
+Eyes
+To pain
+open
+To Speech
+Spontaneously
+None
+Best
+incomprehensible sounds
+verbal
+Inappropriate words
+esponse
+Confused
+Oriented
+None
+-
+-
+Extension to pain
+Best
+Flexion to pain
+motor
+response
+Withdrawal response
+Localizes pain
+5
+Obey commands
+6.
+Total Score
+UIGHT
+Size
+Reaction
+ot
+LEFT
+Sae",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T17:49:41.811538
+IND_0050,data/indian_domain/clean/IND_0050.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+Ph.824-2204668/2204659/2204670
+DOCTOR'S RECORD &PROGRESS NOTES
+S583782/M21215
+S4Y7M185/Male
+MIEALYASCT
+7-06-20251006AM
+DATE/TIME
+CLINICAL NOTES ANO AOVICE
+cf/by on+hoz
+NVESTIGATIONS
+700Am.
+ADnot Cy cy ACF
+ole +aus+nbe
+Dressiy mtanr
+Afonle
+nosonnnge
+phradphn
+Ad
+lolnortne
+O Tb wnr
+seuri1-o1
+Dny Taamaddt.vsos
+ Tao metformntvioaglptmsp/koomytot
+505d n
+tabneobronforte oocAl+
+phlaolphiawar to be mnitnre
+ralating to Care
+Himshgonothse
+Name & Signature of PatenuPatient Party","YENEPOYA MEDICAL COLLEGE HOSPITAL
+Ph.824-2204668/2204659/2204670
+DOCTOR'S RECORD &PROGRESS NOTES
+S583782/M21215
+S4Y7M185/Male
+MIEALYASCT
+7-06-20251006AM
+DATE/TIME
+CLINICAL NOTES ANO AOVICE
+cf/by on+hoz
+NVESTIGATIONS
+700Am.
+ADnot Cy cy ACF
+ole +aus+nbe
+Dressiy mtanr
+Afonle
+nosonnnge
+phradphn
+Ad
+lolnortne
+O Tb wnr
+seuri1-o1
+Dny Taamaddt.vsos
+ Tao metformntvioaglptmsp/koomytot
+505d n
+tabneobronforte oocAl+
+phlaolphiawar to be mnitnre
+ralating to Care
+Himshgonothse
+Name & Signature of PatenuPatient Party","YENEPOYA MEDICAL COLLEGE HOSPITAL
+Ph.824-2204668/2204659/2204670
+DOCTOR'S RECORD &PROGRESS NOTES
+S583782/M21215
+S4Y7M185/Male
+MIEALYASCT
+7-06-20251006AM
+DATE/TIME
+CLINICAL NOTES ANO AOVICE
+cf/by on+hoz
+NVESTIGATIONS
+700Am.
+ADnot Cy cy ACF
+ole +aus+nbe
+Dressiy mtanr
+Afonle
+nosonnnge
+phradphn
+Ad
+lolnortne
+O Tb wnr
+seuri1-o1
+Dny Taamaddt.vsos
+ Tao metformntvioaglptmsp/koomytot
+505d n
+tabneobronforte oocAl+
+phlaolphiawar to be mnitnre
+ralating to Care
+Himshgonothse
+Name & Signature of PatenuPatient Party",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:49:48.386856
+IND_0051,data/indian_domain/clean/IND_0051.jpg,"Ph.0824-22046607
+Place Labe Here
+INVESTIGA
+DATE/TIME
+CLINICAL NOTESANDADVICE
+Right punl cffusiogBoctindate
+plun
+monifor vitals
+tlo
+CRBs11
+Ho-Charty.
+Aslu ct
+plureses,
+APBC
+ceulllak
+SSoy
+101
+.RIPACWT
+(D
+Jny.
+TO-0
+78505
+hij.
+CEFTRIAXONE
+LeI
+SEY
+42N
+PH-8
+Syp.lactulose
+10101.
+Sugar-198
+po+-39
+1-0-0
+6-14
+hy.RAZO20y
+-H7
+LASILATONE
+90/50
+Kia
+A0
+ligure-
+Amybn","Ph.0824-22046607
+Place Labe Here
+INVESTIGA
+DATE/TIME
+CLINICAL NOTESANDADVICE
+Right punl cffusiogBoctindate
+plun
+monifor vitals
+tlo
+CRBs11
+Ho-Charty.
+Aslu ct
+plureses,
+APBC
+ceulllak
+SSoy
+101
+.RIPACWT
+(D
+Jny.
+TO-0
+78505
+hij.
+CEFTRIAXONE
+LeI
+SEY
+42N
+PH-8
+Syp.lactulose
+10101.
+Sugar-198
+po+-39
+1-0-0
+6-14
+hy.RAZO20y
+-H7
+LASILATONE
+90/50
+Kia
+A0
+ligure-
+Amybn","Ph.0824-22046607
+Place Labe Here
+INVESTIGA
+DATE/TIME
+CLINICAL NOTESANDADVICE
+Right punl cffusiogBoctindate
+plun
+monifor vitals
+tlo
+CRBs11
+Ho-Charty.
+Aslu ct
+plureses,
+APBC
+ceulllak
+SSoy
+101
+.RIPACWT
+(D
+Jny.
+TO-0
+78505
+hij.
+CEFTRIAXONE
+LeI
+SEY
+42N
+PH-8
+Syp.lactulose
+10101.
+Sugar-198
+po+-39
+1-0-0
+6-14
+hy.RAZO20y
+-H7
+LASILATONE
+90/50
+Kia
+A0
+ligure-
+Amybn",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:49:51.642059
+IND_0052,data/indian_domain/clean/IND_0052.jpg,"YENEPOYA
+Medical
+Ph.:0824-2204668/2204669/2204670
+5570082/M
+Mr.KARIYALLA
+06-08-2026159
+CLINICALNOTESANDADVICE
+DATE/TIME
+Adue
+monihnvitle
+qn3s1-1-1
+w/7mrspileCeginhs
+6
+ymEnong1D
+6
+JylRLoMANN HOomgon
+HKmn3oonw1-10s
+60
+11(04
+fncurrouin'Hoom
+ARTIAH.
+H
+EVlL Soomy1-
+tx
+J.VOLUAgIANASK-O
+N.B.:All orders to be signed with date & time by consultant with na","YENEPOYA
+Medical
+Ph.:0824-2204668/2204669/2204670
+5570082/M
+Mr.KARIYALLA
+06-08-2026159
+CLINICALNOTESANDADVICE
+DATE/TIME
+Adue
+monihnvitle
+qn3s1-1-1
+w/7mrspileCeginhs
+6
+ymEnong1D
+6
+JylRLoMANN HOomgon
+HKmn3oonw1-10s
+60
+11(04
+fncurrouin'Hoom
+ARTIAH.
+H
+EVlL Soomy1-
+tx
+J.VOLUAgIANASK-O
+N.B.:All orders to be signed with date & time by consultant with na","YENEPOYA
+Medical
+Ph.:0824-2204668/2204669/2204670
+5570082/M
+Mr.KARIYALLA
+06-08-2026159
+CLINICALNOTESANDADVICE
+DATE/TIME
+Adue
+monihnvitle
+qn3s1-1-1
+w/7mrspileCeginhs
+6
+ymEnong1D
+6
+JylRLoMANN HOomgon
+HKmn3oonw1-10s
+60
+11(04
+fncurrouin'Hoom
+ARTIAH.
+H
+EVlL Soomy1-
+tx
+J.VOLUAgIANASK-O
+N.B.:All orders to be signed with date & time by consultant with na",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.76,2026-08-27T17:49:56.011803
+IND_0053,data/indian_domain/clean/IND_0053.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+University RoadDeralakatteMangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHAR
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (8RAND)
+Time
+Lae.
+Date
+Inj CLEXANE
+4K
+DOSE
+ROUTE
+FREQUENCY
+06
+5e
+LumarK.Cardiology
+FSCAIKMC93803
+TRATIONNO
+CHANGYenepuyaMedicareege aNY
+Date &
+MEDICATION NAME
+NURSE'S SIGNATURE
+ate
+Time
+GENERIC (BRAND)
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+frey
+Dr KymarK.R.MD.DMCardiology
+FSCAI.KMC93803
+Asgoc.Professor,Cardiology
+Yonepgya Medical College
+DOCTOR'S NAME SIGNATURE &REGISTRATION NO
+CHANGE IN ACTUALADMINISTRATION (F ANY)
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (BRAND)
+Time
+Date Da
+Tab MONTEKLC
+DOSE
+ROUTE
+FREQUENCY
+mela
+Dr Kumar K.P.MD.DMCardiology)
+FSCAIKMg3803
+Assoc.Prolessor.Cardiology
+DOCTO
+Yenepoys'MedicaFCollegerioNNO
+CHANGE IN ACTUAL ADMINSTRATION (IF ANY)","YENEPOYA MEDICAL COLLEGE HOSPITAL
+University RoadDeralakatteMangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHAR
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (8RAND)
+Time
+Lae.
+Date
+Inj CLEXANE
+4K
+DOSE
+ROUTE
+FREQUENCY
+06
+5e
+LumarK.Cardiology
+FSCAIKMC93803
+TRATIONNO
+CHANGYenepuyaMedicareege aNY
+Date &
+MEDICATION NAME
+NURSE'S SIGNATURE
+ate
+Time
+GENERIC (BRAND)
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+frey
+Dr KymarK.R.MD.DMCardiology
+FSCAI.KMC93803
+Asgoc.Professor,Cardiology
+Yonepgya Medical College
+DOCTOR'S NAME SIGNATURE &REGISTRATION NO
+CHANGE IN ACTUALADMINISTRATION (F ANY)
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (BRAND)
+Time
+Date Da
+Tab MONTEKLC
+DOSE
+ROUTE
+FREQUENCY
+mela
+Dr Kumar K.P.MD.DMCardiology)
+FSCAIKMg3803
+Assoc.Prolessor.Cardiology
+DOCTO
+Yenepoys'MedicaFCollegerioNNO
+CHANGE IN ACTUAL ADMINSTRATION (IF ANY)","YENEPOYA MEDICAL COLLEGE HOSPITAL
+University RoadDeralakatteMangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+DRUG ADMINISTRATION CHAR
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (8RAND)
+Time
+Lae.
+Date
+Inj CLEXANE
+4K
+DOSE
+ROUTE
+FREQUENCY
+06
+5e
+LumarK.Cardiology
+FSCAIKMC93803
+TRATIONNO
+CHANGYenepuyaMedicareege aNY
+Date &
+MEDICATION NAME
+NURSE'S SIGNATURE
+ate
+Time
+GENERIC (BRAND)
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+frey
+Dr KymarK.R.MD.DMCardiology
+FSCAI.KMC93803
+Asgoc.Professor,Cardiology
+Yonepgya Medical College
+DOCTOR'S NAME SIGNATURE &REGISTRATION NO
+CHANGE IN ACTUALADMINISTRATION (F ANY)
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE
+Time
+GENERIC (BRAND)
+Time
+Date Da
+Tab MONTEKLC
+DOSE
+ROUTE
+FREQUENCY
+mela
+Dr Kumar K.P.MD.DMCardiology)
+FSCAIKMg3803
+Assoc.Prolessor.Cardiology
+DOCTO
+Yenepoys'MedicaFCollegerioNNO
+CHANGE IN ACTUAL ADMINSTRATION (IF ANY)",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.91,2026-08-27T17:50:03.463960
+IND_0055,data/indian_domain/clean/IND_0055.jpg,"Medica!
+YMCH/MR/011
+Coljege Hospital
+University Road.Deralakatte,Mangalore-575 018.
+Place Label Here
+TE/TIME
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+ANEB
+apocent1
+9NE3
+Budecoy
+9 conmie 3Ns t sm/
+8on hrly
+)yE
+Ono
+Rapeqt 8r.Nq S+
+m
+Dr.Nieun
+V
+F 3/slintooml-oyer4hs
+SNa
+sfa+ECno
+ECS
+TopI
+MANI
+CKMB,
+T
+NA
+06
+NO
+Or.
+Pro
+&time by consultant with name.Avoid using abbreviations.Cross sign allco
+All ordars to be sig","Medica!
+YMCH/MR/011
+Coljege Hospital
+University Road.Deralakatte,Mangalore-575 018.
+Place Label Here
+TE/TIME
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+ANEB
+apocent1
+9NE3
+Budecoy
+9 conmie 3Ns t sm/
+8on hrly
+)yE
+Ono
+Rapeqt 8r.Nq S+
+m
+Dr.Nieun
+V
+F 3/slintooml-oyer4hs
+SNa
+sfa+ECno
+ECS
+TopI
+MANI
+CKMB,
+T
+NA
+06
+NO
+Or.
+Pro
+&time by consultant with name.Avoid using abbreviations.Cross sign allco
+All ordars to be sig","Medica!
+YMCH/MR/011
+Coljege Hospital
+University Road.Deralakatte,Mangalore-575 018.
+Place Label Here
+TE/TIME
+CLINICAL NOTESANDADVICE
+INVESTIGATIONS
+ANEB
+apocent1
+9NE3
+Budecoy
+9 conmie 3Ns t sm/
+8on hrly
+)yE
+Ono
+Rapeqt 8r.Nq S+
+m
+Dr.Nieun
+V
+F 3/slintooml-oyer4hs
+SNa
+sfa+ECno
+ECS
+TopI
+MANI
+CKMB,
+T
+NA
+06
+NO
+Or.
+Pro
+&time by consultant with name.Avoid using abbreviations.Cross sign allco
+All ordars to be sig",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:50:08.419557
+IND_0056,data/indian_domain/clean/IND_0056.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMO
+dica
+y HA w
+Universlty RoadDeralakatteMangalore-575 018
+Ph.0824-2204668/2204669/2204670
+5572590/M23077
+Mr.MAMANTESHAPPA
+71Y9M250/Male
+19-08-20262:33PM
+CLINICAL NOTES AND ADVICE
+INVESTIG
+TIME
+Csin neyll
+<Jy eye ueceial nenoploty+
+Pornl seit procedwee
+D7-50
+149049p7
+Adre
+B.0Ap40ng
+Cong
+1-0-
+TnAnAmOL
+Mgmool
+INJ. EnESTT
+noosritne
+slB DrHauiscanfl
+LpA
+noterzod
+moht
+aeobiLize
+tauadol
+stop
+DT498","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMO
+dica
+y HA w
+Universlty RoadDeralakatteMangalore-575 018
+Ph.0824-2204668/2204669/2204670
+5572590/M23077
+Mr.MAMANTESHAPPA
+71Y9M250/Male
+19-08-20262:33PM
+CLINICAL NOTES AND ADVICE
+INVESTIG
+TIME
+Csin neyll
+<Jy eye ueceial nenoploty+
+Pornl seit procedwee
+D7-50
+149049p7
+Adre
+B.0Ap40ng
+Cong
+1-0-
+TnAnAmOL
+Mgmool
+INJ. EnESTT
+noosritne
+slB DrHauiscanfl
+LpA
+noterzod
+moht
+aeobiLize
+tauadol
+stop
+DT498","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMO
+dica
+y HA w
+Universlty RoadDeralakatteMangalore-575 018
+Ph.0824-2204668/2204669/2204670
+5572590/M23077
+Mr.MAMANTESHAPPA
+71Y9M250/Male
+19-08-20262:33PM
+CLINICAL NOTES AND ADVICE
+INVESTIG
+TIME
+Csin neyll
+<Jy eye ueceial nenoploty+
+Pornl seit procedwee
+D7-50
+149049p7
+Adre
+B.0Ap40ng
+Cong
+1-0-
+TnAnAmOL
+Mgmool
+INJ. EnESTT
+noosritne
+slB DrHauiscanfl
+LpA
+noterzod
+moht
+aeobiLize
+tauadol
+stop
+DT498",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:50:21.268504
+IND_0057,data/indian_domain/clean/IND_0057.jpg,"5577
+DRUG ADMINISTRATION CHART
+71Y9
+MEDICATION NAME
+NURSE'SSIGNATURE &NAME/EMPI
+GENERIC (BRAND)
+Time
+Date
+TAB-CHUmORAL
+4Aw
+a
+FORTE
+ROUTE
+FREQUENCY
+DOSE
+TID
+Bery
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Date &
+GENERIC (BRAND)
+Date Date
+Date
+Time
+Time
+21
+4An
+Wo
+695
+NFEIS
+DOSE
+ROUTE
+FREQUENCY
+1-11
+12977
+Abin
+221
+DOCTOR'SNAME,SIGNATURE &REGISTRATION NO.
+CHANGE INACTUAL ADMINISTRATION (IF ANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date Date
+Time
+GENERIC (BRAND)
+ne haor
+Time
+gar
+uer
+7E69
+NEB BUDECONT
+ROUTE
+FREQUENCY
+DOSE
+1~
+Aln
+Bpn
+NoteLDst","5577
+DRUG ADMINISTRATION CHART
+71Y9
+MEDICATION NAME
+NURSE'SSIGNATURE &NAME/EMPI
+GENERIC (BRAND)
+Time
+Date
+TAB-CHUmORAL
+4Aw
+a
+FORTE
+ROUTE
+FREQUENCY
+DOSE
+TID
+Bery
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Date &
+GENERIC (BRAND)
+Date Date
+Date
+Time
+Time
+21
+4An
+Wo
+695
+NFEIS
+DOSE
+ROUTE
+FREQUENCY
+1-11
+12977
+Abin
+221
+DOCTOR'SNAME,SIGNATURE &REGISTRATION NO.
+CHANGE INACTUAL ADMINISTRATION (IF ANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date Date
+Time
+GENERIC (BRAND)
+ne haor
+Time
+gar
+uer
+7E69
+NEB BUDECONT
+ROUTE
+FREQUENCY
+DOSE
+1~
+Aln
+Bpn
+NoteLDst","5577
+DRUG ADMINISTRATION CHART
+71Y9
+MEDICATION NAME
+NURSE'SSIGNATURE &NAME/EMPI
+GENERIC (BRAND)
+Time
+Date
+TAB-CHUmORAL
+4Aw
+a
+FORTE
+ROUTE
+FREQUENCY
+DOSE
+TID
+Bery
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Date &
+GENERIC (BRAND)
+Date Date
+Date
+Time
+Time
+21
+4An
+Wo
+695
+NFEIS
+DOSE
+ROUTE
+FREQUENCY
+1-11
+12977
+Abin
+221
+DOCTOR'SNAME,SIGNATURE &REGISTRATION NO.
+CHANGE INACTUAL ADMINISTRATION (IF ANY)
+NURSE'S SIGNATURE
+Date &
+MEDICATION NAME
+Date Date
+Time
+GENERIC (BRAND)
+ne haor
+Time
+gar
+uer
+7E69
+NEB BUDECONT
+ROUTE
+FREQUENCY
+DOSE
+1~
+Aln
+Bpn
+NoteLDst",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T17:50:27.580639
+IND_0058,data/indian_domain/clean/IND_0058.jpg,"YMCH/MA/011
+Medical
+5572590/23077
+Mr.MAHANTESMAPPAEH
+71Y9M 250/Male
+19-08-20262:33P
+CLINICAL NOTES ANDADVICE
+INVESTIGATIONS
+1ne opodes
+-Non120A
+-Wp Ns@Boml
+Paet pxp-niggle fo noh
+Beclpotpnyt
+Befode Snb bocn at loym B$Am
+Billg/Bookj|coet
+S6fT.730
+fllos on
+-MEB
+l-al
+BELN7","YMCH/MA/011
+Medical
+5572590/23077
+Mr.MAHANTESMAPPAEH
+71Y9M 250/Male
+19-08-20262:33P
+CLINICAL NOTES ANDADVICE
+INVESTIGATIONS
+1ne opodes
+-Non120A
+-Wp Ns@Boml
+Paet pxp-niggle fo noh
+Beclpotpnyt
+Befode Snb bocn at loym B$Am
+Billg/Bookj|coet
+S6fT.730
+fllos on
+-MEB
+l-al
+BELN7","YMCH/MA/011
+Medical
+5572590/23077
+Mr.MAHANTESMAPPAEH
+71Y9M 250/Male
+19-08-20262:33P
+CLINICAL NOTES ANDADVICE
+INVESTIGATIONS
+1ne opodes
+-Non120A
+-Wp Ns@Boml
+Paet pxp-niggle fo noh
+Beclpotpnyt
+Befode Snb bocn at loym B$Am
+Billg/Bookj|coet
+S6fT.730
+fllos on
+-MEB
+l-al
+BELN7",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:50:30.646983
+IND_0060,data/indian_domain/clean/IND_0060.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+DICALC
+YMCH/MR/011
+Ph.0824-2204668/220456912204570
+DOCTOR'S RECORD &PROGRESS NOTES
+LATETTIME
+CLINICAL NOTESAND-ADVICE
+Advrce
+NVESTIGATIONS
+monka
+Imwt RT
+plan MRI
+G
+0
+O
+R
+planr
+f elehre dntnbaton
+cateetu rnswhi
+fo
+GRBS1t-t.
+E
+ECy2DEbtO FrEH,tiT4Dr,APITINRCrp.FER
+Pudu erannh+oo popikednny pd
+cplop-atnMRI
+ing Rocord (f ApplicableAt admission retatng to Care Plan/Care Plan Changes/ Balre &AsS
+Lee/N'-dicason/immiunization/PainManagement
+Name&S","YENEPOYA MEDICAL COLLEGE HOSPITAL
+DICALC
+YMCH/MR/011
+Ph.0824-2204668/220456912204570
+DOCTOR'S RECORD &PROGRESS NOTES
+LATETTIME
+CLINICAL NOTESAND-ADVICE
+Advrce
+NVESTIGATIONS
+monka
+Imwt RT
+plan MRI
+G
+0
+O
+R
+planr
+f elehre dntnbaton
+cateetu rnswhi
+fo
+GRBS1t-t.
+E
+ECy2DEbtO FrEH,tiT4Dr,APITINRCrp.FER
+Pudu erannh+oo popikednny pd
+cplop-atnMRI
+ing Rocord (f ApplicableAt admission retatng to Care Plan/Care Plan Changes/ Balre &AsS
+Lee/N'-dicason/immiunization/PainManagement
+Name&S","YENEPOYA MEDICAL COLLEGE HOSPITAL
+DICALC
+YMCH/MR/011
+Ph.0824-2204668/220456912204570
+DOCTOR'S RECORD &PROGRESS NOTES
+LATETTIME
+CLINICAL NOTESAND-ADVICE
+Advrce
+NVESTIGATIONS
+monka
+Imwt RT
+plan MRI
+G
+0
+O
+R
+planr
+f elehre dntnbaton
+cateetu rnswhi
+fo
+GRBS1t-t.
+E
+ECy2DEbtO FrEH,tiT4Dr,APITINRCrp.FER
+Pudu erannh+oo popikednny pd
+cplop-atnMRI
+ing Rocord (f ApplicableAt admission retatng to Care Plan/Care Plan Changes/ Balre &AsS
+Lee/N'-dicason/immiunization/PainManagement
+Name&S",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:50:33.353837
+IND_0061,data/indian_domain/clean/IND_0061.jpg,"YMCH
+LAE
+Medical
+Coilege Hospital
+eredid b NA yGre
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATI
+11
+GRB31-1-1401p
+8Ut-80
+1HAbgudy Lo GRBS
+12
+13
+IVFN5@ 50
+14
+SHAMSUDEEN
+FEROZ
+ABDUL KADAR
+DHAMED
+AEMEDICINE
+VUMBER59628
+D.APNA
+2026
+Cofffee
+b
+45a
+Haspira
++leralad vm- Bronehospasm
+Not
+rqenn
+LHA","YMCH
+LAE
+Medical
+Coilege Hospital
+eredid b NA yGre
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATI
+11
+GRB31-1-1401p
+8Ut-80
+1HAbgudy Lo GRBS
+12
+13
+IVFN5@ 50
+14
+SHAMSUDEEN
+FEROZ
+ABDUL KADAR
+DHAMED
+AEMEDICINE
+VUMBER59628
+D.APNA
+2026
+Cofffee
+b
+45a
+Haspira
++leralad vm- Bronehospasm
+Not
+rqenn
+LHA","YMCH
+LAE
+Medical
+Coilege Hospital
+eredid b NA yGre
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATI
+11
+GRB31-1-1401p
+8Ut-80
+1HAbgudy Lo GRBS
+12
+13
+IVFN5@ 50
+14
+SHAMSUDEEN
+FEROZ
+ABDUL KADAR
+DHAMED
+AEMEDICINE
+VUMBER59628
+D.APNA
+2026
+Cofffee
+b
+45a
+Haspira
++leralad vm- Bronehospasm
+Not
+rqenn
+LHA",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.83,2026-08-27T17:50:35.889173
+IND_0062,data/indian_domain/clean/IND_0062.jpg,"YENEPOYA
+Medical
+d by NAAC witn'At'Grad
+College Hospita
+University RoadDeralakatteMangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+Imp!-
+Anemin er
+clestrulion
+and refractony
+Gncephalonathy-Mutitactonn
+3)riral feney
+4) sener hypothy roidiom
+inmpt
+POLyMYXIN BIOOMg
+9 INJ.
+10-
+21NJ.
+MCROPENAM
+D,
+TT
+INJ.
+LEVIPIL
+19
+IN.
+n1NJ.
+1-0-
+eMeser
+THlmesi
+6)
+Syp.
+LACTULOSE
+Tar
+L002
+ENEMA
+Qee","YENEPOYA
+Medical
+d by NAAC witn'At'Grad
+College Hospita
+University RoadDeralakatteMangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+Imp!-
+Anemin er
+clestrulion
+and refractony
+Gncephalonathy-Mutitactonn
+3)riral feney
+4) sener hypothy roidiom
+inmpt
+POLyMYXIN BIOOMg
+9 INJ.
+10-
+21NJ.
+MCROPENAM
+D,
+TT
+INJ.
+LEVIPIL
+19
+IN.
+n1NJ.
+1-0-
+eMeser
+THlmesi
+6)
+Syp.
+LACTULOSE
+Tar
+L002
+ENEMA
+Qee","YENEPOYA
+Medical
+d by NAAC witn'At'Grad
+College Hospita
+University RoadDeralakatteMangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTES AND ADVICE
+DATE/TIME
+Imp!-
+Anemin er
+clestrulion
+and refractony
+Gncephalonathy-Mutitactonn
+3)riral feney
+4) sener hypothy roidiom
+inmpt
+POLyMYXIN BIOOMg
+9 INJ.
+10-
+21NJ.
+MCROPENAM
+D,
+TT
+INJ.
+LEVIPIL
+19
+IN.
+n1NJ.
+1-0-
+eMeser
+THlmesi
+6)
+Syp.
+LACTULOSE
+Tar
+L002
+ENEMA
+Qee",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:50:38.754701
+IND_0063,data/indian_domain/clean/IND_0063.jpg,"ICU-DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVEST
+DATE/TIME
+Inpi:-
+Ccpecy
+yPleural Plucd cwion-boudatne
+459
+d4-NJ.PpA2
+LHI
+iAMpin
+2
+SN
+OTInIGURONI
+3)
+Iny.
+VITAMIN
+p3
+TAB
+RIRAUUT
+1
+57
+Syp
+LACTULOSE
+6)N
+Ffe
+43-
+LASILACTONE
+20/50
+8
+L002
+GNEMA.
+Retn ction<1fday
+9)
+Pluid","ICU-DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVEST
+DATE/TIME
+Inpi:-
+Ccpecy
+yPleural Plucd cwion-boudatne
+459
+d4-NJ.PpA2
+LHI
+iAMpin
+2
+SN
+OTInIGURONI
+3)
+Iny.
+VITAMIN
+p3
+TAB
+RIRAUUT
+1
+57
+Syp
+LACTULOSE
+6)N
+Ffe
+43-
+LASILACTONE
+20/50
+8
+L002
+GNEMA.
+Retn ction<1fday
+9)
+Pluid","ICU-DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICE
+INVEST
+DATE/TIME
+Inpi:-
+Ccpecy
+yPleural Plucd cwion-boudatne
+459
+d4-NJ.PpA2
+LHI
+iAMpin
+2
+SN
+OTInIGURONI
+3)
+Iny.
+VITAMIN
+p3
+TAB
+RIRAUUT
+1
+57
+Syp
+LACTULOSE
+6)N
+Ffe
+43-
+LASILACTONE
+20/50
+8
+L002
+GNEMA.
+Retn ction<1fday
+9)
+Pluid",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T17:50:41.211439
+IND_0065,data/indian_domain/clean/IND_0065.jpg,"ADVICE
+5-7-7
+C-1.16
+wnpanh,
+U-55
+NC-lo
+K-4.0
+bon
+Ad
+L02
+WI-l-
+Q.MEROPENAM
+pr(gw1-0-)
+e9614
+Junsou
+FPINTMT
+Mb
+1BUDECXi-0
+Chntphlno
+ppnn
+1485
+80
+re of Patient/Patient Par
+S","ADVICE
+5-7-7
+C-1.16
+wnpanh,
+U-55
+NC-lo
+K-4.0
+bon
+Ad
+L02
+WI-l-
+Q.MEROPENAM
+pr(gw1-0-)
+e9614
+Junsou
+FPINTMT
+Mb
+1BUDECXi-0
+Chntphlno
+ppnn
+1485
+80
+re of Patient/Patient Par
+S","ADVICE
+5-7-7
+C-1.16
+wnpanh,
+U-55
+NC-lo
+K-4.0
+bon
+Ad
+L02
+WI-l-
+Q.MEROPENAM
+pr(gw1-0-)
+e9614
+Junsou
+FPINTMT
+Mb
+1BUDECXi-0
+Chntphlno
+ppnn
+1485
+80
+re of Patient/Patient Par
+S",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.67,2026-08-27T17:50:42.911204
+IND_0067,data/indian_domain/clean/IND_0067.jpg,"COPD
+TO
+Adw
+TECOSPIRIN GOLD 7S7S4O 1
+INTPAN yomqII-O0
+IN THIAMINE SOOmq UI.
+Plaun
+Dietiien diel
+fel  DASH liCt
+Psychiaty  fur ADsNDs
+Newtology He3","COPD
+TO
+Adw
+TECOSPIRIN GOLD 7S7S4O 1
+INTPAN yomqII-O0
+IN THIAMINE SOOmq UI.
+Plaun
+Dietiien diel
+fel  DASH liCt
+Psychiaty  fur ADsNDs
+Newtology He3","COPD
+TO
+Adw
+TECOSPIRIN GOLD 7S7S4O 1
+INTPAN yomqII-O0
+IN THIAMINE SOOmq UI.
+Plaun
+Dietiien diel
+fel  DASH liCt
+Psychiaty  fur ADsNDs
+Newtology He3",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.75,2026-08-27T17:50:44.528043
+IND_0068,data/indian_domain/clean/IND_0068.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/010
+Accredited by NAAC with A+Grads
+University Road,Deralakatte.Mangalore-575 018
+Ph.0824-2204468/2204659/2204670
+5470009/M22713
+REFERENCE RECORD
+Mrs.FAIROJABIINASIPUDI
+63Y11M29D/Female
+17-08-20262:59 PM
+red by Dept./Unit
+Referred to Dept/Unit
+mmediate
+Urgent
+(within 2hrs)
+Priority
+Routine
+Mandatorly tick
+vithin-1hr)
+(within 12hrs
+within24hr)
+the type of
+Co-management
+reference
+Opinion
+Take Over
+P
+AdvDGRBS1-1-1-1
+Diabehc diet
+3)Dietucan Refesence
+yh lOOk f DRHR
+rpose of Reference
+5nj HACTRAPID
+--8
+C15-aomumsbeforefood
+formed by:
+Informed to:
+Date & Time
+esignation:
+In case of Immediate & Urgent Reference, a Doctor from the Referring Department should verbally
+inion ot Referred Dr.
+6)stop
+Recide xR
+Stont
+99023
+nfoomGRBs>a50
+OO
+(8139031445)
+Time
+Signature of Referred Doctor","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/010
+Accredited by NAAC with A+Grads
+University Road,Deralakatte.Mangalore-575 018
+Ph.0824-2204468/2204659/2204670
+5470009/M22713
+REFERENCE RECORD
+Mrs.FAIROJABIINASIPUDI
+63Y11M29D/Female
+17-08-20262:59 PM
+red by Dept./Unit
+Referred to Dept/Unit
+mmediate
+Urgent
+(within 2hrs)
+Priority
+Routine
+Mandatorly tick
+vithin-1hr)
+(within 12hrs
+within24hr)
+the type of
+Co-management
+reference
+Opinion
+Take Over
+P
+AdvDGRBS1-1-1-1
+Diabehc diet
+3)Dietucan Refesence
+yh lOOk f DRHR
+rpose of Reference
+5nj HACTRAPID
+--8
+C15-aomumsbeforefood
+formed by:
+Informed to:
+Date & Time
+esignation:
+In case of Immediate & Urgent Reference, a Doctor from the Referring Department should verbally
+inion ot Referred Dr.
+6)stop
+Recide xR
+Stont
+99023
+nfoomGRBs>a50
+OO
+(8139031445)
+Time
+Signature of Referred Doctor","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/010
+Accredited by NAAC with A+Grads
+University Road,Deralakatte.Mangalore-575 018
+Ph.0824-2204468/2204659/2204670
+5470009/M22713
+REFERENCE RECORD
+Mrs.FAIROJABIINASIPUDI
+63Y11M29D/Female
+17-08-20262:59 PM
+red by Dept./Unit
+Referred to Dept/Unit
+mmediate
+Urgent
+(within 2hrs)
+Priority
+Routine
+Mandatorly tick
+vithin-1hr)
+(within 12hrs
+within24hr)
+the type of
+Co-management
+reference
+Opinion
+Take Over
+P
+AdvDGRBS1-1-1-1
+Diabehc diet
+3)Dietucan Refesence
+yh lOOk f DRHR
+rpose of Reference
+5nj HACTRAPID
+--8
+C15-aomumsbeforefood
+formed by:
+Informed to:
+Date & Time
+esignation:
+In case of Immediate & Urgent Reference, a Doctor from the Referring Department should verbally
+inion ot Referred Dr.
+6)stop
+Recide xR
+Stont
+99023
+nfoomGRBs>a50
+OO
+(8139031445)
+Time
+Signature of Referred Doctor",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.89,2026-08-27T17:50:48.084317
+IND_0069,data/indian_domain/clean/IND_0069.jpg,"Medical,
+Ph.0824-2204668/2204669/220
+DRUG ADMINISTRAT
+NUR
+Date
+MEDICATION NAME
+Time
+Date &
+GENERIC (BRAND)
+Time
+Tal ECOPIRIN
+ROUTE
+FREQUENCY
+DOSE
+eLo
+Dr Kumar KP.MD.DM(Cardiology)
+FSA.KE93803
+DoCssoc.Professor,Cardiology
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+NURS
+Date &
+MEDICATION NAME
+Dete
+Time
+GENERIC (BRAND)
+Time
+42
+tab TICARO
+gum
+DOSE
+ROUTE
+FREQUENCY
+90
+To
+Dr Kumar K.P.MCardiology
+Rel
+FSCA.KMC93803
+TUALADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+NURSE
+Ta6SRRVAL
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+40
+Rnole
+hun
+FSCAI.KMC93803
+yseD No.an","Medical,
+Ph.0824-2204668/2204669/220
+DRUG ADMINISTRAT
+NUR
+Date
+MEDICATION NAME
+Time
+Date &
+GENERIC (BRAND)
+Time
+Tal ECOPIRIN
+ROUTE
+FREQUENCY
+DOSE
+eLo
+Dr Kumar KP.MD.DM(Cardiology)
+FSA.KE93803
+DoCssoc.Professor,Cardiology
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+NURS
+Date &
+MEDICATION NAME
+Dete
+Time
+GENERIC (BRAND)
+Time
+42
+tab TICARO
+gum
+DOSE
+ROUTE
+FREQUENCY
+90
+To
+Dr Kumar K.P.MCardiology
+Rel
+FSCA.KMC93803
+TUALADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+NURSE
+Ta6SRRVAL
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+40
+Rnole
+hun
+FSCAI.KMC93803
+yseD No.an","Medical,
+Ph.0824-2204668/2204669/220
+DRUG ADMINISTRAT
+NUR
+Date
+MEDICATION NAME
+Time
+Date &
+GENERIC (BRAND)
+Time
+Tal ECOPIRIN
+ROUTE
+FREQUENCY
+DOSE
+eLo
+Dr Kumar KP.MD.DM(Cardiology)
+FSA.KE93803
+DoCssoc.Professor,Cardiology
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+NURS
+Date &
+MEDICATION NAME
+Dete
+Time
+GENERIC (BRAND)
+Time
+42
+tab TICARO
+gum
+DOSE
+ROUTE
+FREQUENCY
+90
+To
+Dr Kumar K.P.MCardiology
+Rel
+FSCA.KMC93803
+TUALADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+NURSE
+Ta6SRRVAL
+Time
+Date
+DOSE
+ROUTE
+FREQUENCY
+40
+Rnole
+hun
+FSCAI.KMC93803
+yseD No.an",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.90,2026-08-27T17:50:50.965480
+IND_0070,data/indian_domain/clean/IND_0070.jpg,"ceded by NC wihGr
+Ph.:0824-2204668/2204669/2204670
+Piaca Laber Here
+STEPDOWN ICU
+S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+hy
+A6-6-6-6.
+fuy
+BASALOB
+t
+wopu
+7
+hughywa
+1
+7.
+MLNP comgy
+7.
+Byon wng
+-
+T
+AAACWONE Smg
+5
+7.
+noroN 0.2ny
+1.
+ACLDDSE
+5Uemg100
+HEPAPNOPOWIER
+GAEs
+11
+YmDID POWOER
+Dem.
+Rge
+me
+hpulnrgy
+fnr
+HINM
+nunization/Pain Management","ceded by NC wihGr
+Ph.:0824-2204668/2204669/2204670
+Piaca Laber Here
+STEPDOWN ICU
+S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+hy
+A6-6-6-6.
+fuy
+BASALOB
+t
+wopu
+7
+hughywa
+1
+7.
+MLNP comgy
+7.
+Byon wng
+-
+T
+AAACWONE Smg
+5
+7.
+noroN 0.2ny
+1.
+ACLDDSE
+5Uemg100
+HEPAPNOPOWIER
+GAEs
+11
+YmDID POWOER
+Dem.
+Rge
+me
+hpulnrgy
+fnr
+HINM
+nunization/Pain Management","ceded by NC wihGr
+Ph.:0824-2204668/2204669/2204670
+Piaca Laber Here
+STEPDOWN ICU
+S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+hy
+A6-6-6-6.
+fuy
+BASALOB
+t
+wopu
+7
+hughywa
+1
+7.
+MLNP comgy
+7.
+Byon wng
+-
+T
+AAACWONE Smg
+5
+7.
+noroN 0.2ny
+1.
+ACLDDSE
+5Uemg100
+HEPAPNOPOWIER
+GAEs
+11
+YmDID POWOER
+Dem.
+Rge
+me
+hpulnrgy
+fnr
+HINM
+nunization/Pain Management",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.74,2026-08-27T17:50:53.380018
+IND_0071,data/indian_domain/clean/IND_0071.jpg,"YENEPOYA MEDICALCOLLEGE HOSPITAL
+NEPOYA
+edical
+ccredited by NAAC with AGrad
+lege Hospita
+University RoadDeralakatte, Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 11D/Female
+-DOCTOR'S RECORD & PROGRESSNOTES
+10-08-202612:43 AM
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+3.CrR1-1-1-1
+Rgmi-
+L.ln.Meornen
+DB
+loong
+11-0-1
+D.6.TTamW
+7.lnnaton
+emo
+IU-0-0
+D4 Mthgp
+MG+
+aNehpavnkrl-l
+NcLBLNt
+1-1-1
+N330ekmlh
+11.NP
+ellig Record (lf ApplicableAt admission relating to CarePlan /Care Plan Changes/Before &After Surgery or
+ure/Medication/Immunization/
+1-0-1
+Namea
+e&Signature of Doctor
+NareSignature
+0
+100~0","YENEPOYA MEDICALCOLLEGE HOSPITAL
+NEPOYA
+edical
+ccredited by NAAC with AGrad
+lege Hospita
+University RoadDeralakatte, Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 11D/Female
+-DOCTOR'S RECORD & PROGRESSNOTES
+10-08-202612:43 AM
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+3.CrR1-1-1-1
+Rgmi-
+L.ln.Meornen
+DB
+loong
+11-0-1
+D.6.TTamW
+7.lnnaton
+emo
+IU-0-0
+D4 Mthgp
+MG+
+aNehpavnkrl-l
+NcLBLNt
+1-1-1
+N330ekmlh
+11.NP
+ellig Record (lf ApplicableAt admission relating to CarePlan /Care Plan Changes/Before &After Surgery or
+ure/Medication/Immunization/
+1-0-1
+Namea
+e&Signature of Doctor
+NareSignature
+0
+100~0","YENEPOYA MEDICALCOLLEGE HOSPITAL
+NEPOYA
+edical
+ccredited by NAAC with AGrad
+lege Hospita
+University RoadDeralakatte, Mangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 11D/Female
+-DOCTOR'S RECORD & PROGRESSNOTES
+10-08-202612:43 AM
+INVESTIGATIONS
+CLINICAL NOTES AND ADVICE
+3.CrR1-1-1-1
+Rgmi-
+L.ln.Meornen
+DB
+loong
+11-0-1
+D.6.TTamW
+7.lnnaton
+emo
+IU-0-0
+D4 Mthgp
+MG+
+aNehpavnkrl-l
+NcLBLNt
+1-1-1
+N330ekmlh
+11.NP
+ellig Record (lf ApplicableAt admission relating to CarePlan /Care Plan Changes/Before &After Surgery or
+ure/Medication/Immunization/
+1-0-1
+Namea
+e&Signature of Doctor
+NareSignature
+0
+100~0",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:50:57.253554
+IND_0072,data/indian_domain/clean/IND_0072.jpg,"5582932
+ORD &PROGRESSNOTES
+Mrs.RENUI
+59Y2M220
+11-08-2026
+CLINICAL NOTES AND ADVICE
+H10
+5Rohon
+Bproh
+nrde
+~001
+le):At admission relating to Care Plan/Care Plan Changes
+tion/Pain Management.","5582932
+ORD &PROGRESSNOTES
+Mrs.RENUI
+59Y2M220
+11-08-2026
+CLINICAL NOTES AND ADVICE
+H10
+5Rohon
+Bproh
+nrde
+~001
+le):At admission relating to Care Plan/Care Plan Changes
+tion/Pain Management.","5582932
+ORD &PROGRESSNOTES
+Mrs.RENUI
+59Y2M220
+11-08-2026
+CLINICAL NOTES AND ADVICE
+H10
+5Rohon
+Bproh
+nrde
+~001
+le):At admission relating to Care Plan/Care Plan Changes
+tion/Pain Management.",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T17:50:59.206936
+IND_0074,data/indian_domain/clean/IND_0074.jpg,"University Road,Deralakatte, Mangaluru-575 018
+sed Under Sec.3(A) of the UGC Act.1956.)
+de,
+Chart
+D39
+Date3s6Day in CU
+UHID No.S56S530Blood Group
+DiagnosisG-Syom
+NO
+Post Op.Diagnosis
+Time
+Doctor's Order
+Tigecychine 50mg 1-011Qam-12pm
+Levpi1g.1v0-16am 5pm
+alosamc 100mg 1v1-6-/Sam-S4m
+10)
+Pan40my 1v-0-07am)
+Clexanc 0.4mgj-0-07am
+Tab
+Clacay 5my RTj-0-07am
+Tah Bahmps R71-0-17am7pm
+Neblprqven+l--1arm 1Opm
+0-6am-6pm
+9Ndh
+F NS@BOmh
+Noor
+AM
+Frequency ot Recordings
+None
+2
+C
+To pain
+Eyes
+3
+To Speech
+open
+4
+F1
+T
+Spontaneously
+None
+O
+2
+Incomprehensible sounds
+Best
+3
+^
+Inappropriate words
+verbal
+4
+Confused
+response
+5
+Oriented
+1
+None
+2
+Extension to pain
+3
+Best
+Flexion to pain
+4
+motor
+Withdrawal response
+5
+response","University Road,Deralakatte, Mangaluru-575 018
+sed Under Sec.3(A) of the UGC Act.1956.)
+de,
+Chart
+D39
+Date3s6Day in CU
+UHID No.S56S530Blood Group
+DiagnosisG-Syom
+NO
+Post Op.Diagnosis
+Time
+Doctor's Order
+Tigecychine 50mg 1-011Qam-12pm
+Levpi1g.1v0-16am 5pm
+alosamc 100mg 1v1-6-/Sam-S4m
+10)
+Pan40my 1v-0-07am)
+Clexanc 0.4mgj-0-07am
+Tab
+Clacay 5my RTj-0-07am
+Tah Bahmps R71-0-17am7pm
+Neblprqven+l--1arm 1Opm
+0-6am-6pm
+9Ndh
+F NS@BOmh
+Noor
+AM
+Frequency ot Recordings
+None
+2
+C
+To pain
+Eyes
+3
+To Speech
+open
+4
+F1
+T
+Spontaneously
+None
+O
+2
+Incomprehensible sounds
+Best
+3
+^
+Inappropriate words
+verbal
+4
+Confused
+response
+5
+Oriented
+1
+None
+2
+Extension to pain
+3
+Best
+Flexion to pain
+4
+motor
+Withdrawal response
+5
+response","University Road,Deralakatte, Mangaluru-575 018
+sed Under Sec.3(A) of the UGC Act.1956.)
+de,
+Chart
+D39
+Date3s6Day in CU
+UHID No.S56S530Blood Group
+DiagnosisG-Syom
+NO
+Post Op.Diagnosis
+Time
+Doctor's Order
+Tigecychine 50mg 1-011Qam-12pm
+Levpi1g.1v0-16am 5pm
+alosamc 100mg 1v1-6-/Sam-S4m
+10)
+Pan40my 1v-0-07am)
+Clexanc 0.4mgj-0-07am
+Tab
+Clacay 5my RTj-0-07am
+Tah Bahmps R71-0-17am7pm
+Neblprqven+l--1arm 1Opm
+0-6am-6pm
+9Ndh
+F NS@BOmh
+Noor
+AM
+Frequency ot Recordings
+None
+2
+C
+To pain
+Eyes
+3
+To Speech
+open
+4
+F1
+T
+Spontaneously
+None
+O
+2
+Incomprehensible sounds
+Best
+3
+^
+Inappropriate words
+verbal
+4
+Confused
+response
+5
+Oriented
+1
+None
+2
+Extension to pain
+3
+Best
+Flexion to pain
+4
+motor
+Withdrawal response
+5
+response",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T17:51:03.299075
+IND_0075,data/indian_domain/clean/IND_0075.jpg,"INEROYA
+Medical
+Ph0824-2204668/2204669/2204670
+INVESTIGATIOAS
+DATEITME
+CLINICAL NOTESANDADVICE
+D12
+8nj
+Pan Lomg 
+DI3
+1-0
+8nj
+9TA8
+osprin  uo 
+9m
+wA8rad Smg
+ID
+HRE
+BENADON
+BANG
+IPrauent17
+Budecort v
+ON8
+IVF NsR Hom| TO ConhmeeD
+Poor prognosi Explane
+Dong
+Drnmcye
+Dr.SAPN
+Reg.No
+Kmncl66rw
+Assistant Professos
+Yenepoya Medical College","INEROYA
+Medical
+Ph0824-2204668/2204669/2204670
+INVESTIGATIOAS
+DATEITME
+CLINICAL NOTESANDADVICE
+D12
+8nj
+Pan Lomg 
+DI3
+1-0
+8nj
+9TA8
+osprin  uo 
+9m
+wA8rad Smg
+ID
+HRE
+BENADON
+BANG
+IPrauent17
+Budecort v
+ON8
+IVF NsR Hom| TO ConhmeeD
+Poor prognosi Explane
+Dong
+Drnmcye
+Dr.SAPN
+Reg.No
+Kmncl66rw
+Assistant Professos
+Yenepoya Medical College","INEROYA
+Medical
+Ph0824-2204668/2204669/2204670
+INVESTIGATIOAS
+DATEITME
+CLINICAL NOTESANDADVICE
+D12
+8nj
+Pan Lomg 
+DI3
+1-0
+8nj
+9TA8
+osprin  uo 
+9m
+wA8rad Smg
+ID
+HRE
+BENADON
+BANG
+IPrauent17
+Budecort v
+ON8
+IVF NsR Hom| TO ConhmeeD
+Poor prognosi Explane
+Dong
+Drnmcye
+Dr.SAPN
+Reg.No
+Kmncl66rw
+Assistant Professos
+Yenepoya Medical College",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:51:05.653724
+IND_0077,data/indian_domain/clean/IND_0077.jpg,"EPOYA
+edical
+ege Hospital
+University Road.DeralakatteMangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+ce Label Hen
+ADTOCO
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGAT
+CLINICAL NOTES AND ADVICE
+Adr:
+Jen.waSaty
+O Rupped up pusit
+Hae
+mtntsoh
+GRRceesting
+JN.FEA+j.MDA2OLmSS
+Cncos)
+(Wrm)
+jxNe 2gm BD
+y PAp4o1-01
+ARSAT
+iOpRBCtrenyfsun.
+MAP>35ms
+Du mpnkxis.
+Immunization/Pain Management
+Reg.No.y2569 TNMC
+YenepoyMeuical College
+atur
+Name & Signature of PatientPatient Party
+Interpreter Name ","EPOYA
+edical
+ege Hospital
+University Road.DeralakatteMangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+ce Label Hen
+ADTOCO
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGAT
+CLINICAL NOTES AND ADVICE
+Adr:
+Jen.waSaty
+O Rupped up pusit
+Hae
+mtntsoh
+GRRceesting
+JN.FEA+j.MDA2OLmSS
+Cncos)
+(Wrm)
+jxNe 2gm BD
+y PAp4o1-01
+ARSAT
+iOpRBCtrenyfsun.
+MAP>35ms
+Du mpnkxis.
+Immunization/Pain Management
+Reg.No.y2569 TNMC
+YenepoyMeuical College
+atur
+Name & Signature of PatientPatient Party
+Interpreter Name","EPOYA
+edical
+ege Hospital
+University Road.DeralakatteMangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+ce Label Hen
+ADTOCO
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGAT
+CLINICAL NOTES AND ADVICE
+Adr:
+Jen.waSaty
+O Rupped up pusit
+Hae
+mtntsoh
+GRRceesting
+JN.FEA+j.MDA2OLmSS
+Cncos)
+(Wrm)
+jxNe 2gm BD
+y PAp4o1-01
+ARSAT
+iOpRBCtrenyfsun.
+MAP>35ms
+Du mpnkxis.
+Immunization/Pain Management
+Reg.No.y2569 TNMC
+YenepoyMeuical College
+atur
+Name & Signature of PatientPatient Party
+Interpreter Name",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T17:51:08.192266
+IND_0078,data/indian_domain/clean/IND_0078.jpg,"DOCTOR'SRECORD
+CLINICAL NOTESANDADVICE
+DATE/TIME
+Csl gasush
+P.
+Qoureued
+he she
+7-
+NS 75n
+JVF
+nA lit
+Toonsfuerlo PRee
+Olny
+Jy
+11-0-1
+MEROPENEY
+-
+0
+vitk
+l0mg
+Iny
+PAN
+40mg
+1-0-0
+1PB4
+0
+Iny
+EMESET
+4my
+5O5
+20n
+BUS COPAN Qomq SOS
+TAB TELMA 4omq
+0-0-1
+6
+epm
+Ry.g e hs.s.
+Counselling Record (ll Applicable): At admission relating to Care Plan/ Care Plan Changes
+Procedure/Medication/Immunization/Pain Managernent.
+Name & Signature of Docto
+Name & Signature ol Patien/Patient Party
+Inte","DOCTOR'SRECORD
+CLINICAL NOTESANDADVICE
+DATE/TIME
+Csl gasush
+P.
+Qoureued
+he she
+7-
+NS 75n
+JVF
+nA lit
+Toonsfuerlo PRee
+Olny
+Jy
+11-0-1
+MEROPENEY
+-
+0
+vitk
+l0mg
+Iny
+PAN
+40mg
+1-0-0
+1PB4
+0
+Iny
+EMESET
+4my
+5O5
+20n
+BUS COPAN Qomq SOS
+TAB TELMA 4omq
+0-0-1
+6
+epm
+Ry.g e hs.s.
+Counselling Record (ll Applicable): At admission relating to Care Plan/ Care Plan Changes
+Procedure/Medication/Immunization/Pain Managernent.
+Name & Signature of Docto
+Name & Signature ol Patien/Patient Party
+Inte","DOCTOR'SRECORD
+CLINICAL NOTESANDADVICE
+DATE/TIME
+Csl gasush
+P.
+Qoureued
+he she
+7-
+NS 75n
+JVF
+nA lit
+Toonsfuerlo PRee
+Olny
+Jy
+11-0-1
+MEROPENEY
+-
+0
+vitk
+l0mg
+Iny
+PAN
+40mg
+1-0-0
+1PB4
+0
+Iny
+EMESET
+4my
+5O5
+20n
+BUS COPAN Qomq SOS
+TAB TELMA 4omq
+0-0-1
+6
+epm
+Ry.g e hs.s.
+Counselling Record (ll Applicable): At admission relating to Care Plan/ Care Plan Changes
+Procedure/Medication/Immunization/Pain Managernent.
+Name & Signature of Docto
+Name & Signature ol Patien/Patient Party
+Inte",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.76,2026-08-27T17:51:10.986855
+IND_0079,data/indian_domain/clean/IND_0079.jpg,"de by NAC AG
+Ph.0824-2204668/2204669/2204870
+C
+Mr.MOOSA
+DOCTOR'S RECORD & PROGRESS NOTES
+62Y8M100
+ATE/TIME
+CLINICAL NOTES AND ADVICE
+enj.
+wepari cooo c 1
+H5100
+DTAB
+TC
+a4h-
+34
+HRE
+tld
+U2j
+HAchaprd
+ACCD
+GR8S
+S.C
+1-00
+U
+2TAB
+IvAsrad
+smoy
+Na-
+8nj.
+carik q0mg
+CA
+BEVADON
+Lom,
+Ctre
+upicl pronLe
+dunfg feuer
+tspwrem
+sGIs IAFe
+ng Record lf
+Medication/Immunizanon/Pain Management
+ature of Doctor
+Name & Sgnature ol Patient/Patent Party","de by NAC AG
+Ph.0824-2204668/2204669/2204870
+C
+Mr.MOOSA
+DOCTOR'S RECORD & PROGRESS NOTES
+62Y8M100
+ATE/TIME
+CLINICAL NOTES AND ADVICE
+enj.
+wepari cooo c 1
+H5100
+DTAB
+TC
+a4h-
+34
+HRE
+tld
+U2j
+HAchaprd
+ACCD
+GR8S
+S.C
+1-00
+U
+2TAB
+IvAsrad
+smoy
+Na-
+8nj.
+carik q0mg
+CA
+BEVADON
+Lom,
+Ctre
+upicl pronLe
+dunfg feuer
+tspwrem
+sGIs IAFe
+ng Record lf
+Medication/Immunizanon/Pain Management
+ature of Doctor
+Name & Sgnature ol Patient/Patent Party","de by NAC AG
+Ph.0824-2204668/2204669/2204870
+C
+Mr.MOOSA
+DOCTOR'S RECORD & PROGRESS NOTES
+62Y8M100
+ATE/TIME
+CLINICAL NOTES AND ADVICE
+enj.
+wepari cooo c 1
+H5100
+DTAB
+TC
+a4h-
+34
+HRE
+tld
+U2j
+HAchaprd
+ACCD
+GR8S
+S.C
+1-00
+U
+2TAB
+IvAsrad
+smoy
+Na-
+8nj.
+carik q0mg
+CA
+BEVADON
+Lom,
+Ctre
+upicl pronLe
+dunfg feuer
+tspwrem
+sGIs IAFe
+ng Record lf
+Medication/Immunizanon/Pain Management
+ature of Doctor
+Name & Sgnature ol Patient/Patent Party",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.76,2026-08-27T17:51:14.044283
+IND_0080,data/indian_domain/clean/IND_0080.jpg,"YMCHAN
+YENEPOYA
+YENEPOYAMEDICAL COLLEGEHOSPITAL
+Medical
+College Hospital
+University Road.Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+STEPDOWN ICU
+DOCTOR'S RECORD & PROGRESS NOTES
+5592413/M23
+Mr.SUNILKUMAR K
+45Y7M 20D/Male
+20-08-202611:10PN
+DATEITIME
+CLINICAL NOTESAND ADVICE
+ansfue 4Ffp.10 PRg
+INVESTIGA
+Flo
+HeBALC
+esr.
+Pismeot
+CEFIRIAXONE
+L0wb
+onpro
+URE
+@.
+RAZ020
+10-0
+CBCRAT
+PPTTPT
+todo
+Usa
+14-00
+plueralta
+AnalyusADA
+Spranolactune
+SOuy
+1
+Ciene
+Ciran
+-nnpnds
+Blood c
+ChestxnA
+ECHD
+dteredure/Medication/Immunization/Pain Management
+ne& Signatule of Doctor
+Nane & Signature af PatienvPatient Party","YMCHAN
+YENEPOYA
+YENEPOYAMEDICAL COLLEGEHOSPITAL
+Medical
+College Hospital
+University Road.Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+STEPDOWN ICU
+DOCTOR'S RECORD & PROGRESS NOTES
+5592413/M23
+Mr.SUNILKUMAR K
+45Y7M 20D/Male
+20-08-202611:10PN
+DATEITIME
+CLINICAL NOTESAND ADVICE
+ansfue 4Ffp.10 PRg
+INVESTIGA
+Flo
+HeBALC
+esr.
+Pismeot
+CEFIRIAXONE
+L0wb
+onpro
+URE
+@.
+RAZ020
+10-0
+CBCRAT
+PPTTPT
+todo
+Usa
+14-00
+plueralta
+AnalyusADA
+Spranolactune
+SOuy
+1
+Ciene
+Ciran
+-nnpnds
+Blood c
+ChestxnA
+ECHD
+dteredure/Medication/Immunization/Pain Management
+ne& Signatule of Doctor
+Nane & Signature af PatienvPatient Party","YMCHAN
+YENEPOYA
+YENEPOYAMEDICAL COLLEGEHOSPITAL
+Medical
+College Hospital
+University Road.Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+STEPDOWN ICU
+DOCTOR'S RECORD & PROGRESS NOTES
+5592413/M23
+Mr.SUNILKUMAR K
+45Y7M 20D/Male
+20-08-202611:10PN
+DATEITIME
+CLINICAL NOTESAND ADVICE
+ansfue 4Ffp.10 PRg
+INVESTIGA
+Flo
+HeBALC
+esr.
+Pismeot
+CEFIRIAXONE
+L0wb
+onpro
+URE
+@.
+RAZ020
+10-0
+CBCRAT
+PPTTPT
+todo
+Usa
+14-00
+plueralta
+AnalyusADA
+Spranolactune
+SOuy
+1
+Ciene
+Ciran
+-nnpnds
+Blood c
+ChestxnA
+ECHD
+dteredure/Medication/Immunization/Pain Management
+ne& Signatule of Doctor
+Nane & Signature af PatienvPatient Party",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T17:51:16.961503
+IND_0082,data/indian_domain/clean/IND_0082.jpg,"-575018.
+5585051
+Mr.ANAND
+39Y7M10D
+09-08-20263
+CLINICAL NOTES AND ADVICE
+CpSB
+INVE
+T
+SIP
+Deompnne aontotomy
+06:
+8.9
+Annwalfonr:d9
+Ges:ENTM3
+TC1
+PR.760
+ML:3
+Spo1001.on
+Tenp:Heorile
+U:
+C:0
+ScMVE50.F0
+Na
+T
+odes
+mlt ody
+1VFNS a 80m/h
+INJ XONE 2g1V
+MaNDAmy LNI
+1NJI
+CERKRROLYSIN JOWNIO
+ARAVON20m
+IN3PP204.59
+IYons fnIOpeec
+Name & Signature of Patient/Patient Party","-575018.
+5585051
+Mr.ANAND
+39Y7M10D
+09-08-20263
+CLINICAL NOTES AND ADVICE
+CpSB
+INVE
+T
+SIP
+Deompnne aontotomy
+06:
+8.9
+Annwalfonr:d9
+Ges:ENTM3
+TC1
+PR.760
+ML:3
+Spo1001.on
+Tenp:Heorile
+U:
+C:0
+ScMVE50.F0
+Na
+T
+odes
+mlt ody
+1VFNS a 80m/h
+INJ XONE 2g1V
+MaNDAmy LNI
+1NJI
+CERKRROLYSIN JOWNIO
+ARAVON20m
+IN3PP204.59
+IYons fnIOpeec
+Name & Signature of Patient/Patient Party","-575018.
+5585051
+Mr.ANAND
+39Y7M10D
+09-08-20263
+CLINICAL NOTES AND ADVICE
+CpSB
+INVE
+T
+SIP
+Deompnne aontotomy
+06:
+8.9
+Annwalfonr:d9
+Ges:ENTM3
+TC1
+PR.760
+ML:3
+Spo1001.on
+Tenp:Heorile
+U:
+C:0
+ScMVE50.F0
+Na
+T
+odes
+mlt ody
+1VFNS a 80m/h
+INJ XONE 2g1V
+MaNDAmy LNI
+1NJI
+CERKRROLYSIN JOWNIO
+ARAVON20m
+IN3PP204.59
+IYons fnIOpeec
+Name & Signature of Patient/Patient Party",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:51:19.642177
+IND_0083,data/indian_domain/clean/IND_0083.jpg,"ENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+ollege Hospital
+Accredited by NAAC with'AGrade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 16D/Female
+10-08-202612:43 AM
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+Adic
+Honito vite
+-
+3-CB8
+1-1-1-1
+D5
+Mecopenn
+1-
+DoX
+7.h.lapn
+D8ln.goca
+MOSS
+10-1
+1o.T.Twgoron
+Voom
+1.T.8Wcl
+dication/Immunization/F
+ure of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","ENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+ollege Hospital
+Accredited by NAAC with'AGrade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 16D/Female
+10-08-202612:43 AM
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+Adic
+Honito vite
+-
+3-CB8
+1-1-1-1
+D5
+Mecopenn
+1-
+DoX
+7.h.lapn
+D8ln.goca
+MOSS
+10-1
+1o.T.Twgoron
+Voom
+1.T.8Wcl
+dication/Immunization/F
+ure of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","ENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+ollege Hospital
+Accredited by NAAC with'AGrade
+University Road,Deralakatte,Mangalore-575 018.
+Ph.0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+Mrs.LAKSHMI
+63Y3M 16D/Female
+10-08-202612:43 AM
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+Adic
+Honito vite
+-
+3-CB8
+1-1-1-1
+D5
+Mecopenn
+1-
+DoX
+7.h.lapn
+D8ln.goca
+MOSS
+10-1
+1o.T.Twgoron
+Voom
+1.T.8Wcl
+dication/Immunization/F
+ure of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.83,2026-08-27T17:51:22.645322
+IND_0086,data/indian_domain/clean/IND_0086.jpg,"ECE
+FE COLLEOED
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+Dates
+GENERIC (BRAND)
+NURSE'SSIGNATURE&NAM
+Time
+Tirne
+CAP STORUAGOCO
+SAm
+DOSE
+ROUTE
+FREQUENCY
+KMCReg.No.6936
+wd8
+Professg.Bopt.of Cardiology
+CHANGENACTUALADMINISTRATION (FANY
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Time
+GENERIC (BRAND)
+Time
+Dee
+Date
+R.
+NEBLCOLD
+DOSE
+ROUTE
+FREQUENCY
+BAmpoja
+5
+Dr.Prashanth R.M.MO.OM (Cardiology
+KMCReg.No.68988
+Professorept.of Cardiology
+CHANGE NACTUAL ADMINISTRATION FANY
+te&
+MEDICATION NAME
+NURSE'SSIGNATURE &NAN
+me
+GENERIC (BRAND)
+Time
+DateDate Date
+191860500
+8Am
+ISOLARINE
+NE
+26
+DOSE
+ROUTE
+FREQUENCY
+2pm
+--
+Dr.Prashanth R.M.MD.DM (Cardiolgy
+KMC Reg.No.68988
+8pm
+whe-has
+ID","ECE
+FE COLLEOED
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+Dates
+GENERIC (BRAND)
+NURSE'SSIGNATURE&NAM
+Time
+Tirne
+CAP STORUAGOCO
+SAm
+DOSE
+ROUTE
+FREQUENCY
+KMCReg.No.6936
+wd8
+Professg.Bopt.of Cardiology
+CHANGENACTUALADMINISTRATION (FANY
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Time
+GENERIC (BRAND)
+Time
+Dee
+Date
+R.
+NEBLCOLD
+DOSE
+ROUTE
+FREQUENCY
+BAmpoja
+5
+Dr.Prashanth R.M.MO.OM (Cardiology
+KMCReg.No.68988
+Professorept.of Cardiology
+CHANGE NACTUAL ADMINISTRATION FANY
+te&
+MEDICATION NAME
+NURSE'SSIGNATURE &NAN
+me
+GENERIC (BRAND)
+Time
+DateDate Date
+191860500
+8Am
+ISOLARINE
+NE
+26
+DOSE
+ROUTE
+FREQUENCY
+2pm
+--
+Dr.Prashanth R.M.MD.DM (Cardiolgy
+KMC Reg.No.68988
+8pm
+whe-has
+ID","ECE
+FE COLLEOED
+DRUG ADMINISTRATION CHART
+MEDICATION NAME
+Dates
+GENERIC (BRAND)
+NURSE'SSIGNATURE&NAM
+Time
+Tirne
+CAP STORUAGOCO
+SAm
+DOSE
+ROUTE
+FREQUENCY
+KMCReg.No.6936
+wd8
+Professg.Bopt.of Cardiology
+CHANGENACTUALADMINISTRATION (FANY
+Date&
+MEDICATION NAME
+NURSE'SSIGNATURE&NAM
+Time
+GENERIC (BRAND)
+Time
+Dee
+Date
+R.
+NEBLCOLD
+DOSE
+ROUTE
+FREQUENCY
+BAmpoja
+5
+Dr.Prashanth R.M.MO.OM (Cardiology
+KMCReg.No.68988
+Professorept.of Cardiology
+CHANGE NACTUAL ADMINISTRATION FANY
+te&
+MEDICATION NAME
+NURSE'SSIGNATURE &NAN
+me
+GENERIC (BRAND)
+Time
+DateDate Date
+191860500
+8Am
+ISOLARINE
+NE
+26
+DOSE
+ROUTE
+FREQUENCY
+2pm
+--
+Dr.Prashanth R.M.MD.DM (Cardiolgy
+KMC Reg.No.68988
+8pm
+whe-has
+ID",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.87,2026-08-27T17:51:25.745251
+IND_0087,data/indian_domain/clean/IND_0087.jpg,"0824-2204668/2204669/2204670
+5592413/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.SUNILKUMA
+45Y 7M 20D/Ma
+20-08-202611:1
+ETIME
+CLINICAL NOTES AND ADVICE
+INVEST
+mp
+DCLD EpHetN.cqrade THeE eRoRE
+RooqrdopRt
+OTypeapM
+Adnice
+e
+shict fochnh
+GRBS11
+O
+nf bleody momifeo
+6
+tw.
+KAs1x4onugtv+fFr
+tuy.
+RA20 20nqivl0
+lw
+EmyseT 4nyl-vi00
+cication/Immunization/Pain Management.
+ro-af Doclor
+Name & Signature of PatienUPatient Party
+ntarpreler Name  Sign","0824-2204668/2204669/2204670
+5592413/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.SUNILKUMA
+45Y 7M 20D/Ma
+20-08-202611:1
+ETIME
+CLINICAL NOTES AND ADVICE
+INVEST
+mp
+DCLD EpHetN.cqrade THeE eRoRE
+RooqrdopRt
+OTypeapM
+Adnice
+e
+shict fochnh
+GRBS11
+O
+nf bleody momifeo
+6
+tw.
+KAs1x4onugtv+fFr
+tuy.
+RA20 20nqivl0
+lw
+EmyseT 4nyl-vi00
+cication/Immunization/Pain Management.
+ro-af Doclor
+Name & Signature of PatienUPatient Party
+ntarpreler Name  Sign","0824-2204668/2204669/2204670
+5592413/
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.SUNILKUMA
+45Y 7M 20D/Ma
+20-08-202611:1
+ETIME
+CLINICAL NOTES AND ADVICE
+INVEST
+mp
+DCLD EpHetN.cqrade THeE eRoRE
+RooqrdopRt
+OTypeapM
+Adnice
+e
+shict fochnh
+GRBS11
+O
+nf bleody momifeo
+6
+tw.
+KAs1x4onugtv+fFr
+tuy.
+RA20 20nqivl0
+lw
+EmyseT 4nyl-vi00
+cication/Immunization/Pain Management.
+ro-af Doclor
+Name & Signature of PatienUPatient Party
+ntarpreler Name  Sign",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.79,2026-08-27T17:51:28.173066
+IND_0089,data/indian_domain/clean/IND_0089.jpg,"YENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+DOCTOR'S RECORD & PROGRESS NOTES
+5593079/M23613
+Mr.U MANJA NAIK
+47Y/Male
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+22-018-20261:27PM
+222
+y91B-Sugey
+(ATD)
+2TaDCHyMORALFORTE DSI-11
+3Tab.PAN y0mg
+1-0-0
+yTaD.CALPOL-T1-1-.
+5.MR) pelvis
+Clilo O kin
+mne Pebi
+K
+Se","YENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+DOCTOR'S RECORD & PROGRESS NOTES
+5593079/M23613
+Mr.U MANJA NAIK
+47Y/Male
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+22-018-20261:27PM
+222
+y91B-Sugey
+(ATD)
+2TaDCHyMORALFORTE DSI-11
+3Tab.PAN y0mg
+1-0-0
+yTaD.CALPOL-T1-1-.
+5.MR) pelvis
+Clilo O kin
+mne Pebi
+K
+Se","YENEPOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University RoadDeralakatteMangalore-575 018.
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+DOCTOR'S RECORD & PROGRESS NOTES
+5593079/M23613
+Mr.U MANJA NAIK
+47Y/Male
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+22-018-20261:27PM
+222
+y91B-Sugey
+(ATD)
+2TaDCHyMORALFORTE DSI-11
+3Tab.PAN y0mg
+1-0-0
+yTaD.CALPOL-T1-1-.
+5.MR) pelvis
+Clilo O kin
+mne Pebi
+K
+Se",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.86,2026-08-27T17:51:30.911324
+IND_0090,data/indian_domain/clean/IND_0090.jpg,"IMCH/F
+versity)Recognised Under Sec.3(A of the UGC Act.1956.
+AAC with A+'Grade.
+are Unit Chart
+Male
+Date5/26Day inCUD1yUHIDNo5502939Blood Group
+ay:
+DiagnosisCKnsy wkPost Op.Diagnosis
+Time
+Doctor's Order
+Dis
+qm112m-12pm
+D12
+oomq1v
+4m
+DALNOD
+4omy
+IV
+EmESET
+4mq
+IV
+sos)
+40000 slc
+smp
+HyDRocoeT
+somqlv
+108
+TAB
+NABRAD
+Smuq
+141
+Sm-Spm
+TAB
+FEBUGET
+A0mq
+1-00
+m
+TAB
+ELOSPRIN
+Av
+#5140
+Sp
+TAB
+HRE
+00
+TAB
+MUCINAC
+600mq
+1-01
+-tpr
+OR
+TAB
+BENADON
+400q
+0-y2-pm
+NEB
+yRAVENT
+Sm--sp
+NEB
+BUDECORT
+#em-7pm
+Frequency of Recordings
+1011
+12
+12
+None
+To pain
+2
+To Speech
+3
+Spontaneousiy
+None
+Best
+Incornprehensibie sounds
+verbat
+Inappropriate words
+ssponse
+Confused
+Onented
+None
+GTttal
+Best
+Etsnsion ta pain
+motor
+Fexion to pain
+Esponse
+Withdrawal response
+Localizes pain
+Obey commands
+Total Scom
+RIGHT
+Size
+Reacton
+LEFT
+Suze
+a
+Reaction
+FeodsORAL
+Kcal 
+AnalgesiaFenta
+Paracetemol
+Proteins
+HT
+Ulcer propl+/-","IMCH/F
+versity)Recognised Under Sec.3(A of the UGC Act.1956.
+AAC with A+'Grade.
+are Unit Chart
+Male
+Date5/26Day inCUD1yUHIDNo5502939Blood Group
+ay:
+DiagnosisCKnsy wkPost Op.Diagnosis
+Time
+Doctor's Order
+Dis
+qm112m-12pm
+D12
+oomq1v
+4m
+DALNOD
+4omy
+IV
+EmESET
+4mq
+IV
+sos)
+40000 slc
+smp
+HyDRocoeT
+somqlv
+108
+TAB
+NABRAD
+Smuq
+141
+Sm-Spm
+TAB
+FEBUGET
+A0mq
+1-00
+m
+TAB
+ELOSPRIN
+Av
+#5140
+Sp
+TAB
+HRE
+00
+TAB
+MUCINAC
+600mq
+1-01
+-tpr
+OR
+TAB
+BENADON
+400q
+0-y2-pm
+NEB
+yRAVENT
+Sm--sp
+NEB
+BUDECORT
+#em-7pm
+Frequency of Recordings
+1011
+12
+12
+None
+To pain
+2
+To Speech
+3
+Spontaneousiy
+None
+Best
+Incornprehensibie sounds
+verbat
+Inappropriate words
+ssponse
+Confused
+Onented
+None
+GTttal
+Best
+Etsnsion ta pain
+motor
+Fexion to pain
+Esponse
+Withdrawal response
+Localizes pain
+Obey commands
+Total Scom
+RIGHT
+Size
+Reacton
+LEFT
+Suze
+a
+Reaction
+FeodsORAL
+Kcal 
+AnalgesiaFenta
+Paracetemol
+Proteins
+HT
+Ulcer propl+/-","IMCH/F
+versity)Recognised Under Sec.3(A of the UGC Act.1956.
+AAC with A+'Grade.
+are Unit Chart
+Male
+Date5/26Day inCUD1yUHIDNo5502939Blood Group
+ay:
+DiagnosisCKnsy wkPost Op.Diagnosis
+Time
+Doctor's Order
+Dis
+qm112m-12pm
+D12
+oomq1v
+4m
+DALNOD
+4omy
+IV
+EmESET
+4mq
+IV
+sos)
+40000 slc
+smp
+HyDRocoeT
+somqlv
+108
+TAB
+NABRAD
+Smuq
+141
+Sm-Spm
+TAB
+FEBUGET
+A0mq
+1-00
+m
+TAB
+ELOSPRIN
+Av
+#5140
+Sp
+TAB
+HRE
+00
+TAB
+MUCINAC
+600mq
+1-01
+-tpr
+OR
+TAB
+BENADON
+400q
+0-y2-pm
+NEB
+yRAVENT
+Sm--sp
+NEB
+BUDECORT
+#em-7pm
+Frequency of Recordings
+1011
+12
+12
+None
+To pain
+2
+To Speech
+3
+Spontaneousiy
+None
+Best
+Incornprehensibie sounds
+verbat
+Inappropriate words
+ssponse
+Confused
+Onented
+None
+GTttal
+Best
+Etsnsion ta pain
+motor
+Fexion to pain
+Esponse
+Withdrawal response
+Localizes pain
+Obey commands
+Total Scom
+RIGHT
+Size
+Reacton
+LEFT
+Suze
+a
+Reaction
+FeodsORAL
+Kcal 
+AnalgesiaFenta
+Paracetemol
+Proteins
+HT
+Ulcer propl+/-",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T17:51:35.461489
+IND_0091,data/indian_domain/clean/IND_0091.jpg,"Accredned by NAAC wthA+ Grade
+DRUG ADMI
+Date&
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Ti
+lnj
+TRAMADOL
+8
+DOSE
+ROUTE
+FREQUENCY
+50mqin
+100W NS
+iv
+Dr.VIJETH B.RAI
+Reg85765
+Associale ProfessorGeneral Surgery
+DOCTOR'SRAyITUECREGISTBATIONNO
+To
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Tin
+224426
+lni
+EEMEST
+DOSE
+ROUTE
+FREQUENCY
+4ma
+IV
+SOS
+Dr.
+THB.RAI
+F
+85765
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+Time
+MEDICATIONNAME
+GENERIC (BRAND)
+Time","Accredned by NAAC wthA+ Grade
+DRUG ADMI
+Date&
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Ti
+lnj
+TRAMADOL
+8
+DOSE
+ROUTE
+FREQUENCY
+50mqin
+100W NS
+iv
+Dr.VIJETH B.RAI
+Reg85765
+Associale ProfessorGeneral Surgery
+DOCTOR'SRAyITUECREGISTBATIONNO
+To
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Tin
+224426
+lni
+EEMEST
+DOSE
+ROUTE
+FREQUENCY
+4ma
+IV
+SOS
+Dr.
+THB.RAI
+F
+85765
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+Time
+MEDICATIONNAME
+GENERIC (BRAND)
+Time","Accredned by NAAC wthA+ Grade
+DRUG ADMI
+Date&
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Ti
+lnj
+TRAMADOL
+8
+DOSE
+ROUTE
+FREQUENCY
+50mqin
+100W NS
+iv
+Dr.VIJETH B.RAI
+Reg85765
+Associale ProfessorGeneral Surgery
+DOCTOR'SRAyITUECREGISTBATIONNO
+To
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+MEDICATION NAME
+Time
+GENERIC (BRAND)
+Tin
+224426
+lni
+EEMEST
+DOSE
+ROUTE
+FREQUENCY
+4ma
+IV
+SOS
+Dr.
+THB.RAI
+F
+85765
+CHANGE IN ACTUAL ADMINISTRATION (IF ANY)
+Date &
+Time
+MEDICATIONNAME
+GENERIC (BRAND)
+Time",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T17:51:38.211670
+IND_0093,data/indian_domain/clean/IND_0093.jpg,"YMCH/
+PH.0824-2204658/2204669/2204670
+NC Esbel Hore
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+DATE/TME
+6T.DytRpWs10sony1-
+T.poxoL4oong-
+10F.CyRA-D200
+1 Bp moni 4 wly
+13 plan o addTvAnhohs
+ayln ront
+HBAcRBs chetxray
+epnncfc.Glc.AFB
+Dr.Muhammed Hafeez Ulla
+Reg.No.139361
+Yenepoya Medicdi College Hospital
+e & Signature of Doctor
+Name &Signature or Patient/Patient Party
+Interpreter Name &S","YMCH/
+PH.0824-2204658/2204669/2204670
+NC Esbel Hore
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+DATE/TME
+6T.DytRpWs10sony1-
+T.poxoL4oong-
+10F.CyRA-D200
+1 Bp moni 4 wly
+13 plan o addTvAnhohs
+ayln ront
+HBAcRBs chetxray
+epnncfc.Glc.AFB
+Dr.Muhammed Hafeez Ulla
+Reg.No.139361
+Yenepoya Medicdi College Hospital
+e & Signature of Doctor
+Name &Signature or Patient/Patient Party
+Interpreter Name &S","YMCH/
+PH.0824-2204658/2204669/2204670
+NC Esbel Hore
+DOCTOR'S RECORD & PROGRESS NOTES
+CLINICAL NOTESANDADVICEE
+INVESTIGATIONS
+DATE/TME
+6T.DytRpWs10sony1-
+T.poxoL4oong-
+10F.CyRA-D200
+1 Bp moni 4 wly
+13 plan o addTvAnhohs
+ayln ront
+HBAcRBs chetxray
+epnncfc.Glc.AFB
+Dr.Muhammed Hafeez Ulla
+Reg.No.139361
+Yenepoya Medicdi College Hospital
+e & Signature of Doctor
+Name &Signature or Patient/Patient Party
+Interpreter Name &S",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:51:40.521901
+IND_0094,data/indian_domain/clean/IND_0094.jpg,"RECORD &PROGRESSNOTES
+DATE/TIME
+CLINICALNOTES ANDADVICE
+Cls Caudlyyor tmee
+2/81e
+Bap7AC-NSTm
+Atice:
+Ta FCOSARINSny1-
+CA901
+bSTRAyo 0
+9CEKANE6S1
+91396/
+SClidde nedcelit
+Record (lf Applicable):At admission relating to Care Plan/Care Plan
+rocedure
+MedicaipkmBcgyent
+FSCAI..KMC93803
+Assoc.Professor,Cardiology","RECORD &PROGRESSNOTES
+DATE/TIME
+CLINICALNOTES ANDADVICE
+Cls Caudlyyor tmee
+2/81e
+Bap7AC-NSTm
+Atice:
+Ta FCOSARINSny1-
+CA901
+bSTRAyo 0
+9CEKANE6S1
+91396/
+SClidde nedcelit
+Record (lf Applicable):At admission relating to Care Plan/Care Plan
+rocedure
+MedicaipkmBcgyent
+FSCAI..KMC93803
+Assoc.Professor,Cardiology","RECORD &PROGRESSNOTES
+DATE/TIME
+CLINICALNOTES ANDADVICE
+Cls Caudlyyor tmee
+2/81e
+Bap7AC-NSTm
+Atice:
+Ta FCOSARINSny1-
+CA901
+bSTRAyo 0
+9CEKANE6S1
+91396/
+SClidde nedcelit
+Record (lf Applicable):At admission relating to Care Plan/Care Plan
+rocedure
+MedicaipkmBcgyent
+FSCAI..KMC93803
+Assoc.Professor,Cardiology",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:51:43.083712
+IND_0095,data/indian_domain/clean/IND_0095.jpg,"Hhoate
+EGE HOSPITAL
+University Road,Deralakatte,Mangalore-575 018.
+YMCH/MR/011.1
+Ph.:0824-2204668/2204669/2204670
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+Place Label Here
+E/TIME
+CLINICAL NOTES AND ADVICE
+RS B|c Ar nmy 
+INVESTIGATIONS
+erepis +  wng
+Rred
+ccasuin) nchi
+eyv-mo
+PRI con non dis lende
+beupcumnd soy
+seuere symhomohcHyponahemie
+mpu
+10 charmo
+0gny.Xone 1g 1v 11 D3
+101D3
+9ry.
+Doxy lo0my
+92ry  Pan yomy
+100","Hhoate
+EGE HOSPITAL
+University Road,Deralakatte,Mangalore-575 018.
+YMCH/MR/011.1
+Ph.:0824-2204668/2204669/2204670
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+Place Label Here
+E/TIME
+CLINICAL NOTES AND ADVICE
+RS B|c Ar nmy 
+INVESTIGATIONS
+erepis +  wng
+Rred
+ccasuin) nchi
+eyv-mo
+PRI con non dis lende
+beupcumnd soy
+seuere symhomohcHyponahemie
+mpu
+10 charmo
+0gny.Xone 1g 1v 11 D3
+101D3
+9ry.
+Doxy lo0my
+92ry  Pan yomy
+100","Hhoate
+EGE HOSPITAL
+University Road,Deralakatte,Mangalore-575 018.
+YMCH/MR/011.1
+Ph.:0824-2204668/2204669/2204670
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+Place Label Here
+E/TIME
+CLINICAL NOTES AND ADVICE
+RS B|c Ar nmy 
+INVESTIGATIONS
+erepis +  wng
+Rred
+ccasuin) nchi
+eyv-mo
+PRI con non dis lende
+beupcumnd soy
+seuere symhomohcHyponahemie
+mpu
+10 charmo
+0gny.Xone 1g 1v 11 D3
+101D3
+9ry.
+Doxy lo0my
+92ry  Pan yomy
+100",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:51:46.192333
+IND_0096,data/indian_domain/clean/IND_0096.jpg,"04670
+Place Lab
+CLINICAL NOTESANDADVICE
+DATE/TIME
+W
+Adm
+O Momt ViLl
+O gm uy
+NJA1-11
+N Jwl 111
+11N
+Ly-0-1-
+D
+1Pipza25qm1-1-1","04670
+Place Lab
+CLINICAL NOTESANDADVICE
+DATE/TIME
+W
+Adm
+O Momt ViLl
+O gm uy
+NJA1-11
+N Jwl 111
+11N
+Ly-0-1-
+D
+1Pipza25qm1-1-1","04670
+Place Lab
+CLINICAL NOTESANDADVICE
+DATE/TIME
+W
+Adm
+O Momt ViLl
+O gm uy
+NJA1-11
+N Jwl 111
+11N
+Ly-0-1-
+D
+1Pipza25qm1-1-1",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.72,2026-08-27T17:51:48.620329
+IND_0098,data/indian_domain/clean/IND_0098.jpg,"to be University) Recognised Under Sec.3(A) of the UGC Act.1956.)
+ited by NAAC with A+'Grade,
+e Care Unit Chart
+emaleTeDate:szDay in ICuDf
+Blood Group
+UHIDNO.:5S8504D
+t OP Day
+Diagnosis:
+Post Op.Diagnosis
+7 am
+Time
+Doctor's Order
+Dy
+Syp
+8q1-113cm11am7
+JNJ ORTinwnoy
+10np1-0080n
+De
+Tig.eoyclin
+100mg1-0-1acuapn
+008.cy
+Tob-fobc acrl
+Song
+nford
+D6
+Fluconenoge
+coomq
+090u7Rm
+Tah00
+coomy
+wf8m80
+C
+Lomy
+0101
+fRm
+-R
+Rhelcal
+S0omg
+m800
+10omey
+15mg
+C
+1008
+nebBudocont.
+epTay
+Frequency of Recordings
+AM
+Noor
+None
+8
+G
+9
+0
+12
+2
+3
+4
+5
+Eyes
+6
+To pain
+8
+10
+11
+2
+open
+To Speech
+3
+Spontaneously
+4
+None
+W
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+C
+response
+Confused
+4
+Oriented
+5
+None
+V
+G.Total
+1
+Extension to pain
+Best
+2
+Flexion to pain
+motor
+response
+Withdrawal response
+3
+4
+Localizes pain
+Obey commands
+5
+Total Score
+6
+RIGHT
+sae
+Reaction
+2
+9
+Size
+LEFT
+L
+Reaction
+Feeds:ORAL
+Kcal
+RT
+Protein","to be University) Recognised Under Sec.3(A) of the UGC Act.1956.)
+ited by NAAC with A+'Grade,
+e Care Unit Chart
+emaleTeDate:szDay in ICuDf
+Blood Group
+UHIDNO.:5S8504D
+t OP Day
+Diagnosis:
+Post Op.Diagnosis
+7 am
+Time
+Doctor's Order
+Dy
+Syp
+8q1-113cm11am7
+JNJ ORTinwnoy
+10np1-0080n
+De
+Tig.eoyclin
+100mg1-0-1acuapn
+008.cy
+Tob-fobc acrl
+Song
+nford
+D6
+Fluconenoge
+coomq
+090u7Rm
+Tah00
+coomy
+wf8m80
+C
+Lomy
+0101
+fRm
+-R
+Rhelcal
+S0omg
+m800
+10omey
+15mg
+C
+1008
+nebBudocont.
+epTay
+Frequency of Recordings
+AM
+Noor
+None
+8
+G
+9
+0
+12
+2
+3
+4
+5
+Eyes
+6
+To pain
+8
+10
+11
+2
+open
+To Speech
+3
+Spontaneously
+4
+None
+W
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+C
+response
+Confused
+4
+Oriented
+5
+None
+V
+G.Total
+1
+Extension to pain
+Best
+2
+Flexion to pain
+motor
+response
+Withdrawal response
+3
+4
+Localizes pain
+Obey commands
+5
+Total Score
+6
+RIGHT
+sae
+Reaction
+2
+9
+Size
+LEFT
+L
+Reaction
+Feeds:ORAL
+Kcal
+RT
+Protein","to be University) Recognised Under Sec.3(A) of the UGC Act.1956.)
+ited by NAAC with A+'Grade,
+e Care Unit Chart
+emaleTeDate:szDay in ICuDf
+Blood Group
+UHIDNO.:5S8504D
+t OP Day
+Diagnosis:
+Post Op.Diagnosis
+7 am
+Time
+Doctor's Order
+Dy
+Syp
+8q1-113cm11am7
+JNJ ORTinwnoy
+10np1-0080n
+De
+Tig.eoyclin
+100mg1-0-1acuapn
+008.cy
+Tob-fobc acrl
+Song
+nford
+D6
+Fluconenoge
+coomq
+090u7Rm
+Tah00
+coomy
+wf8m80
+C
+Lomy
+0101
+fRm
+-R
+Rhelcal
+S0omg
+m800
+10omey
+15mg
+C
+1008
+nebBudocont.
+epTay
+Frequency of Recordings
+AM
+Noor
+None
+8
+G
+9
+0
+12
+2
+3
+4
+5
+Eyes
+6
+To pain
+8
+10
+11
+2
+open
+To Speech
+3
+Spontaneously
+4
+None
+W
+Best
+Incomprehensible sounds
+verbal
+Inappropriate words
+C
+response
+Confused
+4
+Oriented
+5
+None
+V
+G.Total
+1
+Extension to pain
+Best
+2
+Flexion to pain
+motor
+response
+Withdrawal response
+3
+4
+Localizes pain
+Obey commands
+5
+Total Score
+6
+RIGHT
+sae
+Reaction
+2
+9
+Size
+LEFT
+L
+Reaction
+Feeds:ORAL
+Kcal
+RT
+Protein",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.85,2026-08-27T17:51:52.961503
+IND_0099,data/indian_domain/clean/IND_0099.jpg,"YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+YENEPOYA
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place LabalL
+4998761/M23604
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.RAZAK
+66Y7M 21D/Male
+22-08-20.612:51PM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+DATE/TIME
+ys|B-gey
+22/8/26
+1.TaDRABIZACT ZOm
+1-0-)
+1-1-
+2.TaDCALPOL-T","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+YENEPOYA
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place LabalL
+4998761/M23604
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.RAZAK
+66Y7M 21D/Male
+22-08-20.612:51PM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+DATE/TIME
+ys|B-gey
+22/8/26
+1.TaDRABIZACT ZOm
+1-0-)
+1-1-
+2.TaDCALPOL-T","YENEPOYA MEDICAL COLLEGE HOSPITAL
+YMCH/MR/011
+YENEPOYA
+Medical
+College Hospital
+Accredited by NAAC with A+Grade
+University Road,Deralakatte,Mangalore-575 018
+Ph.:0824-2204668/2204669/2204670
+Place LabalL
+4998761/M23604
+DOCTOR'S RECORD & PROGRESS NOTES
+Mr.RAZAK
+66Y7M 21D/Male
+22-08-20.612:51PM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+DATE/TIME
+ys|B-gey
+22/8/26
+1.TaDRABIZACT ZOm
+1-0-)
+1-1-
+2.TaDCALPOL-T",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.91,2026-08-27T17:51:56.001043
+IND_0101,data/indian_domain/clean/IND_0101.jpg,"poeneefC
+Dchestpanxaday
+aoabde Diaphai
+HTN
+sp Renclanplnnt Recepient (olpor)
+3.Reconciliation of Medications
+Medicine
+Dose Frequency
+Mec
+1CepTAKFA R.smp
+ds8fo
+T.N
+3TM0fETyLS360
+4m0fc4180T
+4.Nutritional Screening","poeneefC
+Dchestpanxaday
+aoabde Diaphai
+HTN
+sp Renclanplnnt Recepient (olpor)
+3.Reconciliation of Medications
+Medicine
+Dose Frequency
+Mec
+1CepTAKFA R.smp
+ds8fo
+T.N
+3TM0fETyLS360
+4m0fc4180T
+4.Nutritional Screening","poeneefC
+Dchestpanxaday
+aoabde Diaphai
+HTN
+sp Renclanplnnt Recepient (olpor)
+3.Reconciliation of Medications
+Medicine
+Dose Frequency
+Mec
+1CepTAKFA R.smp
+ds8fo
+T.N
+3TM0fETyLS360
+4m0fc4180T
+4.Nutritional Screening",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:51:57.844263
+IND_0103,data/indian_domain/clean/IND_0103.jpg,"Esophogeak
+DATE/TIME
+C
+Imp
+T
+Hepatien
+Decompentatel choniw lur Duseure
+CReyC.
+meNa-80.
+plan
+Mondtr vitals
+yCondon catneten
+0-Chmtiy
+CRBS1111
+RIPACUT SSO
+Krema stal
+rocedure/Medication/Immunization /Pain Management
+Name & Signature of Doctor
+Name & Signature ofPatienvPatient Party
+Interprele","Esophogeak
+DATE/TIME
+C
+Imp
+T
+Hepatien
+Decompentatel choniw lur Duseure
+CReyC.
+meNa-80.
+plan
+Mondtr vitals
+yCondon catneten
+0-Chmtiy
+CRBS1111
+RIPACUT SSO
+Krema stal
+rocedure/Medication/Immunization /Pain Management
+Name & Signature of Doctor
+Name & Signature ofPatienvPatient Party
+Interprele","Esophogeak
+DATE/TIME
+C
+Imp
+T
+Hepatien
+Decompentatel choniw lur Duseure
+CReyC.
+meNa-80.
+plan
+Mondtr vitals
+yCondon catneten
+0-Chmtiy
+CRBS1111
+RIPACUT SSO
+Krema stal
+rocedure/Medication/Immunization /Pain Management
+Name & Signature of Doctor
+Name & Signature ofPatienvPatient Party
+Interprele",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:51:59.753977
+IND_0104,data/indian_domain/clean/IND_0104.jpg,"PROGRESS NOTES
+5585051/M
+Mr.ANANDA
+ITIME
+CLINICAL NOTES AND ADVICE
+39Y 7M 9D/Mal
+09-08-20263:19
+26
+CsB Nenoswguw
+INVESTI
+2f
+hematoona evawation.
+)
+(0
+9
+BP070
+GCS.EUM3
+Tc
+DIG2
+PR:70m
+Spo21001.onscuv
+V33
+lenp:Aekle
+C:08
+Adv,
+N44
+K39
+NPO te t d
+114
+1VFN580mn
+INJ XON 2e
+1NJ PAN 40 IV H
+NJ Pclgi
+ N
+1NJ ARAVON 2IVY
+1CN
+SA
+Signature of Doctor
+Name & Signature of Patient/Patient Party","PROGRESS NOTES
+5585051/M
+Mr.ANANDA
+ITIME
+CLINICAL NOTES AND ADVICE
+39Y 7M 9D/Mal
+09-08-20263:19
+26
+CsB Nenoswguw
+INVESTI
+2f
+hematoona evawation.
+)
+(0
+9
+BP070
+GCS.EUM3
+Tc
+DIG2
+PR:70m
+Spo21001.onscuv
+V33
+lenp:Aekle
+C:08
+Adv,
+N44
+K39
+NPO te t d
+114
+1VFN580mn
+INJ XON 2e
+1NJ PAN 40 IV H
+NJ Pclgi
+ N
+1NJ ARAVON 2IVY
+1CN
+SA
+Signature of Doctor
+Name & Signature of Patient/Patient Party","PROGRESS NOTES
+5585051/M
+Mr.ANANDA
+ITIME
+CLINICAL NOTES AND ADVICE
+39Y 7M 9D/Mal
+09-08-20263:19
+26
+CsB Nenoswguw
+INVESTI
+2f
+hematoona evawation.
+)
+(0
+9
+BP070
+GCS.EUM3
+Tc
+DIG2
+PR:70m
+Spo21001.onscuv
+V33
+lenp:Aekle
+C:08
+Adv,
+N44
+K39
+NPO te t d
+114
+1VFN580mn
+INJ XON 2e
+1NJ PAN 40 IV H
+NJ Pclgi
+ N
+1NJ ARAVON 2IVY
+1CN
+SA
+Signature of Doctor
+Name & Signature of Patient/Patient Party",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:52:02.197156
+IND_0106,data/indian_domain/clean/IND_0106.jpg,"E/TIME
+28/2c
+cSB Med
+Sorn
+Cae Heiewed
+ptconcious
+Watli h ne FD
+ds m
+Hatan.
+yOOUL
+TaLAmos 5g
+Good wine
+T.BCOSPIRIN+CLOPIDOREL+ATORA
+No seizwr
+OE:
+Bp:11070mmg
+ScoRin gOtD(s|ub) 1.
+Teb
+PR94bpm.
+PA1-B/
+13b0ds
+Tog.
+30
+CUSSS27Up
+No mumi
+CNS EyUSMC.
+Tone  i dll
+poweR
+10
+yls
+3
+yis
+L
+FLpTSHTOo
+plantau:B|fle
+OADSNDS
+refoee
+RSB| Rhonchi 
+Peghird
+unselling Record (lf Applicable:At admiss
+0
+ation/immunizaion /Pan Man","E/TIME
+28/2c
+cSB Med
+Sorn
+Cae Heiewed
+ptconcious
+Watli h ne FD
+ds m
+Hatan.
+yOOUL
+TaLAmos 5g
+Good wine
+T.BCOSPIRIN+CLOPIDOREL+ATORA
+No seizwr
+OE:
+Bp:11070mmg
+ScoRin gOtD(s|ub) 1.
+Teb
+PR94bpm.
+PA1-B/
+13b0ds
+Tog.
+30
+CUSSS27Up
+No mumi
+CNS EyUSMC.
+Tone  i dll
+poweR
+10
+yls
+3
+yis
+L
+FLpTSHTOo
+plantau:B|fle
+OADSNDS
+refoee
+RSB| Rhonchi 
+Peghird
+unselling Record (lf Applicable:At admiss
+0
+ation/immunizaion /Pan Man","E/TIME
+28/2c
+cSB Med
+Sorn
+Cae Heiewed
+ptconcious
+Watli h ne FD
+ds m
+Hatan.
+yOOUL
+TaLAmos 5g
+Good wine
+T.BCOSPIRIN+CLOPIDOREL+ATORA
+No seizwr
+OE:
+Bp:11070mmg
+ScoRin gOtD(s|ub) 1.
+Teb
+PR94bpm.
+PA1-B/
+13b0ds
+Tog.
+30
+CUSSS27Up
+No mumi
+CNS EyUSMC.
+Tone  i dll
+poweR
+10
+yls
+3
+yis
+L
+FLpTSHTOo
+plantau:B|fle
+OADSNDS
+refoee
+RSB| Rhonchi 
+Peghird
+unselling Record (lf Applicable:At admiss
+0
+ation/immunizaion /Pan Man",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.73,2026-08-27T17:52:05.747878
+IND_0107,data/indian_domain/clean/IND_0107.jpg,"YENEPOYA MEDICAL COLLEGE
+YENEPOYA IAT
+Medical
+oljege Hospital
+University Road.Deralakatte.Mangalore-575 018
+Ph.0824-2204668/2204669/2204670
+eoTod-U3
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICE
+Adwis:
+moniler wts
+y Charig
+1
+By Xone xgiv sn ffh9
+Cry.Doxy 1oomg
+Ce
+9NEB
+Budewst1o
+8nynydrocoot Jomy
+coniu 3sF16m
+S/e
+6n
+hy u dorp ses coyeyng
+Resp dnten
+10 snd muesbgy
+6m 8.
+DP
+-TILAC
+General Medicine
+Callege Hospital","YENEPOYA MEDICAL COLLEGE
+YENEPOYA IAT
+Medical
+oljege Hospital
+University Road.Deralakatte.Mangalore-575 018
+Ph.0824-2204668/2204669/2204670
+eoTod-U3
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICE
+Adwis:
+moniler wts
+y Charig
+1
+By Xone xgiv sn ffh9
+Cry.Doxy 1oomg
+Ce
+9NEB
+Budewst1o
+8nynydrocoot Jomy
+coniu 3sF16m
+S/e
+6n
+hy u dorp ses coyeyng
+Resp dnten
+10 snd muesbgy
+6m 8.
+DP
+-TILAC
+General Medicine
+Callege Hospital","YENEPOYA MEDICAL COLLEGE
+YENEPOYA IAT
+Medical
+oljege Hospital
+University Road.Deralakatte.Mangalore-575 018
+Ph.0824-2204668/2204669/2204670
+eoTod-U3
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIONS
+DATE/TIME
+CLINICALNOTESANDADVICE
+Adwis:
+moniler wts
+y Charig
+1
+By Xone xgiv sn ffh9
+Cry.Doxy 1oomg
+Ce
+9NEB
+Budewst1o
+8nynydrocoot Jomy
+coniu 3sF16m
+S/e
+6n
+hy u dorp ses coyeyng
+Resp dnten
+10 snd muesbgy
+6m 8.
+DP
+-TILAC
+General Medicine
+Callege Hospital",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.77,2026-08-27T17:52:08.334135
+IND_0109,data/indian_domain/clean/IND_0109.jpg,"lace Label
+Ph.0824-2204668/2204669/2204670
+INVES
+CLINICALNOTESANDADVICE
+kept
+ag a OdNe
+98nj
+100ms12 D3
+enj.
+1D2
+Bnj.
+Hyplnocort somg
+ht6
+pan yomg
+m
+D0xouN u00mg
+m8
+AD
+m
+TZD
+10
+C.AB
+IVABnO
+smy
+ouf
+cmicudim
+Do/ULegou
+9
+NEB
+Ipruent11
+NEB
+Buolecost 1
+plon ugrsury
+OIVF
+GGe
+Me
+Phn 10 PRBc tonsfusD
+Dma
+rgeubae poprenn
+HReT Thorax
+)Plan","lace Label
+Ph.0824-2204668/2204669/2204670
+INVES
+CLINICALNOTESANDADVICE
+kept
+ag a OdNe
+98nj
+100ms12 D3
+enj.
+1D2
+Bnj.
+Hyplnocort somg
+ht6
+pan yomg
+m
+D0xouN u00mg
+m8
+AD
+m
+TZD
+10
+C.AB
+IVABnO
+smy
+ouf
+cmicudim
+Do/ULegou
+9
+NEB
+Ipruent11
+NEB
+Buolecost 1
+plon ugrsury
+OIVF
+GGe
+Me
+Phn 10 PRBc tonsfusD
+Dma
+rgeubae poprenn
+HReT Thorax
+)Plan","lace Label
+Ph.0824-2204668/2204669/2204670
+INVES
+CLINICALNOTESANDADVICE
+kept
+ag a OdNe
+98nj
+100ms12 D3
+enj.
+1D2
+Bnj.
+Hyplnocort somg
+ht6
+pan yomg
+m
+D0xouN u00mg
+m8
+AD
+m
+TZD
+10
+C.AB
+IVABnO
+smy
+ouf
+cmicudim
+Do/ULegou
+9
+NEB
+Ipruent11
+NEB
+Buolecost 1
+plon ugrsury
+OIVF
+GGe
+Me
+Phn 10 PRBc tonsfusD
+Dma
+rgeubae poprenn
+HReT Thorax
+)Plan",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.76,2026-08-27T17:52:17.097807
+IND_0110,data/indian_domain/clean/IND_0110.jpg,"YENENOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+College Hospita
+University Road.DeralakatteMangalore-575 018
+Ph0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y 3M 16D/Female
+10-08-202612:43AM
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+LNeb
+Ipravent & Budecot
+Neb
+praven+1.
+8+9+
+N
+50mp
+KoorMt
+Spaech
+Neuolory
+Phyiotheiopy
+SAmmne
+CPK
+tomorow'
+r.SANKALAIMANI
+Reg
+1167KTK
+ssistaroteDor Generel Medicino
+Medical College
+ounselling Record (lf Applicable : At adm ssion relating to Care Plan/Care Plan Changes / Before &After Surgery o
+rocedure/Medication/immunzation/PainManagement
+Name & Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","YENENOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+College Hospita
+University Road.DeralakatteMangalore-575 018
+Ph0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y 3M 16D/Female
+10-08-202612:43AM
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+LNeb
+Ipravent & Budecot
+Neb
+praven+1.
+8+9+
+N
+50mp
+KoorMt
+Spaech
+Neuolory
+Phyiotheiopy
+SAmmne
+CPK
+tomorow'
+r.SANKALAIMANI
+Reg
+1167KTK
+ssistaroteDor Generel Medicino
+Medical College
+ounselling Record (lf Applicable : At adm ssion relating to Care Plan/Care Plan Changes / Before &After Surgery o
+rocedure/Medication/immunzation/PainManagement
+Name & Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","YENENOYA
+YENEPOYA MEDICAL COLLEGE HOSPITAL
+Medical
+YMCH/MR/011.2
+College Hospita
+University Road.DeralakatteMangalore-575 018
+Ph0824-2204668/2204669/2204670
+STEPDOWN ICU
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y 3M 16D/Female
+10-08-202612:43AM
+DATE/TIME
+CLINICAL NOTESAND ADVICE
+INVESTIGATIONS
+LNeb
+Ipravent & Budecot
+Neb
+praven+1.
+8+9+
+N
+50mp
+KoorMt
+Spaech
+Neuolory
+Phyiotheiopy
+SAmmne
+CPK
+tomorow'
+r.SANKALAIMANI
+Reg
+1167KTK
+ssistaroteDor Generel Medicino
+Medical College
+ounselling Record (lf Applicable : At adm ssion relating to Care Plan/Care Plan Changes / Before &After Surgery o
+rocedure/Medication/immunzation/PainManagement
+Name & Signature of Doctor
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.88,2026-08-27T17:52:21.226886
+IND_0111,data/indian_domain/clean/IND_0111.jpg,"Last Meal :
+AfWnoon
+Medication:
++yDRO CHCORIDE
+ALE
+TABMETFORMIN
+AND
+GLIMEPIRIDE
+Past Medical/Surgical History
+klclo
+songxwd
+cwm
+melicoton","Last Meal :
+AfWnoon
+Medication:
++yDRO CHCORIDE
+ALE
+TABMETFORMIN
+AND
+GLIMEPIRIDE
+Past Medical/Surgical History
+klclo
+songxwd
+cwm
+melicoton","Last Meal :
+AfWnoon
+Medication:
++yDRO CHCORIDE
+ALE
+TABMETFORMIN
+AND
+GLIMEPIRIDE
+Past Medical/Surgical History
+klclo
+songxwd
+cwm
+melicoton",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.83,2026-08-27T17:52:23.260419
+IND_0112,data/indian_domain/clean/IND_0112.jpg,"YMCH
+YENEPOYA
+Medical
+Accredited by NAAC with'A+Grade
+College Hospital
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+INVESTIGATI
+CLINICAL NOTESAND ADVICE
+fo
+11
+GRB31-1-1401p
+1yH-ApldyLGRB8U-8Un
+IVFNS@ 50
+13)
+Yoy Tor Rrynns
+.FEROZSHAMSUDEEN
+ABDUI KADAR
+DHAMED
+PALMEDICINE
+NUMBER59528
+2026
+b?
+450
+Maspira
+Bnce morniup
++pleraled vm - Bronehospasm
+Not
+LHA","YMCH
+YENEPOYA
+Medical
+Accredited by NAAC with'A+Grade
+College Hospital
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+INVESTIGATI
+CLINICAL NOTESAND ADVICE
+fo
+11
+GRB31-1-1401p
+1yH-ApldyLGRB8U-8Un
+IVFNS@ 50
+13)
+Yoy Tor Rrynns
+.FEROZSHAMSUDEEN
+ABDUI KADAR
+DHAMED
+PALMEDICINE
+NUMBER59528
+2026
+b?
+450
+Maspira
+Bnce morniup
++pleraled vm - Bronehospasm
+Not
+LHA","YMCH
+YENEPOYA
+Medical
+Accredited by NAAC with'A+Grade
+College Hospital
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+ICU-DOCTOR'S RECORD & PROGRESS NOTES
+DATE/TIME
+INVESTIGATI
+CLINICAL NOTESAND ADVICE
+fo
+11
+GRB31-1-1401p
+1yH-ApldyLGRB8U-8Un
+IVFNS@ 50
+13)
+Yoy Tor Rrynns
+.FEROZSHAMSUDEEN
+ABDUI KADAR
+DHAMED
+PALMEDICINE
+NUMBER59528
+2026
+b?
+450
+Maspira
+Bnce morniup
++pleraled vm - Bronehospasm
+Not
+LHA",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.87,2026-08-27T17:52:26.280015
+IND_0115,data/indian_domain/clean/IND_0115.jpg,"YMCH/MR/01
+YENEPOYA
+Medical
+A CONSTITUEN
+Accreditod by NAAC with'A+Gradc
+College Hospital
+-062
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+INVESTIGATIONS
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+CBAL efe-kicbstella MDR)
+slp cardae
+amest
+Bmsohom
+Puinpan
+4) Acut mon Massin
+5) Mng e retosfernalGlension
+thyrotdeetomy
+6Drt
+H120M
+Aduiy
+19ny.
+D3
+1V
+21NJ.
+RA20
+20M
+37
+SOs
+Iny.
+4) iny.
+S7
+FAB
+YRON
+6)AB3.ECOSPRIN
+AV
+Loa onLre","YMCH/MR/01
+YENEPOYA
+Medical
+A CONSTITUEN
+Accreditod by NAAC with'A+Gradc
+College Hospital
+-062
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+INVESTIGATIONS
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+CBAL efe-kicbstella MDR)
+slp cardae
+amest
+Bmsohom
+Puinpan
+4) Acut mon Massin
+5) Mng e retosfernalGlension
+thyrotdeetomy
+6Drt
+H120M
+Aduiy
+19ny.
+D3
+1V
+21NJ.
+RA20
+20M
+37
+SOs
+Iny.
+4) iny.
+S7
+FAB
+YRON
+6)AB3.ECOSPRIN
+AV
+Loa onLre","YMCH/MR/01
+YENEPOYA
+Medical
+A CONSTITUEN
+Accreditod by NAAC with'A+Gradc
+College Hospital
+-062
+Ph.:0824-2204668/2204669/2204670
+Place Label Here
+INVESTIGATIONS
+DATE/TIME
+CLINICAL NOTES AND ADVICE
+CBAL efe-kicbstella MDR)
+slp cardae
+amest
+Bmsohom
+Puinpan
+4) Acut mon Massin
+5) Mng e retosfernalGlension
+thyrotdeetomy
+6Drt
+H120M
+Aduiy
+19ny.
+D3
+1V
+21NJ.
+RA20
+20M
+37
+SOs
+Iny.
+4) iny.
+S7
+FAB
+YRON
+6)AB3.ECOSPRIN
+AV
+Loa onLre",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.80,2026-08-27T17:52:28.281638
+IND_0116,data/indian_domain/clean/IND_0116.jpg,"UnyRoDrak angar-875018.
+Ph.0824-2204688/2204609/2204670
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTESAND ADIVICEE
+OATETAME
+byrtho
+25/4/7
+7:00rm
+Pon60f lyAr
+treniginfa
+Pr
+oe iitahstabe
+G
+Atebnrle
+Mang
+A
+AW
+D+ns nbaut semo
+ny 7nnaos
+C symp crenaftncomesos
+rocedure/M
+on/Immunization/Pain Mane
+oyp
+Before &Anter Su
+5 Signature of Doct
+Name & Signature of Patien/Patient Party
+erpreter.Name. Sign","UnyRoDrak angar-875018.
+Ph.0824-2204688/2204609/2204670
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTESAND ADIVICEE
+OATETAME
+byrtho
+25/4/7
+7:00rm
+Pon60f lyAr
+treniginfa
+Pr
+oe iitahstabe
+G
+Atebnrle
+Mang
+A
+AW
+D+ns nbaut semo
+ny 7nnaos
+C symp crenaftncomesos
+rocedure/M
+on/Immunization/Pain Mane
+oyp
+Before &Anter Su
+5 Signature of Doct
+Name & Signature of Patien/Patient Party
+erpreter.Name. Sign","UnyRoDrak angar-875018.
+Ph.0824-2204688/2204609/2204670
+DOCTOR'S RECORD & PROGRESS NOTES
+INVESTIGATIO
+CLINICAL NOTESAND ADIVICEE
+OATETAME
+byrtho
+25/4/7
+7:00rm
+Pon60f lyAr
+treniginfa
+Pr
+oe iitahstabe
+G
+Atebnrle
+Mang
+A
+AW
+D+ns nbaut semo
+ny 7nnaos
+C symp crenaftncomesos
+rocedure/M
+on/Immunization/Pain Mane
+oyp
+Before &Anter Su
+5 Signature of Doct
+Name & Signature of Patien/Patient Party
+erpreter.Name. Sign",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.78,2026-08-27T17:52:30.671244
+IND_0117,data/indian_domain/clean/IND_0117.jpg,"ical
+e Hospital
+Accredited by NAAC withA+'Grado
+University Road,Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y3M 11D/Female
+10-08-2026 12:43AM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+Dgui lnjHeojren
+Ds.n
+DoXg
+loont
+I1-0-1
+1-0-
+loomytos
+8n
+Pator,
+9.SAyTste
+11.ny
+12RN83OSMW
+IV1-00
+fDoct
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","ical
+e Hospital
+Accredited by NAAC withA+'Grado
+University Road,Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y3M 11D/Female
+10-08-2026 12:43AM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+Dgui lnjHeojren
+Ds.n
+DoXg
+loont
+I1-0-1
+1-0-
+loomytos
+8n
+Pator,
+9.SAyTste
+11.ny
+12RN83OSMW
+IV1-00
+fDoct
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature","ical
+e Hospital
+Accredited by NAAC withA+'Grado
+University Road,Deralakatte,Mangalore -575 018.
+Ph.:0824-2204668/2204669/2204670
+5585090/M21514
+DOCTOR'S RECORD & PROGRESS NOTES
+Mrs.LAKSHMI
+63Y3M 11D/Female
+10-08-2026 12:43AM
+CLINICAL NOTES AND ADVICE
+INVESTIGATIONS
+Dgui lnjHeojren
+Ds.n
+DoXg
+loont
+I1-0-1
+1-0-
+loomytos
+8n
+Pator,
+9.SAyTste
+11.ny
+12RN83OSMW
+IV1-00
+fDoct
+Name & Signature of Patient/Patient Party
+Interpreter Name & Signature",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.81,2026-08-27T17:52:33.911375
+IND_0118,data/indian_domain/clean/IND_0118.jpg,"CLINICAL NOTESAND ADVICE
+ME
+BsBsuyuyn
+hilo cus
+MKE onckn
+come
+Pruptethey
+BP-1ofon
+BAPAN Wy V
+Z PRAMRPAYOCJ
+W Aspemooy ","CLINICAL NOTESAND ADVICE
+ME
+BsBsuyuyn
+hilo cus
+MKE onckn
+come
+Pruptethey
+BP-1ofon
+BAPAN Wy V
+Z PRAMRPAYOCJ
+W Aspemooy","CLINICAL NOTESAND ADVICE
+ME
+BsBsuyuyn
+hilo cus
+MKE onckn
+come
+Pruptethey
+BP-1ofon
+BAPAN Wy V
+Z PRAMRPAYOCJ
+W Aspemooy",VERIFIED,UNCLEAR,,,NO,YES,PaddleOCR local,0.65,2026-08-27T17:52:39.686876

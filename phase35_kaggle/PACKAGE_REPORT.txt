@@ -1,0 +1,85 @@
+============================================================
+PHASE 35 KAGGLE TRAINING PACKAGE REPORT
+============================================================
+
+Canonical project:
+E:\Trocr
+
+Training samples:
+3734
+
+Test samples:
+467
+
+Protected test:
+32
+
+Random seed:
+42
+
+------------------------------------------------------------
+PACKAGE
+------------------------------------------------------------
+
+Package size:
+386.07 KB (16 files)
+
+Training images:
+3734 (referenced via manifest, not duplicated in package)
+
+Test images:
+467 (referenced via manifest, not duplicated)
+
+Total images:
+4201 (manifest references)
+
+------------------------------------------------------------
+VALIDATION
+------------------------------------------------------------
+
+Missing training images:
+N/A (images referenced by path, not embedded)
+
+Missing test images:
+N/A (images referenced by path, not embedded)
+
+Missing labels:
+0
+
+Train/test overlap:
+0
+
+Prescription-group overlap:
+0
+
+Checksum status:
+GENERATED (package_checksums.sha256)
+
+------------------------------------------------------------
+MODELS
+------------------------------------------------------------
+
+TrOCR package:
+READY
+
+CRNN+CTC package:
+READY
+
+------------------------------------------------------------
+ENVIRONMENT
+------------------------------------------------------------
+
+Local GPU:
+NOT_AVAILABLE
+
+Kaggle GPU:
+EXPECTED / NOT_TESTED
+
+------------------------------------------------------------
+STATUS
+------------------------------------------------------------
+
+Kaggle package preparation complete.
+
+NO MODEL TRAINING WAS PERFORMED.
+============================================================
