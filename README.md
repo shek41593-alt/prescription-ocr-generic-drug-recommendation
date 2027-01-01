@@ -1,8 +1,4 @@
-# Create a polished, repository-level README based on the public repository inspection
-# and the verified project context. Avoid claiming unverified run commands/endpoints.
-from pathlib import Path
-
-readme = r'''# Retrieval-Augmented Generic Drug Recommendation with Multi-Layer Validation and Cost-Optimized Pharmacy Routing from Prescription Images
+# Retrieval-Augmented Generic Drug Recommendation with Multi-Layer Validation and Cost-Optimized Pharmacy Routing from Prescription Images
 
 An OCR-assisted prescription understanding and medicine-information platform focused on converting prescription images into structured, reviewable medicine information. The project combines handwritten/printed text recognition, medicine-name normalization, pharmaceutical knowledge retrieval, validation layers, generic-medicine matching, and pharmacy/price comparison workflows.
 
